@@ -1,0 +1,905 @@
+{
+  "batch": "tierA_msg_002",
+  "tier": "A",
+  "description": "Mensagens de sistema, menus e bios (msg.bin) (parte 2)",
+  "items": [
+    {
+      "id": "sub_069",
+      "jp": "バトル初期隊列固定や援護防御発動待機の<n>設定、サウンド関連の設定などを行えます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_070",
+      "jp": "ゲームを終了してタイトル画面に戻ることが<n>できます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_071",
+      "jp": "ゲーム設定",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_072",
+      "jp": "<s>　バトル初期隊列固定<s>　援護防御発動待機<s>　ＢＧＭ音量<s>　ＳＥ音量<s>　ＶＯＩＣＥ音量",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_073",
+      "jp": "<s>　バトル初期隊列固定<s>　援護防御発動待機<s>　ＢＧＭ音量<s>　ＳＥ音量<s>　ＶＯＩＣＥ音量<s>　ＢＧＭ再生<s>　バトルＢＧＭ設定",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_074",
+      "jp": "ＯＦＦに設定すると、バトル中に変化した<n>隊列状態のままマップに戻ります。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_075",
+      "jp": "ONで自動待機状態に、OFFだと十字ボタン左<n>を押していた時だけ待機状態になります。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_076",
+      "jp": "ＢＧＭの音量を変更できます。<n>０％にするとＢＧＭが消音されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_077",
+      "jp": "ＳＥの音量を変更できます。<n>０％にするとＳＥが消音されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_078",
+      "jp": "ＶＯＩＣＥの音量を変更できます。<n>０％にするとＶＯＩＣＥが消音されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_079",
+      "jp": "ＢＧＭを再生することができます。<n>Ａボタンを押すと再生します。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_080",
+      "jp": "%s<n>が、バトルＢＧＭとして設定されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_081",
+      "jp": "通常通り、バトルＢＧＭが選択・再生<n>されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_082",
+      "jp": "ゲーム中の全てのＢＧＭの中から、ランダム<n>で選択・再生されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_083",
+      "jp": "システム",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_084",
+      "jp": "タイトル画面に戻りますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_085",
+      "jp": "<s>　はい<s>　いいえ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_086",
+      "jp": "<c2>※注意／「はい」を選ぶと、現時点のプレイ<n>　状況をセーブせずにタイトルに戻ります。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c2>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_087",
+      "jp": "セーブできませんでした。<n>電源を切って、<n>カードを差し込み直してください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_088",
+      "jp": "ロードできませんでした。<n>電源を切って、<n>カードを差し込み直してください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_089",
+      "jp": "Data ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_090",
+      "jp": "No Data",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_091",
+      "jp": "データがありません。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_092",
+      "jp": "<s>　はい<s>　いいえ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_093",
+      "jp": "セーブ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_094",
+      "jp": "ここにセーブしますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_095",
+      "jp": "ここに上書きしますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_096",
+      "jp": "セーブしました。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_097",
+      "jp": "ロード",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_098",
+      "jp": "このデータをロードしますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_099",
+      "jp": "このデータを消去しますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_100",
+      "jp": "消去しました。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_101",
+      "jp": "クリアデータをセーブしますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_102",
+      "jp": "セーブせずにタイトル画面に戻りますか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_103",
+      "jp": "セーブ画面を終了してもよろしいですか？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_104",
+      "jp": "セーブしたクリアデータをロードすると、<n>アイテム(貴重品は除く)･お金･プレイ時間<n>を引き継いだ状態で、初めからプレイする<n>ことができます。「NEW GAME」でプレイ<n>した時と異なる部分もありますので、ぜひ<n>継続プレイに挑戦してみてください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_105",
+      "jp": "<s>　購入する<s>　売却する<s>　装備画面<s>　店を出る",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_106",
+      "jp": "全表示",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_107",
+      "jp": "武装",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_108",
+      "jp": "防具",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_109",
+      "jp": "アクセサリ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_110",
+      "jp": "消費アイテム",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_111",
+      "jp": "購入",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_112",
+      "jp": "販売品はありません。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_113",
+      "jp": "<c7>所持個数が一杯です。<n>これ以上は買えません。<cf><w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c7>",
+        "<n>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_114",
+      "jp": "<c7>所持金が不足しています。<cf><w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c7>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_115",
+      "jp": "売却",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_116",
+      "jp": "売るものがありません。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_117",
+      "jp": "♪NOBLE WANDERER",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_118",
+      "jp": "♪無限の“刻”が交わる場所で",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_119",
+      "jp": "♪未知なる無限の開拓地",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_120",
+      "jp": "♪失われた遺産",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_121",
+      "jp": "♪天衣夢泡",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_122",
+      "jp": "♪黄昏の大地",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_123",
+      "jp": "♪ORCHESTRE ARMY",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_124",
+      "jp": "♪我らシレーナ海賊団",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_125",
+      "jp": "♪神楽月の使者",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_126",
+      "jp": "♪BOMBER GIRL!",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_127",
+      "jp": "♪戦う者たちの思惑",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_128",
+      "jp": "♪焦燥の行方",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_129",
+      "jp": "♪混沌を望む声",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_130",
+      "jp": "♪機械仕掛けの幻想",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_131",
+      "jp": "♪悠久楼閣",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_132",
+      "jp": "♪傀儡たちの饗宴",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_133",
+      "jp": "♪揺れる心の錬金術師",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_134",
+      "jp": "♪極めて近く、限りなく遠い世界に",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_135",
+      "jp": "♪忌むべき訪問者 (Ver.EF)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_136",
+      "jp": "♪平穏という名の蜃気楼",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_137",
+      "jp": "♪ほんの少しの休息",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_138",
+      "jp": "♪それは失われた記憶",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_139",
+      "jp": "♪招かれざる異邦人",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_140",
+      "jp": "♪鋼鉄の孤狼",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_141",
+      "jp": "♪白銀の堕天使",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_142",
+      "jp": "♪TIME TO COME",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_143",
+      "jp": "♪DARK KNIGHT",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_144",
+      "jp": "♪無限の“刻”が交わる場所で (Orche)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_145",
+      "jp": "♪無限の“刻”を越えた地で",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_146",
+      "jp": "♪無限の“刻”を越えた地で (Orche)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_147",
+      "jp": "♪人よ、世界よ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_148",
+      "jp": "♪KEEP TO FRONTIER",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_149",
+      "jp": "♪紅い阿修羅",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_150",
+      "jp": "♪轟き、覇壊せし者 (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_151",
+      "jp": "♪Fairy Rom-Antic",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_152",
+      "jp": "♪Fairy Rom-Antic GO!",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_153",
+      "jp": "♪All Correct! (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_154",
+      "jp": "♪OK? All Correct!",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_155",
+      "jp": "♪天衣夢泡の天満月 (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_156",
+      "jp": "♪月華煌々",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_157",
+      "jp": "♪ASH TO ASH (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_158",
+      "jp": "♪ASH TO ASH Burst",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_159",
+      "jp": "♪舞･闘･全･夜 (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_160",
+      "jp": "♪まだまだ！舞･闘･全･夜",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_161",
+      "jp": "♪すばらしき新世界",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_162",
+      "jp": "♪ゆらぎの街のアリス (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_163",
+      "jp": "♪必勝への軌跡 (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_164",
+      "jp": "♪TRUE ORDER (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_165",
+      "jp": "♪ETERNAL RECURRENCE",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_166",
+      "jp": "♪DARK KNIGHT (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_167",
+      "jp": "♪揺れる心の錬金術師 (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_168",
+      "jp": "♪極めて近く、限りなく遠い世界に (Short)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_169",
+      "jp": "♪またもや！神出鬼没の琥魔でございます！",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_170",
+      "jp": "♪BURN NOW!",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_171",
+      "jp": "♪遥かなる戦い、開幕 (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_172",
+      "jp": "♪Machine Soul (Ver.EF EXCEED)",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_173",
+      "jp": "♪H.U.N.T.E.R.",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_174",
+      "jp": "♪Agrado-heim",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_175",
+      "jp": "♪Deep Ground",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_176",
+      "jp": "♪鬼哭賛歌",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_177",
+      "jp": "♪戦火の狭間で",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_178",
+      "jp": "♪戦慄の旋律",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_179",
+      "jp": "♪覇てなき修羅道",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_180",
+      "jp": "♪修羅の饗宴",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_181",
+      "jp": "♪狩人たちの挽歌",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_182",
+      "jp": "♪分の悪い賭け",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_183",
+      "jp": "♪華彫風月",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_184",
+      "jp": "♪静寂なる舞台",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_185",
+      "jp": "♪深淵からの呼び声",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_186",
+      "jp": "♪眠る回廊",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

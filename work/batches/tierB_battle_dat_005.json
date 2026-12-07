@@ -1,0 +1,987 @@
+{
+  "batch": "tierB_battle_dat_005",
+  "tier": "B",
+  "description": "Golpes normais, apoios e ataques supremos (parte 5)",
+  "items": [
+    {
+      "id": "bdat_0560",
+      "jp": "裏玄武･上忍",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0561",
+      "jp": "災蔵１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0562",
+      "jp": "災蔵２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0563",
+      "jp": "火遁の術",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0564",
+      "jp": "災蔵",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0565",
+      "jp": "雷鬼１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0566",
+      "jp": "雷鬼２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0567",
+      "jp": "財鬼１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0568",
+      "jp": "財鬼２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0569",
+      "jp": "乱鬼１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0570",
+      "jp": "乱鬼２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0571",
+      "jp": "雷球",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0572",
+      "jp": "乱鬼",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0573",
+      "jp": "カリドア１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0574",
+      "jp": "カリドア２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0575",
+      "jp": "レイザークロウ",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0576",
+      "jp": "カリドア",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0577",
+      "jp": "はぐれ戦術からくり１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0578",
+      "jp": "はぐれ戦術からくり２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0579",
+      "jp": "はぐれ戦術からくり３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0580",
+      "jp": "ゴルトアクシス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0581",
+      "jp": "ゴルトアクシス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0582",
+      "jp": "ゴルトアクシス３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0583",
+      "jp": "サンドランダー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0584",
+      "jp": "サンドランダー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0585",
+      "jp": "サンドランダー３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0586",
+      "jp": "ブラック･パンチャー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0587",
+      "jp": "ブラック･パンチャー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0588",
+      "jp": "ブラック･パンチャー３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0589",
+      "jp": "ＷＲ･ブルー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0590",
+      "jp": "ＷＲ･ブルー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0591",
+      "jp": "ＷＲ･ブルー３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0592",
+      "jp": "一斉砲撃",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0593",
+      "jp": "ＷＲ･ブルー",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0594",
+      "jp": "ＷＲ･コバルト１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0595",
+      "jp": "ＷＲ･コバルト２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0596",
+      "jp": "ＷＲ･コバルト３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0597",
+      "jp": "ＷＲ･コバルト",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0598",
+      "jp": "ＷＲ･ゴールド１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0599",
+      "jp": "ＷＲ･ゴールド２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0600",
+      "jp": "ＷＲ･ゴールド３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0601",
+      "jp": "ＷＲ･ゴールド",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0602",
+      "jp": "ＷＲ･アイアン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0603",
+      "jp": "ＷＲ･アイアン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0604",
+      "jp": "ＷＲ･アイアン３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0605",
+      "jp": "ＷＲ･アイアン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0606",
+      "jp": "ＷＲ･グリーン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0607",
+      "jp": "ＷＲ･グリーン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0608",
+      "jp": "ＷＲ･グリーン３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0609",
+      "jp": "ＷＲ･グリーン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0610",
+      "jp": "ジョケル･ソルジャー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0611",
+      "jp": "ジョケル･ソルジャー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0612",
+      "jp": "ジョケル･ソルジャー３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0613",
+      "jp": "ジョケル･サンダー",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0614",
+      "jp": "ジョケル･ソルジャー",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0615",
+      "jp": "カーバンクル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0616",
+      "jp": "レッドアイ",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0617",
+      "jp": "カーバンクル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0618",
+      "jp": "アームド･Ｄ１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0619",
+      "jp": "アームド･Ｄ２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0620",
+      "jp": "ファイアブレス",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0621",
+      "jp": "アームド･Ｄ",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0622",
+      "jp": "ドラグ･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0623",
+      "jp": "ドラグ･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0624",
+      "jp": "サンダーブレス",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0625",
+      "jp": "ドラグ･ヘリアル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0626",
+      "jp": "オロチ１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0627",
+      "jp": "オロチ２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0628",
+      "jp": "草薙砲",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0629",
+      "jp": "オロチ",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0630",
+      "jp": "ガリベイン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0631",
+      "jp": "暗闇・スロウ・気絶",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0632",
+      "jp": "ガリベイン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0633",
+      "jp": "グリンドア１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0634",
+      "jp": "グリンドア２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0635",
+      "jp": "ディスキプルス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0636",
+      "jp": "ディスキプルス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0637",
+      "jp": "スケアクロウ１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0638",
+      "jp": "羅刹機ジャンク１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0639",
+      "jp": "羅刹機ジャンク２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0640",
+      "jp": "ハートレス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0641",
+      "jp": "アサシネイト･マシン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0642",
+      "jp": "アサシネイト･マシン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0643",
+      "jp": "ギロチン･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0644",
+      "jp": "ギロチン･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0645",
+      "jp": "ブッチャーズカッター",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0646",
+      "jp": "ギロチン･ヘリアル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0647",
+      "jp": "工作用羅刹機１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0648",
+      "jp": "工作用羅刹機２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0649",
+      "jp": "セリブラムレス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0650",
+      "jp": "セリブラムレス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0651",
+      "jp": "スローターキッド１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0652",
+      "jp": "スローターキッド２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0653",
+      "jp": "スローターキッド",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0654",
+      "jp": "盗掘団･団員１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0655",
+      "jp": "フローズン･ライオン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0656",
+      "jp": "フローズン･ライオン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0657",
+      "jp": "アイスブレス",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0658",
+      "jp": "フローズン･ライオン",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0659",
+      "jp": "ライオ･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0660",
+      "jp": "ライオ･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0661",
+      "jp": "ハウリング",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0662",
+      "jp": "ライオ･ヘリアル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0663",
+      "jp": "ヴァラレス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0664",
+      "jp": "ヴァラレス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0665",
+      "jp": "カレッジフレイム",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0666",
+      "jp": "ヴァラレス",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0667",
+      "jp": "グラープ･マスター１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0668",
+      "jp": "スプレッドベリー",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0669",
+      "jp": "グラープ･マスター",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0670",
+      "jp": "ナイト･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0671",
+      "jp": "ナイト･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0672",
+      "jp": "プラズマブレード",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0673",
+      "jp": "ナイト･ヘリアル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0674",
+      "jp": "プラズマ･ステーカー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0675",
+      "jp": "プラズマ･ステーカー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0676",
+      "jp": "ローリングブレード",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0677",
+      "jp": "プラズマ･ステーカー",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0678",
+      "jp": "ジャンクトルーパー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0679",
+      "jp": "ジャンクトルーパー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0680",
+      "jp": "レーザーブレード",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0681",
+      "jp": "ジャンクトルーパー",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0682",
+      "jp": "アイス･ハルピュイア１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0683",
+      "jp": "アイス･ハルピュイア２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0684",
+      "jp": "オストリッチ･ウイング１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0685",
+      "jp": "オストリッチ･ウイング２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0686",
+      "jp": "アルメド･レール１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0687",
+      "jp": "アルメド･レール２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0688",
+      "jp": "ソニックシャウト",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0689",
+      "jp": "アルメド･レール",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0690",
+      "jp": "ブラグバルー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0691",
+      "jp": "ブラグバルー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0692",
+      "jp": "ブラスターザッパー",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0693",
+      "jp": "ブラグバルー",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0694",
+      "jp": "火鎖地蔵１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0695",
+      "jp": "火鎖地蔵２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0696",
+      "jp": "怨返し",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0697",
+      "jp": "火鎖地蔵",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0698",
+      "jp": "ネーミング１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0699",
+      "jp": "ネーミング２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

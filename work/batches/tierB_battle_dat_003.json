@@ -1,0 +1,987 @@
+{
+  "batch": "tierB_battle_dat_003",
+  "tier": "B",
+  "description": "Golpes normais, apoios e ataques supremos (parte 3)",
+  "items": [
+    {
+      "id": "bdat_0280",
+      "jp": "ゲルダ･ミロワールの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0281",
+      "jp": "魔斑猛旋脚",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0282",
+      "jp": "ヘイムレン･シルバート",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0283",
+      "jp": "覇滅の旋律",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0284",
+      "jp": "窮鼠轟襲脚",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0285",
+      "jp": "死技･魔斑導獄拳",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0286",
+      "jp": "ヘイムレン･シルバートの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0287",
+      "jp": "パンくず散らし",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0288",
+      "jp": "クレオ･グレーテル",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0289",
+      "jp": "爆裂氷砂糖",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0290",
+      "jp": "魔女のかまど",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0291",
+      "jp": "魔女のかまど･強火",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0292",
+      "jp": "クレオ･グレーテルの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0293",
+      "jp": "カリング･ブレード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0294",
+      "jp": "ピート･ペイン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0295",
+      "jp": "カリング･シューター",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0296",
+      "jp": "フェアリー･ガスト",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0297",
+      "jp": "ロストボーイ･スロ－ター",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0298",
+      "jp": "ロストボーイ･シューター",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0299",
+      "jp": "ピート･ペインの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0300",
+      "jp": "グレイプ･ウィップ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0301",
+      "jp": "ヴァナー･ガンド",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0302",
+      "jp": "ヴォーン･ストリーム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0303",
+      "jp": "アンチェイン･ストライド",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0304",
+      "jp": "ヘル･スペル",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0305",
+      "jp": "ヘラ･ガンド",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0306",
+      "jp": "デッド･ソウル",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0307",
+      "jp": "ナグルファー･ボヤージ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0308",
+      "jp": "ヘラ･ガンドの対複数攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0309",
+      "jp": "グレイキャット･スラップ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0310",
+      "jp": "ジョーム･ガンド",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0311",
+      "jp": "ポイズン･ブレス",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0312",
+      "jp": "ゴッド･マーダー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0313",
+      "jp": "ジョーム･ガンドの対複数攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0314",
+      "jp": "洗脳アシェン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0315",
+      "jp": "洗脳ＫＯＳ－ＭＯＳ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0316",
+      "jp": "ハーデス･ウェイ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0317",
+      "jp": "ヴェーゼント（旧作裏ボス）",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0318",
+      "jp": "グリート･ディエティ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0319",
+      "jp": "ハーデス･ライン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0320",
+      "jp": "ヴェーゼント（無限１の裏ボス）の対複数攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0321",
+      "jp": "ハーケン（敵）",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0322",
+      "jp": "敵神夜",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0323",
+      "jp": "敵零児",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0324",
+      "jp": "スザク･ブレード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0325",
+      "jp": "カルディア",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0326",
+      "jp": "ピアレス･アックス",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0327",
+      "jp": "キリン･アサルト",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0328",
+      "jp": "スラッシュリッパー",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0329",
+      "jp": "カルディアの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0330",
+      "jp": "Ｔ－ｅｌos",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0331",
+      "jp": "L･BLADE",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0332",
+      "jp": "T･SKYLLA",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0333",
+      "jp": "Ｔ－ｅｌｏｓの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0334",
+      "jp": "居合い五連",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0335",
+      "jp": "沙夜",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0336",
+      "jp": "鎬三連",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0337",
+      "jp": "妖狐霊術･奪氣の型",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0338",
+      "jp": "沙夜の対複数攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0339",
+      "jp": "銀",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0340",
+      "jp": "カタナ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0341",
+      "jp": "居合四連",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0342",
+      "jp": "銀一閃",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0343",
+      "jp": "銀豪閃",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0344",
+      "jp": "毒牛頭烈破",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0345",
+      "jp": "毒牛頭",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0346",
+      "jp": "牛毒煙",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0347",
+      "jp": "毒牛頭 毒煙",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0348",
+      "jp": "毒馬頭烈破",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0349",
+      "jp": "毒馬頭",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0350",
+      "jp": "馬毒煙",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0351",
+      "jp": "毒馬頭 毒煙",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0352",
+      "jp": "猫の手も借りたい",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0353",
+      "jp": "琥魔",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0354",
+      "jp": "異聞･猫にカツブシ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0355",
+      "jp": "秘伝･猫の手も借りたい",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0356",
+      "jp": "極限･招き猫",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0357",
+      "jp": "真説･猫に小判",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0358",
+      "jp": "琥魔の対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0359",
+      "jp": "ウィッチ･ボンバー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0360",
+      "jp": "ドロシー",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0361",
+      "jp": "ポッピー･タイフーン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0362",
+      "jp": "ドロシーの全体攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0363",
+      "jp": "ヘアー･ハンティング",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0364",
+      "jp": "カッツェ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0365",
+      "jp": "スクラップキック",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0366",
+      "jp": "マウスイーター",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0367",
+      "jp": "カッツェ(コピー)の対複数殺技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0368",
+      "jp": "バブル･カノン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0369",
+      "jp": "アン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0370",
+      "jp": "バブル･カノン2nd",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0371",
+      "jp": "バブル･カノン･アラウンド",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0372",
+      "jp": "アンの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0373",
+      "jp": "フェーダー･ショット",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0374",
+      "jp": "ヘンネ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0375",
+      "jp": "シュナーベル･セイバー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0376",
+      "jp": "技３（技名非表示）",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0377",
+      "jp": "フリューゲル･ショット",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0378",
+      "jp": "ヘンネ(コピー)の全体攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0379",
+      "jp": "ブロンテ･ブルーム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0380",
+      "jp": "キュオン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0381",
+      "jp": "ブロンテ･ブリザード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0382",
+      "jp": "ブロンテ･マジック",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0383",
+      "jp": "ブロンテ･サンダー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0384",
+      "jp": "キュオンの全体攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0385",
+      "jp": "羅刹連拳",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0386",
+      "jp": "アルクオン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0387",
+      "jp": "羅刹幻殺甲",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0388",
+      "jp": "羅刹剛鉄甲",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0389",
+      "jp": "羅刹覇龍吼",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0390",
+      "jp": "アルクオンの全体攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0391",
+      "jp": "ツイステッド･レーザー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0392",
+      "jp": "フェイクライド",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0393",
+      "jp": "リファインド･スウェイヤー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0394",
+      "jp": "ジェネラス･ブレード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0395",
+      "jp": "フェイクライドの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0396",
+      "jp": "グラン･プラズマカッター",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0397",
+      "jp": "ゲシュペンスト",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0398",
+      "jp": "ニュートロン･ブラスター",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0399",
+      "jp": "ファントムの全体攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0400",
+      "jp": "シールド･クレイモア",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0401",
+      "jp": "アルトアイゼン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0402",
+      "jp": "リボルビング･ステーク",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0403",
+      "jp": "レイアード･クレイモア",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0404",
+      "jp": "切り札",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0405",
+      "jp": "レイヤード･クレイモア",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0406",
+      "jp": "ナハトの全体攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0407",
+      "jp": "３連ビームキャノン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0408",
+      "jp": "ヴァイスリッター",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0409",
+      "jp": "パルチザン･ランチャーＢ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0410",
+      "jp": "パルチザン･ランチャーＥ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0411",
+      "jp": "パルチザン･ランチャーＸ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0412",
+      "jp": "白虎咬･連",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0413",
+      "jp": "アークゲイン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0414",
+      "jp": "舞朱雀･断",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0415",
+      "jp": "乱黄龍",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0416",
+      "jp": "アークゲインの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0417",
+      "jp": "連雷",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0418",
+      "jp": "百夜",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0419",
+      "jp": "豪炎",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

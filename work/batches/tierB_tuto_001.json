@@ -1,0 +1,893 @@
+{
+  "batch": "tierB_tuto_001",
+  "tier": "B",
+  "description": "Tutoriais do jogo (títulos <= 35B, páginas com \\n) (parte 1)",
+  "items": [
+    {
+      "id": "tuto_000_r00_cat",
+      "jp": "マップでの操作",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t00",
+      "jp": "はじめに（ゲームの進め方）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t01",
+      "jp": "セーブ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t02",
+      "jp": "ワールドミニマップ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t03",
+      "jp": "進路を阻む物の破壊",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t04",
+      "jp": "ハシゴ／エレベーターの昇降",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t05",
+      "jp": "押せる物の移動",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t06",
+      "jp": "ダメージを受ける地形",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t07",
+      "jp": "賞金首と手配書",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r00_t08",
+      "jp": "サイレント・ウォークス号",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r01_cat",
+      "jp": "街メニュー／ショップ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r01_t00",
+      "jp": "はじめに",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r01_t01",
+      "jp": "メニュー画面",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r01_t02",
+      "jp": "宿泊施設",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r01_t03",
+      "jp": "ショップ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r01_t04",
+      "jp": "～へ／～を出る",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_cat",
+      "jp": "マップメニュー",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t00",
+      "jp": "はじめに",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t01",
+      "jp": "精神コマンド",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t02",
+      "jp": "技／技設定",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t03",
+      "jp": "アイテム",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t04",
+      "jp": "装備",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t05",
+      "jp": "編成／模擬戦",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t06",
+      "jp": "ステータス",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t07",
+      "jp": "状況確認",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t08",
+      "jp": "システム",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r02_t09",
+      "jp": "セーブ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_cat",
+      "jp": "バトルでの操作（１）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t00",
+      "jp": "はじめに",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t01",
+      "jp": "フェイズとターン",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t02",
+      "jp": "待機モード／バトルメニュー",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t03",
+      "jp": "通常攻撃／技キャンセル",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t04",
+      "jp": "必殺技",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t05",
+      "jp": "特殊技",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t06",
+      "jp": "特殊技能",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t07",
+      "jp": "強制回避",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t08",
+      "jp": "敵の強制回避／反撃攻撃",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r03_t09",
+      "jp": "防御／ダウン状態",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_cat",
+      "jp": "バトルでの操作（２）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_t00",
+      "jp": "連続攻撃",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_t01",
+      "jp": "支援攻撃",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_t02",
+      "jp": "支援効果／支援補正",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_t03",
+      "jp": "援護攻撃",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_t04",
+      "jp": "援護防御",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r04_t05",
+      "jp": "ＴＩＰＳ（バトルのコツなど）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_cat",
+      "jp": "バトル表示物・上画面（１）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t00",
+      "jp": "ＨＰ／ＳＰ／ＣＯＭ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t01",
+      "jp": "Ｆ．ＧＡＵＧＥ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t02",
+      "jp": "ＳＵＰＰＯＲＴ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t03",
+      "jp": "ＨＩＴ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t04",
+      "jp": "ＭＥＮＵ表示／ＡＣＴマーク",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t05",
+      "jp": "ＡＣＴ　ＬＥＦＴ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t06",
+      "jp": "簡易パラメータの表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t07",
+      "jp": "戦闘後のリザルト表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r05_t08",
+      "jp": "フィニッシュボーナス",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_cat",
+      "jp": "バトル表示物・上画面（２）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t00",
+      "jp": "技名表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t01",
+      "jp": "ダメージ表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t02",
+      "jp": "ＣＲＩＴＩＣＡＬ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t03",
+      "jp": "ＧＵＡＲＤ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t04",
+      "jp": "ＭＩＳＳ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t05",
+      "jp": "ＢＬＯＣＫ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t06",
+      "jp": "Ｅ．ＧＡＵＧＥ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t07",
+      "jp": "ＲＥＳＩＳＴ！",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r06_t08",
+      "jp": "状態異常",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_cat",
+      "jp": "バトル表示物・下画面",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_t00",
+      "jp": "ＨＰ／ＳＰ／ＣＯＭ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_t01",
+      "jp": "発動中の精神コマンド表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_t02",
+      "jp": "状態異常表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_t03",
+      "jp": "ＡＳＳＩＳＴ表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_t04",
+      "jp": "ＳＵＰＰＯＲＴ表示",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r07_t05",
+      "jp": "ＮＥＸＴ　ＣＨＡＲＡＣＴＥＲ",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_cat",
+      "jp": "バトルメニュー",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t00",
+      "jp": "はじめに",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t01",
+      "jp": "精神（精神コマンド）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t02",
+      "jp": "技",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t03",
+      "jp": "アイテム",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t04",
+      "jp": "ステータス",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t05",
+      "jp": "交代",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r08_t06",
+      "jp": "逃走",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_cat",
+      "jp": "短縮表記／精神コマンドリスト",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t00",
+      "jp": "短縮表記",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t01",
+      "jp": "精神コマンドリスト（あ行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t02",
+      "jp": "精神コマンドリスト（か行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t03",
+      "jp": "精神コマンドリスト（さ行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t04",
+      "jp": "精神コマンドリスト（た行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t05",
+      "jp": "精神コマンドリスト（な行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t06",
+      "jp": "精神コマンドリスト（は行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t07",
+      "jp": "精神コマンドリスト（ま行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t08",
+      "jp": "精神コマンドリスト（や～ら行）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_000_r09_t09",
+      "jp": "精神コマンドリスト（敵専用）",
+      "max_bytes": 35,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_001_p00",
+      "jp": "<c1>＜はじめに（ゲームの進め方）＞<cf>\n本作では「エンドレス・フロンティア」\nを舞台に、主人公のアレディ達を操作\nしてワールドマップで世界をめぐり、\nダンジョンや街などに入って物語を\n進めていきます。\n\nメニューでは冒険の準備ができ、敵に\n遭遇するとバトルになります。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_001_p01",
+      "jp": "ワールドマップ上には、ダンジョンや\n街などが点在しており、ダンジョンに\n入るとダンジョンマップに、街に入ると\n街メニューに画面が切り替わります。\n\nダンジョンマップでは、さまざまな\n仕掛けを操作したり、ハシゴを昇り降り\nしたり、道をふさぐ岩などを破壊して\n奥に進んでいきます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_001_p02",
+      "jp": "ワールドマップ／ダンジョンマップ画面\nでは、上画面にはマップが、下画面には\nその時点で仲間になっているパーティの\n情報が表示されています。\n\nワールドマップ上でＹボタンを押すと、\n下画面にワールドミニマップが表示\nされます（ダンジョンマップや一部の\nワールドマップでは表示されません）。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_001_p03",
+      "jp": "マップ画面での基本的な操作方法は\n以下の通りです。\n\n・十字ボタン／移動\n・Ａボタン／話す、調べる、つかむ、\n　　　　　　壊せるものを壊す、\n　　　　　　メッセージ送り\n・Ｘボタン／マップメニュー\n・Ｙボタン／ワールドミニマップ",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_001_p04",
+      "jp": "また、\n\n・Ａボタン＋Ｒボタン\n\nでメッセージの早送りができます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_001_p05",
+      "jp": "<c3>会話イベントに関する補足<cf>\n\n会話イベントの中で、キャラクターの\nボイスが再生される箇所があります。\n\nその場所では、会話テキストの色が\n<c7>オレンジ色<cf>で表示されます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<c7>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_002_p00",
+      "jp": "<c1>＜セーブ＞<cf>\nセーブ画面では、ゲームの進行状況を\n最大３個までセーブ（保存）できます。\n\n保存したセーブデータを読み込んで、\n前回セーブした続きから遊ぶ際には、\nタイトル画面の“ＬＯＡＤ　ＧＡＭＥ”\nで、プレイするデータを選んで決定\nしてください。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_002_p01",
+      "jp": "セーブ方法は、現在プレイヤーがいる\n場所によって異なります。\n\nまず、ワールドマップや街メニューに\nいる場合は、マップメニューを開いて\n「セーブ」を選択すると、上画面が\n“セーブ画面”に切り替わります。\n（ワールドマップ上では、基本的に\n　どの場所でもセーブ可能です）",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_002_p02",
+      "jp": "次に、ダンジョンマップでは、マップ上\nに置かれている“　　セーブポイント”\n上でのみセーブをすることができます。\n\nセーブするには、セーブポイントの上で\nＡボタンを押すか、その状態でマップ\nメニューを開き「セーブ」を選ぶと、\n上画面が“セーブ画面”に切り替わり\nます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_002_p03",
+      "jp": "また、セーブ画面ではセーブデータの\n消去を行うこともできます。\n\n既にセーブされているデータにカーソル\nを合わせてＸボタンを押すと、確認メッ\nセージが出ますので、決定するとその\nデータを消去します。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_002_p04",
+      "jp": "ちなみに、一度ゲームをクリアした\nセーブデータには、\n\n　<c6>★<cf>０１\n\nといった表示が、セーブデータの詳細\nウィンドウ内に追加表示されます。\n（上の例では、１周クリアしたという\n　意味になります）",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c6>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_003_p00",
+      "jp": "<c1>＜ワールドミニマップ＞<cf>\nワールドマップでは、下画面に\n“ワールドミニマップ”を表示すること\nができます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_003_p01",
+      "jp": "ワールドミニマップを表示したい場合\nは、ワールドマップにいる時にＹボタン\nを押すと下画面が切り替わります。\n（ミニマップ表示時にＹボタンを押すと\n　通常の下画面表示に戻ります）\n\nミニマップ上には、現在操作している\nキャラクターがいる位置と、ダンジョン\nや街や港の位置が表示されています。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_003_p02",
+      "jp": "ワールドミニマップには、これまで操作\nキャラクターが行ったことがある大陸\nだけが表示されています。\n（行ったことがない大陸はシルエット\n　で表示されています）\n\n物語が進むにつれて、表示されるマップ\nが広がっていきます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_003_p03",
+      "jp": "ワールドミニマップ上に表示されている\nダンジョンや街や港のマークは、その\n時点で行くことができないものも含まれ\nていますので、注意してください。\n\nなお、「戦闘時」「ダンジョンマップ」\n「街の中」「一部のワールドマップ」\nでは、ワールドミニマップを見ることは\nできません。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_004_p00",
+      "jp": "<c1>＜進路を阻む物の破壊＞<cf>\nダンジョンマップ内で、進路を阻む物\nにより、そのままでは先に進めない状況\nになる場合がありますが、そのような\n進路を阻む物の中には、操作している\nキャラクターの攻撃で破壊することが\n可能な物があります。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_004_p01",
+      "jp": "破壊したい物に隣接し、その物の方向に\n向いた上でＡボタンを押すと、操作\nキャラクターがその物を破壊します。\n（破壊不可能な物はＡボタンを押しても\n無反応です）\n\nまた、破壊した物の中からアイテムが\n手に入ることがあります。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_004_p02",
+      "jp": "<n>　　　　黒い石は、特定の条件をクリア<n>すると、破壊可能になります。<n><n>その条件を満たしていない状態の時は、<n>Ａボタンで攻撃することはできますが、<n>攻撃が弾き返されてしまい、破壊する<n>ことができません。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "tuto_001_005_p00",
+      "jp": "<c1>＜ハシゴの昇降＞<cf>\nダンジョンマップ内には、ハシゴやツタ\nなど“つかんで登れる”所があります。\nそこを登る場合は、まずそのハシゴや\nツタなどの“つかめる所”の正面に\n立ち、その方向に向くと、操作キャラ\nクターの頭上に“　ハシゴアイコン”\nが出現します。\n（アイコンが出ない場所は登れません）",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_005_p01",
+      "jp": "アイコン出現時に、Ａボタンを押しっ\nぱなしの状態にすると“つかみ状態”に\nなりますので、そのまま十字ボタンで\n昇り降りしたり、ぶらさがって左右に\n移動したりすることができます。\n\nただし、Ａボタンを離すとその位置から\n落下しますので注意してください。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_005_p02",
+      "jp": "“つかめる所”の前を落下中、Ａボタン\nが押されていると、再度その場でハシゴ\nやツタなどをつかみ直します。\n\n※つかんだ際、Ａボタンを押しっぱなし\n　の状態にしないと再度落下しますので\n　ご注意ください。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_005_p03",
+      "jp": "<c1>＜エレベーターの昇降＞<cf>\nダンジョンマップ内では、エレベーター\nに乗って移動する場合があります。\nエレベーターの上に乗ってＡボタンを\n押す（場所によっては、エレベーターに\n接触する）と、動かすかどうかを聞かれ\nますので、「はい」を選んで決定すると\nエレベーターが動いて移動することが\nできます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_006_p00",
+      "jp": "<c1>＜押せる物の移動＞<cf>\nダンジョンマップ内で、進路を阻む物\nにより、そのままでは先に進めない状況\nになる場合がありますが、そのような\n進路を阻む物の中には、押して動かす\nことが可能な物があります。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_006_p01",
+      "jp": "押して動かしたい物に隣接し、その物の\n方向に向かって十字ボタンを押すと、\n操作キャラクターの頭に“　汗マーク”\nが表示されます（汗マークが表示され\nないものは動かすことができません）。\n\nその汗マークが出ている状態のまま、\nＡボタンを連打すると、その物を押して\n動かすことができます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_007_p00",
+      "jp": "<c1>＜ダメージを受ける地形＞<cf>\nダンジョンマップ内には、その上を歩く\nとダメージを受ける場所があります。\nマップ上で受けたダメージにより、ＨＰ\nが１まで減ることはありますが、その\nダメージでダウン状態（ＨＰ０）になる\nことはありません。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_008_p00",
+      "jp": "<c1>＜賞金首と手配書＞<cf>\nダンジョンマップの壁面に、“　　　”\nのような紙が貼られていることがあり、\nＡボタンで調べると、手に入れることが\nできます。\n\nこの紙は『賞金首の手配書』と呼ばれる\nもので、賞金首に関する情報が書かれて\nいます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "tuto_001_008_p01",
+      "jp": "手に入れた手配書や、その手配書の内容\nは、マップメニューのアイテム項目の\n“貴重品”のカテゴリで確認することが\nできます。\n\n手配書には、賞金首に関する情報が\n書かれており、得られた情報から縄張り\nを探し出し、その賞金首と遭遇すると、\n戦いを挑むことができます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_008_p02",
+      "jp": "また、手配書の中には破れていて、１枚\nだけでは読めないものがありますが、\n破れた手配書の一部分を全て集めると、\n読めるようになります。\n手配中の賞金首は強敵揃いですが、\n討ち取ることができれば、懸賞金や\nレアなアイテムなどが手に入ることが\nありますので、手配書を集めて挑戦して\nみてください。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "tuto_001_009_p00",
+      "jp": "<c1>＜サイレント・ウォークス号＞<cf>\n物語が進んでいくと、アン・シレーナ\n船長の船「サイレント・ウォークス号」\nに乗り込めるようになります。\n\nサイレント・ウォークス号では、買物や\n宿泊ができるだけでなく、これまでに\n行ったことがあるエリアの“港”に、\n船で移動することができます。",
+      "max_bytes": 1025,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>"
+      ]
+    }
+  ]
+}

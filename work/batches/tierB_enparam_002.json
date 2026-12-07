@@ -1,0 +1,700 @@
+{
+  "batch": "tierB_enparam_002",
+  "tier": "B",
+  "description": "Nomes de inimigos e chefes (<= 33B) (parte 2)",
+  "items": [
+    {
+      "id": "en_120",
+      "jp": "プラズマ･ステーカー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_121",
+      "jp": "ジャンクトルーパー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_122",
+      "jp": "アイス･ハルピュイア",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_123",
+      "jp": "オストリッチ･ウイング",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_124",
+      "jp": "アルメド･レール",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_125",
+      "jp": "ブラグバルー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_126",
+      "jp": "火鎖地蔵",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_127",
+      "jp": "ネーミング",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_128",
+      "jp": "ブラッド･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_129",
+      "jp": "ソード･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_130",
+      "jp": "グラープ･ヴァンプ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_131",
+      "jp": "マジック･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_132",
+      "jp": "マッド･ソンブレロ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_133",
+      "jp": "グラープ･ディガー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_134",
+      "jp": "アインストヴルツェル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_135",
+      "jp": "アインストオンケル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_136",
+      "jp": "アインストゴルト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_137",
+      "jp": "羅刹機プロクス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_138",
+      "jp": "羅刹機リトス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_139",
+      "jp": "羅刹機ヒュドール",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_140",
+      "jp": "羅刹機スキアー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_141",
+      "jp": "百々目ちゃん",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_142",
+      "jp": "テルティウム･ドール",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_143",
+      "jp": "ハンドレッド･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_144",
+      "jp": "ブラック･ウィドー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_145",
+      "jp": "ブラッディ･マスク",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_146",
+      "jp": "ホーンド･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_147",
+      "jp": "チリング･イエティ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_148",
+      "jp": "裁判書",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_149",
+      "jp": "バイブル･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_150",
+      "jp": "死者の書",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_151",
+      "jp": "ネクロン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_152",
+      "jp": "オミコン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_153",
+      "jp": "エスクード･マスター",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_154",
+      "jp": "シールド･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_155",
+      "jp": "グラープ･キーパー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_156",
+      "jp": "ワンダリング･ソウル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_157",
+      "jp": "メデューサ･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_158",
+      "jp": "フライング･マイン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_159",
+      "jp": "ロック･リーパー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_160",
+      "jp": "ピンギーノ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_161",
+      "jp": "トーピドー･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_162",
+      "jp": "天蛙",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_163",
+      "jp": "アーマー･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_164",
+      "jp": "ルビー･トード",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_165",
+      "jp": "ホロースパイン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_166",
+      "jp": "フロスト･ラティメリア",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_167",
+      "jp": "フォスル･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_168",
+      "jp": "ミュータント･イーター",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_169",
+      "jp": "アパタイト･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_170",
+      "jp": "ビッグマウス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_171",
+      "jp": "盗掘団･団長",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_172",
+      "jp": "アイスベルク監獄･看守",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_173",
+      "jp": "バッド･ブロイラー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_174",
+      "jp": "ファッティ･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_175",
+      "jp": "エメラルド･ドラグーン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_176",
+      "jp": "ワイバーン･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_177",
+      "jp": "黒炎龍",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_178",
+      "jp": "獣羅･侵攻隊",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_179",
+      "jp": "獣羅･偵察隊",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_180",
+      "jp": "ガンホルス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_181",
+      "jp": "カラス天狗",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_182",
+      "jp": "ビーク･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_183",
+      "jp": "当鬼",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_184",
+      "jp": "面鬼",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_185",
+      "jp": "オーガ･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_186",
+      "jp": "ソルシエール",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_187",
+      "jp": "地縛霊",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_188",
+      "jp": "グラープ･ゴースト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_189",
+      "jp": "グラープ･ゴーレム",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_190",
+      "jp": "エメラルド･ガーディアン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_191",
+      "jp": "ジュエル･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_192",
+      "jp": "ヴァルナカナイ守備隊",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_193",
+      "jp": "フロスト･セイレーン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_194",
+      "jp": "レディ･トリトン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_195",
+      "jp": "ランプ･スピリット",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_196",
+      "jp": "リトル･ジン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_197",
+      "jp": "シャドウ･サンダー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_198",
+      "jp": "スカル･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_199",
+      "jp": "リビング･コープス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_200",
+      "jp": "マリナーズ･ゴースト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_201",
+      "jp": "ブラッディ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_202",
+      "jp": "上級修羅兵(男)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_203",
+      "jp": "中級修羅兵(男)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_204",
+      "jp": "中級修羅兵(女)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_205",
+      "jp": "修羅･諜報員(女)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_206",
+      "jp": "上級修羅兵(女)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_207",
+      "jp": "チューブ･ライダー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_208",
+      "jp": "グラープ･パトロール",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_209",
+      "jp": "サーファー･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_210",
+      "jp": "ＷＲ･ゴールド重装型",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_211",
+      "jp": "ＷＲ･レッド重装型",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_212",
+      "jp": "ＷＲ･ブルー重装型",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_213",
+      "jp": "羅刹機クロノス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_214",
+      "jp": "羅刹機アルコンテス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_215",
+      "jp": "アシェン(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_216",
+      "jp": "ハーケン(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_217",
+      "jp": "ヘイムレン･シルバート（一章）",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_218",
+      "jp": "？？？（百夜１０章）",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

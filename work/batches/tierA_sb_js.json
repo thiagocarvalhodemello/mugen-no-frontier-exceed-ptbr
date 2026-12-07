@@ -1,0 +1,448 @@
+{
+  "batch": "tierA_sb_js",
+  "tier": "A",
+  "description": "Registro de objetivos / diário de missão (sb/js)",
+  "items": [
+    {
+      "id": "sb_js_00000",
+      "jp": "ネージュの故郷の城「エスピナ城」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00001",
+      "jp": "調査のため、<n>「ジャイアント・マーカス号？」内部へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00002",
+      "jp": "ＫＯＳ－ＭＯＳを「シュラーフェン・<n>セレスト」まで案内するため、<n>「滅魏城」方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00003",
+      "jp": "ＫＯＳ－ＭＯＳを「シュラーフェン・<n>セレスト」まで案内するため、<n>「ミラビリス城」方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00004",
+      "jp": "楠舞皇に会うため、「武酉城」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00005",
+      "jp": "神夜に会うため、「不死桜」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00006",
+      "jp": "新フォルミッドヘイム方面に戻るため、<n>「ヴァルナ・ストリート」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00007",
+      "jp": "鞠音がいる「ネバーランド・前部」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00008",
+      "jp": "Ｗ０６を追って、<n>「ネバーランド･前部」の深部へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00009",
+      "jp": "『ティンク･アベル』が設置されている<n>「ネバーランド･前部」の<n>レベル５ブロックへ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00010",
+      "jp": "『ティンク・アベル』が設置されている<n>「ネバーランド･前部」の<n>レベル５ブロックへ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00011",
+      "jp": "煙が出ている「エスメラルダ城塞」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00012",
+      "jp": "爆発が起きた「エスメラルダ城塞」内部へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00013",
+      "jp": "ヘイムレンを追って、<n>再び「ヴァルナ・ストリート」を通り<n>「ドゥルセウス封墓」方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00014",
+      "jp": "アグラッドヘイムが狙っていると思われる<n>「ドゥルセウス封墓」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00015",
+      "jp": "情報を集めるために、すぐ西にある<n>「龍寓島」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00016",
+      "jp": "ＫＯＳ－ＭＯＳと合流するため、<n>「シュラーフェン・セレスト」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00017",
+      "jp": "「シュラーフェン・セレスト」の更に奥へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00018",
+      "jp": "「ツァイト・クロコディール」を目指し、<n>「ミラビリス城」方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00019",
+      "jp": "高エネルギー反応があった<n>「新ロストエレンシア 南東部」の<n>黒石付近へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00020",
+      "jp": "鞠音がいる「ネバーランド・後部」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00021",
+      "jp": "「ネバーランド･後部」の<n>レベル３ブロックへ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00022",
+      "jp": "鞠音がいる「アブリエータ城」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00023",
+      "jp": "「メギ・エルフェテイル 北西部」の<n>「ツァイト・クロコディール」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00024",
+      "jp": "エネルギー反応がある「ミラビリス城」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00025",
+      "jp": "「ミラビリス城」から外に出て、<n>北側の橋方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00026",
+      "jp": "謎の力を感じる「滅魏城」方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00027",
+      "jp": "謎の力を感じる「滅魏城」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00028",
+      "jp": "ハウゼン家の居城「エスピナ城」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00029",
+      "jp": "「バレリアネア塔」を目指し<n>「新フォルミッドヘイム」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00030",
+      "jp": "「バレリアネア塔」に入るため、<n>転移装置のある「オリトリア北塔」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00031",
+      "jp": "「バレリアネア塔」の最上階へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00032",
+      "jp": "「オリトリア北塔」の電磁バリアへ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00033",
+      "jp": "転移装置を使って<n>「ヴィルキュアキント」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00034",
+      "jp": "ジョーンがいる<n>「トレイデル・シュタット」方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00035",
+      "jp": "「氷原」を確認するため<n>「新ロストエレンシア」南西部方面へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00036",
+      "jp": "ジョーンに相談するため<n>「トレイデル・シュタット」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00037",
+      "jp": "「新ロストエレンシア 南西部」の<n>氷原につながっている<n>「トレイデル・ボーデン」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00038",
+      "jp": "「新ロストエレンシア 南西部」の<n>氷原にある港へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00039",
+      "jp": "「波国 北部」にある<n>「アイスベルク監獄」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00040",
+      "jp": "状況報告のため、<n>シンディのいる「覇龍の塔」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00041",
+      "jp": "各地の異変に関係があると思われる<n>「不死桜」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00042",
+      "jp": "「不死桜」と繋がった<n>「アグラッドヘイム」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00043",
+      "jp": "奥にそびえる<n>「シュテルベン・シュロス」へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_js_00044",
+      "jp": "「シュテルベン・シュロス」内部へ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    }
+  ]
+}

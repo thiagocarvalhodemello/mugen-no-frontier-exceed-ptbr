@@ -1,0 +1,889 @@
+{
+  "batch": "tierB_battle_dat_007",
+  "tier": "B",
+  "description": "Golpes normais, apoios e ataques supremos (parte 7)",
+  "items": [
+    {
+      "id": "bdat_0840",
+      "jp": "フレイムフレア",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0841",
+      "jp": "エメラルド・ドラグーン",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0842",
+      "jp": "ワイバーン･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0843",
+      "jp": "ワイバーン･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0844",
+      "jp": "ワイバーン・ヘリアル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0845",
+      "jp": "黒炎龍１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0846",
+      "jp": "黒炎龍２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0847",
+      "jp": "獣羅･先遣隊１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0848",
+      "jp": "獣羅･先遣隊２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0849",
+      "jp": "獣羅･侵攻隊１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0850",
+      "jp": "獣羅･侵攻隊２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0851",
+      "jp": "獣羅･偵察隊１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0852",
+      "jp": "獣羅･偵察隊２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0853",
+      "jp": "ガンホルス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0854",
+      "jp": "ガンホルス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0855",
+      "jp": "一斉掃射",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0856",
+      "jp": "ガンホルス",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0857",
+      "jp": "カラス天狗１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0858",
+      "jp": "カラス天狗２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0859",
+      "jp": "カラス天狗",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0860",
+      "jp": "ビーク･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0861",
+      "jp": "ビーク･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0862",
+      "jp": "当鬼１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0863",
+      "jp": "当鬼２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0864",
+      "jp": "鬼火(仮)",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0865",
+      "jp": "当鬼",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0866",
+      "jp": "面鬼１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0867",
+      "jp": "面鬼２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0868",
+      "jp": "鬼火",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0869",
+      "jp": "面鬼",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0870",
+      "jp": "オーガ･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0871",
+      "jp": "オーガ･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0872",
+      "jp": "ソルシエール１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0873",
+      "jp": "ソルシエール２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0874",
+      "jp": "全体魔法(仮)",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0875",
+      "jp": "ソルシエール",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0876",
+      "jp": "地縛霊１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0877",
+      "jp": "地縛霊２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0878",
+      "jp": "グラープ･ゴースト１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0879",
+      "jp": "グラープ･ゴースト２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0880",
+      "jp": "グラープ･ゴーレム１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0881",
+      "jp": "グラープ･ゴーレム２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0882",
+      "jp": "ブリックブリット",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0883",
+      "jp": "グラープ・ゴーレム",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0884",
+      "jp": "エメラルド･ガーディアン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0885",
+      "jp": "エメラルド･ガーディアン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0886",
+      "jp": "ジュエル･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0887",
+      "jp": "ジュエル･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0888",
+      "jp": "ジュエルブリット",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0889",
+      "jp": "ジュエル・ヘリアル",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0890",
+      "jp": "ヴァルナカナイ守備隊１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0891",
+      "jp": "ヴァルナカナイ守備隊２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0892",
+      "jp": "メイルシュトローム(仮)",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0893",
+      "jp": "ヴァルナカナイ守備隊",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0894",
+      "jp": "フロスト･セイレーン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0895",
+      "jp": "フロスト･セイレーン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0896",
+      "jp": "レディ･トリトン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0897",
+      "jp": "レディ･トリトン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0898",
+      "jp": "トライデントストーム",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0899",
+      "jp": "レディ・トリトン",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0900",
+      "jp": "ランプ･スピリット１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0901",
+      "jp": "ランプ･スピリット２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0902",
+      "jp": "神鳴(仮)",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0903",
+      "jp": "ランプ・スピリット",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0904",
+      "jp": "リトル･ジン１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0905",
+      "jp": "リトル･ジン２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0906",
+      "jp": "リトル・ジン",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0907",
+      "jp": "シャドウ･サンダー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0908",
+      "jp": "シャドウ･サンダー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0909",
+      "jp": "スカル･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0910",
+      "jp": "スカル･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0911",
+      "jp": "リビング･コープス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0912",
+      "jp": "リビング･コープス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0913",
+      "jp": "マリナーズ･ゴースト１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0914",
+      "jp": "マリナーズ･ゴースト２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0915",
+      "jp": "ブラッディ１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0916",
+      "jp": "ブラッディ２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0917",
+      "jp": "下級修羅兵(男)１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0918",
+      "jp": "下級修羅兵(男)２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0919",
+      "jp": "上級修羅兵(男)１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0920",
+      "jp": "上級修羅兵(男)２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0921",
+      "jp": "剛覇弾",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0922",
+      "jp": "上級修羅兵（男）",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0923",
+      "jp": "中級修羅兵(男)１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0924",
+      "jp": "中級修羅兵(男)２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0925",
+      "jp": "中級修羅兵（男）",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0926",
+      "jp": "中級修羅兵(女)１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0927",
+      "jp": "中級修羅兵(女)２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0928",
+      "jp": "覇斬爪",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0929",
+      "jp": "中級修羅兵（女）",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0930",
+      "jp": "修羅･諜報員(女)１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0931",
+      "jp": "修羅･諜報員(女)２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0932",
+      "jp": "上級修羅兵(女)１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0933",
+      "jp": "上級修羅兵(女)２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0934",
+      "jp": "上級修羅兵（女）",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0935",
+      "jp": "チューブ･ライダー１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0936",
+      "jp": "チューブ･ライダー２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0937",
+      "jp": "ウェーブライド",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0938",
+      "jp": "チューブ・ライダー",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0939",
+      "jp": "グラープ･パトロール１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0940",
+      "jp": "グラープ･パトロール２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0941",
+      "jp": "グラープ・パトロール",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0942",
+      "jp": "サーファー･ヘリアル１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0943",
+      "jp": "サーファー･ヘリアル２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0944",
+      "jp": "ＷＲ･ゴールド重装型１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0945",
+      "jp": "ＷＲ･ゴールド重装型２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0946",
+      "jp": "ＷＲ･ゴールド重装型",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0947",
+      "jp": "ＷＲ･レッド重装型１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0948",
+      "jp": "ＷＲ･レッド重装型２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0949",
+      "jp": "ＷＲ･レッド重装型",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0950",
+      "jp": "ＷＲ･ブルー重装型１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0951",
+      "jp": "ＷＲ･ブルー重装型２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0952",
+      "jp": "ＷＲ･ブルー重装型",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0953",
+      "jp": "羅刹機クロノス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0954",
+      "jp": "羅刹機クロノス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0955",
+      "jp": "羅刹蒼雷覇",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0956",
+      "jp": "羅刹機クロノス",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0957",
+      "jp": "羅刹機アルコンテス１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0958",
+      "jp": "羅刹機アルコンテス２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0959",
+      "jp": "羅刹紅雷覇",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0960",
+      "jp": "羅刹機アルコンテス",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0961",
+      "jp": "攻撃１",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0962",
+      "jp": "攻撃２",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0963",
+      "jp": "攻撃３",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0964",
+      "jp": "攻撃４",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0965",
+      "jp": "攻撃５",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

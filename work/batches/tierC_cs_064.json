@@ -1,0 +1,644 @@
+{
+  "batch": "tierC_cs_064",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 64)",
+  "items": [
+    {
+      "id": "sb_cs_09450",
+      "jp": "シナリオカウンター<n>？＊＿＊＊＊",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sb_cs_09451",
+      "jp": "シナリオカウンター<n>＊？＿＊＊＊",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sb_cs_09452",
+      "jp": "シナリオカウンター<n>＊＊＿？＊＊",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sb_cs_09453",
+      "jp": "シナリオカウンター<n>＊＊＿＊？＊",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sb_cs_09454",
+      "jp": "シナリオカウンター<n>＊＊＿＊＊？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "sb_cs_09455",
+      "jp": "　%d",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%d"
+      ]
+    },
+    {
+      "id": "sb_cs_09456",
+      "jp": "数値",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09457",
+      "jp": "<s>　０<s>　１<s>　２<s>　３<s>　４<s>　５<s>　６<s>　７<s>　８<s>　９",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09458",
+      "jp": "<s>　アレディ<s>　ネージュ<s>　ハーケン<s>　神夜<s>　アシェン<s>　錫華姫<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09459",
+      "jp": "錫華姫",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09460",
+      "jp": "<s>　零児<s>　小牟<s>　ＫＯＳ－ＭＯＳ<s>　アクセル＆アルフィミィ<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09461",
+      "jp": "アクセル＆アルフィミィ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09462",
+      "jp": "パーティメンバー追加",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09463",
+      "jp": "パーティメンバー削除",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09464",
+      "jp": "<s>　アルクオン<s>　フェイクライド<s>　ファントム<s>　ナハト<s>　アーベント<s>　アークゲイン<s>　戻る<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09465",
+      "jp": "ヴァイス",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09466",
+      "jp": "<s>　ファイターロア<s>　Ｍ．Ｏ．Ｍ．Ｏ．<s>　Ｔ－ｅｌｏｓ<s>　沙夜<s>　エイゼル<s>　カッツェ<s>　戻る<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09467",
+      "jp": "ファイターロア",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09468",
+      "jp": "Ｍ．Ｏ．Ｍ．Ｏ．",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09469",
+      "jp": "<s>　ヘンネ<s>　キュオン<s>　琥魔<s>　ドロシー<s>　アン<s>　マークハンター<s>　戻る<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09470",
+      "jp": "マークハンター",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09471",
+      "jp": "支援メンバー追加",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09472",
+      "jp": "支援メンバー削除",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09473",
+      "jp": "シンボルキャラ変更",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09474",
+      "jp": "<s>　アレディ<s>　アシェン<s>　ハーケン<s>　アクセル<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09475",
+      "jp": "全パーティメンバー追加<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09476",
+      "jp": "全支援メンバー追加<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09477",
+      "jp": "<s>　パーティメンバー追加<s>　パーティメンバー削除<s>　支援メンバー追加<s>　支援メンバー削除<s>　シンボルアイコン変更<s>　全パーティメンバー追加<s>　全支援メンバー追加<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09478",
+      "jp": "シンボルアイコン変更",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09479",
+      "jp": "全パーティメンバー追加",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09480",
+      "jp": "全支援メンバー追加",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09481",
+      "jp": "パーティ関連ＮＰＣ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09482",
+      "jp": "<s>　便利コマンド<s>　賞金首手配書Ａ～Ｈ<s>　賞金首手配書Ｉ～Ｏ<s>　手配書全部ちょーだい！<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09483",
+      "jp": "便利コマンド",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09484",
+      "jp": "賞金首手配書Ａ～Ｈ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09485",
+      "jp": "賞金首手配書Ｉ～Ｏ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09486",
+      "jp": "手配書を全部<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09487",
+      "jp": "<s>　オズマゴス入手<s>　クリアフラグＯＮ<s>　１０万Ｇ入手<s>　ＳＥテスト<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09488",
+      "jp": "黒石を壊せるように<n>してやったぞよ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09489",
+      "jp": "クリアフラグを立てたぞよ<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09490",
+      "jp": "よいよい。<n>１０万Ｇ持って行くがよいぞよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09491",
+      "jp": "ＳＥぞよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09492",
+      "jp": "<s>　賞金首Ａ手配書<s>　賞金首Ｂ手配書<s>　賞金首Ｃ手配書<s>　賞金首Ｄ手配書<s>　賞金首Ｅ手配書<s>　賞金首Ｆ手配書<s>　賞金首Ｇ手配書<s>　賞金首Ｈ手配書<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09493",
+      "jp": "賞金首Ａ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09494",
+      "jp": "賞金首Ｂ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09495",
+      "jp": "賞金首Ｃ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09496",
+      "jp": "賞金首Ｄ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09497",
+      "jp": "賞金首Ｅ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09498",
+      "jp": "賞金首Ｆ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09499",
+      "jp": "賞金首Ｇ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09500",
+      "jp": "賞金首Ｈ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09501",
+      "jp": "<s>　賞金首Ｉ手配書<s>　賞金首Ｊ手配書<s>　賞金首Ｋ手配書<s>　賞金首Ｌ手配書<s>　賞金首Ｍ手配書<s>　賞金首Ｎ手配書<s>　賞金首Ｏ手配書<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09502",
+      "jp": "賞金首Ｉ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09503",
+      "jp": "賞金首Ｊ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09504",
+      "jp": "賞金首Ｋ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09505",
+      "jp": "賞金首Ｌ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09506",
+      "jp": "賞金首Ｍ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09507",
+      "jp": "賞金首Ｎ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09508",
+      "jp": "賞金首Ｏ手配書を<n>持って行けばいいぞよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09509",
+      "jp": "便利ＮＰＣ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09510",
+      "jp": "デバッグルーム２<f30>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f30>"
+      ]
+    },
+    {
+      "id": "sb_cs_09511",
+      "jp": "バトルチェックＮＰＣ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09512",
+      "jp": "まだ作ってないよ<n>必要になったら頑張るかもね<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09513",
+      "jp": "<s>　パーティメンバー追加<s>　パーティメンバー削除<s>　支援メンバー追加<s>　支援メンバー削除<s>　シンボルアイコン変更<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    }
+  ]
+}

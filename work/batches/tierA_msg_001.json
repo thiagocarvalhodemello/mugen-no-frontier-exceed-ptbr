@@ -1,0 +1,1189 @@
+{
+  "batch": "tierA_msg_001",
+  "tier": "A",
+  "description": "Mensagens de sistema, menus e bios (msg.bin) (parte 1)",
+  "items": [
+    {
+      "id": "main_001",
+      "jp": "戦乱渦巻く“修羅”の一族の国「波国」で、<n>幼い頃から戦いの中で生きてきた闘士。<n>１７歳という若さながら、「機神拳」と<n>「覇皇拳」を体得している格闘技の達人で、<n>“剛錬(ごうれん)のアレディ”という<n>二つ名を持つ。手足の鎧は「轟魔」という。<n>性格は生真面目で、何事も己を鍛える<n>“修練”と結び付けてしまう癖がある。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_002",
+      "jp": "過去の大戦『１０年戦争』後、次元転移に<n>巻き込まれて「波国」へ飛ばされていた<n>妖精族の名家“ハウゼン家”の姫。<n>修羅たちと戦乱の中を生き抜き、再び<n>エンドレス･フロンティアに帰還を果たす。<n>気が強く、少々わがままな性格の１１７歳。<n>言葉の頭に「ド」を付ける口癖がある。<n>武器は巨大な魔法槍『フェイスレイヤー』。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_003",
+      "jp": "機械文明が発達した国、ロストエレンシア<n>出身のバウンティーハンター。２３歳。<n>地上戦艦ツァイト･クロコディールの艦長<n>で“さすらいの賞金稼ぎ”の二つ名を持つ。<n>クールでニヒルな性格で“ＯＫ”が口癖。<n>かつて、クロスゲートを暴走させた<n>「アインスト」を撃ち、世界が融合する<n>きっかけを作った“世界を創り変えた男”。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_004",
+      "jp": "桜の美しい和の国、神楽天原に武酉城を<n>構える皇族“楠舞家”の姫。１８歳。<n>世間知らずで天然系のおっとりとした<n>性格で、「～極まりないです」が口癖。<n>身の丈ほどもある霊刀「護式･斬冠刀」を<n>使いこなせる他、母親ゆずりの強い霊力で<n>武酉城の背後にそびえる巨木“不死桜”の<n>霊力を解放することができる。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_005",
+      "jp": "ハーケンの部下である戦闘用アンドロイド。<n>アンドロイドだが、やや人間臭く、毒舌。<n>無表情で落ち着いているが、熱暴走による<n>処理能力向上プログラム「コードＤＴＤ」<n>を発動すると、明るく無邪気な性格になる。<n>ワイヤー式ナックルや脚部の散弾銃で戦う。<n>その正体は、異世界から来た戦艦に積載<n>されていた戦闘用アンドロイド“Ｗ０７”。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_006",
+      "jp": "現在は和解しているが、かつて人間と<n>対立していた神楽天原の式鬼一族の姫で、<n>神夜のお目付け役。年齢は不詳。<n>冷静で落ち着いており、やや傲慢な性格。<n>「よいよい」「わらわ的には～」が口癖。<n>“伝統攻芸･戦術からくり”と呼ばれる<n>ロボット『邪鬼銃王(ジャキガンオー)』を<n>繰り糸で操って、踊りながら戦う。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_007",
+      "jp": "超常現象に対処する、日本政府の特務機関<n>「森羅」のエージェント。２４歳。<n>冷静沈着だが相棒のせいかツッコミが早い。<n>口癖は「そいつは重畳(ちょうじょう)」。<n>二本の日本刀、二丁の銃を駆使して戦う<n>「護業抜刀法」の使い手。<n>頭の傷は、１０年前、敵対する妖魔の組織<n>「逢魔」のエージェントに受けたもの。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_008",
+      "jp": "超常現象に対処する、日本政府の特務機関<n>「森羅」のエージェント。仙狐(せんこ)と<n>呼ばれる狐の妖怪であり、年齢は７６５歳。<n>性格は明るく能天気。口癖は「ほれほれ」。<n>アニメ、漫画、インターネット、コスプレ、<n>プロレス観戦などのオタク趣味を好む。<n>エージェントとしては優秀で、仕込み刀と<n>二丁の拳銃、そして妖術を駆使して戦う。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_009",
+      "jp": "Ｔ.Ｃ.４７００年代の未来世界から来た、<n>ヴェクター･インダストリー社製の戦闘用<n>アンドロイド「対グノーシス専用ヒト型<n>掃討兵器ＫＰ－Ｘ」のＶｅｒ.４。<n>数多くの外部兵装、内蔵兵装を持つ。<n>人間的な感情はなく、無表情で無機質だが、<n>解析不能のブラックボックスがあり、時折<n>慈愛に満ちた表情を見せることがある。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_010",
+      "jp": "異世界から転移してきた記憶喪失の二人組。<n>アクセルは明朗快活な楽天家タイプだが、<n>アルフィミィによると、性格が転移前と<n>異なるとのこと。口癖は「～、これが」。<n>アルフィミィはおっとりと静かな性格で、<n>やや天然系。口癖は「～ですの」。<n>不思議な力を持っており、自分が人間では<n>ないということを認識している。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_011",
+      "jp": "全表示",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_012",
+      "jp": "ＨＰ回復",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_013",
+      "jp": "ＳＰ回復",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_014",
+      "jp": "ＣＯＭ回復",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_015",
+      "jp": "異常回復",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_016",
+      "jp": "その他",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_017",
+      "jp": "共通装備",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_018",
+      "jp": "専用装備",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_019",
+      "jp": "特殊技能",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_020",
+      "jp": "必殺技・特殊技",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_021",
+      "jp": "技設定変更",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_022",
+      "jp": "変更開始",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_023",
+      "jp": "変更確定",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_024",
+      "jp": "技設定変更",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_025",
+      "jp": "設定",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_026",
+      "jp": "技セット%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s"
+      ]
+    },
+    {
+      "id": "main_027",
+      "jp": "Ａ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_028",
+      "jp": "説明",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_029",
+      "jp": "初期化中です。<n>電源を切らないでください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_030",
+      "jp": "初期化できませんでした。<n>電源を切って、<n>カードを差し込み直してください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_031",
+      "jp": "ロードできませんでした。<n>電源を切って、<n>カードを差し込み直してください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_032",
+      "jp": "セーブできませんでした。<n>電源を切って、<n>カードを差し込み直してください。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_033",
+      "jp": "%s%02d のデータは破損しています。<n>データを削除しました。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s",
+        "%02d",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_034",
+      "jp": "データ選択位置が破損しています。<n>データ選択位置を初期化しました。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_035",
+      "jp": "マップメニュー<n>「システム／ゲーム設定」に<n><c1>＜ＢＧＭ再生＞<cf>が追加されました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "main_036",
+      "jp": "マップメニュー<n>「システム／ゲーム設定」に<n><c1>＜バトルＢＧＭ設定＞<cf>が追加されました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "main_037",
+      "jp": "支援効果『%s』",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s"
+      ]
+    },
+    {
+      "id": "main_038",
+      "jp": "防御",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_039",
+      "jp": "逃走",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_040",
+      "jp": "逃走失敗",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_041",
+      "jp": "LEVEL UP／%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s"
+      ]
+    },
+    {
+      "id": "main_042",
+      "jp": "<c1>＜通常技＞<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_043",
+      "jp": "<c1>＜必殺技＞<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_044",
+      "jp": "<c7>性能強化:<cf>「威力Ｓ＋」→「威力ＳＳ」",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c7>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "main_045",
+      "jp": "<c1>＜特殊技＞<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_046",
+      "jp": "<c1>＜合体技＞<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_047",
+      "jp": "<c1>＜精神コマンド＞<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_048",
+      "jp": "<c1>＜特殊技能＞<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_049",
+      "jp": "<c1>［装備･武装］<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_050",
+      "jp": "<c1>［装備･防具］<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_051",
+      "jp": "<c1>［装備･アクセサリ］<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_052",
+      "jp": "<c1>［消費アイテム］<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_053",
+      "jp": "<c1>［貴重品］<cf>%s",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "%s"
+      ]
+    },
+    {
+      "id": "main_054",
+      "jp": "新しく追加された“通常攻撃技”は、<n>バトル／マップメニューの<n><n><c1>＜技＞→＜技設定変更＞<cf><n><n>で技に設定することで、はじめて<n>使用可能となります。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_055",
+      "jp": "特殊技選択",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_056",
+      "jp": "必殺技確認",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_057",
+      "jp": "発動中精神",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_058",
+      "jp": "支援キャラ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_059",
+      "jp": "交代を行うと、前衛から後衛に下がった<n>キャラクターにかかっていた状態異常と<n>精神コマンドは解除されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "main_060",
+      "jp": "敵全体",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "main_061",
+      "jp": "味方全体",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_000",
+      "jp": "ランダム %d 体",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%d"
+      ]
+    },
+    {
+      "id": "sub_001",
+      "jp": " Ａ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_002",
+      "jp": "装備アイテム（武装）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_003",
+      "jp": "装備アイテム（防具）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_004",
+      "jp": "装備アイテム（アクセサリ）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_005",
+      "jp": "消費アイテム",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_006",
+      "jp": "貴重品",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_007",
+      "jp": "何も入ってない<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_008",
+      "jp": "%s<n>“%s”を手に入れた<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s",
+        "<n>",
+        "%s",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_009",
+      "jp": "%s<n><c1>“%s”<cf>を手に入れた<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s",
+        "<n>",
+        "<c1>",
+        "%s",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_010",
+      "jp": "G%dを手に入れた<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%d",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_011",
+      "jp": "必殺",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_012",
+      "jp": "特殊",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_013",
+      "jp": "%sが、%s技<n><c1>＜%s＞<cf><n>を使えるようになりました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "%s",
+        "%s",
+        "<n>",
+        "<c1>",
+        "%s",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sub_014",
+      "jp": "<s>　精神コマンド<s>　技／技設定<s>　アイテム<s>　装備<s>　編成／模擬戦<s>　ステータス<%s>　状況確認<s>　システム<%s>　セーブ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<%s>",
+        "<s>",
+        "<%s>"
+      ]
+    },
+    {
+      "id": "sub_015",
+      "jp": "マップメニュー",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_016",
+      "jp": "精神コマンド",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_017",
+      "jp": "技／技設定",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_018",
+      "jp": "通常技・援護技",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_019",
+      "jp": "[援]",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_020",
+      "jp": "技設定を変更できます。現在設定されている<n>技セットは「<c1>%s<cf>」です。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "%s",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "sub_021",
+      "jp": "アイテム",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_022",
+      "jp": "消費アイテム",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_023",
+      "jp": "武装",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_024",
+      "jp": "防具",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_025",
+      "jp": "アクセサリ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_026",
+      "jp": "貴重品",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_027",
+      "jp": "装備",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_028",
+      "jp": "ＨＰ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_029",
+      "jp": "ＳＰ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_030",
+      "jp": "ＡＴＫ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_031",
+      "jp": "ＤＥＦ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_032",
+      "jp": "ＳＰＤ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_033",
+      "jp": "ＴＥＣ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_034",
+      "jp": "ＣＲＴ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_035",
+      "jp": "ＥＶＡ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_036",
+      "jp": "ＧＲＤ系",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_037",
+      "jp": "編成／模擬戦",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_038",
+      "jp": "隊列",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_039",
+      "jp": "隊列変更",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_040",
+      "jp": "支援設定",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_041",
+      "jp": "模擬戦",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_042",
+      "jp": "隊列の変更を行えます。<n>FRONTは前衛として戦闘<n>を行い、BACKは後衛と<n>して援護にまわります。<n>４人以下の時は、FRONT<n>だけの設定となります。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_043",
+      "jp": "戦闘時に支援攻撃を行う<n>支援キャラの設定ができ<n>ます。FRONTのキャラに<n>設定された支援キャラは<n>戦闘時に登場させて支援<n>攻撃を繰り出せます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_044",
+      "jp": "模擬戦（トレーニング<n>バトル）を行うことが<n>できます。各種条件設定<n>を行った上で、Ａボタン<n>を押すと、模擬戦が開始<n>されます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_045",
+      "jp": "－－－－－－－",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_046",
+      "jp": "支援キャラクターが設定されていません。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_047",
+      "jp": "<c2>%sの<n>支援設定が解除されました。<cf>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c2>",
+        "%s",
+        "<n>",
+        "<cf>"
+      ]
+    },
+    {
+      "id": "sub_048",
+      "jp": "＜支援設定を解除する＞",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_049",
+      "jp": "現在はプレイヤーキャラ<n>クターが１人しかいない<n>ため、隊列の変更を行う<n>ことができません。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_050",
+      "jp": "現在は支援キャラクター<n>が誰もいないため、支援<n>キャラクターの設定を<n>行うことができません。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_051",
+      "jp": "現在は模擬戦（トレー<n>ニングバトル）を行う<n>ことができません。<n>（街の中や特定の場所<n>では模擬戦を行うことが<n>できません）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_052",
+      "jp": "　敵の重さ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_053",
+      "jp": "　敵のブロック",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_054",
+      "jp": "　敵の強制回避",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_055",
+      "jp": "普通",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_056",
+      "jp": "重い",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_057",
+      "jp": "なし",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_058",
+      "jp": "あり",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_059",
+      "jp": "各種条件設定を行った上で、Ａボタンを<n>押すと、模擬戦が開始されます。<n>敵を倒す、味方全員がダウン状態になる、<n>または“逃走”すると模擬戦を終了します。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_060",
+      "jp": "<s>　はい<s>　いいえ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_061",
+      "jp": "隊列設定や支援設定を<n>終えて、ボスとの戦闘<n>に入りますか？<n>（「いいえ」を選ぶと、<n>編成画面に戻ります）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "sub_062",
+      "jp": "　参加メンバー",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_063",
+      "jp": "全員参加",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_064",
+      "jp": "チュートリアル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_065",
+      "jp": "システム",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_066",
+      "jp": "項目選択",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sub_067",
+      "jp": "<s>　チュートリアル<s>　ゲーム設定<s>　タイトル画面に戻る",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sub_068",
+      "jp": "操作方法やメニュー項目の説明など、この<n>ゲームの遊び方を確認できます。",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    }
+  ]
+}

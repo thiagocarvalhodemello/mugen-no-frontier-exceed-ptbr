@@ -1,0 +1,1479 @@
+{
+  "batch": "tierC_cs_016",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 16)",
+  "items": [
+    {
+      "id": "sb_cs_02250",
+      "jp": "ここにあるのは、<n>ＫＯＳ－ＭＯＳの調整槽だけか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02251",
+      "jp": "アグラッドヘイムの連中は、<n>転移が可能なゲートに執着していた。<n>……間違いないな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02252",
+      "jp": "わしが呼び出されたのも、<n>お菓子大好き娘がいた、<n>墓所のクロスゲートじゃったし……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02253",
+      "jp": "巨大な鉄の船にあった、瞬転装置……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02254",
+      "jp": "ミラビリス城にあった、<n>時計の形をした門……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02255",
+      "jp": "すべてにアグラッドヘイムは<n>関係しています。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02256",
+      "jp": "では、このクロスゲート消失にも……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02257",
+      "jp": "そう考えるのが妥当よ。<n>先を急いだ方がよさそうネ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02258",
+      "jp": "<n><c1>ＫＯＳ－ＭＯＳ<cf>が仲間になった！<f180>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<f180>"
+      ]
+    },
+    {
+      "id": "sb_cs_02259",
+      "jp": "ＫＯＳ－ＭＯＳの調整槽が置かれている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02260",
+      "jp": "世界と世界を繋ぐ門、クロスゲートがある。<n>壊れてしまったようだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02261",
+      "jp": "クロスゲートが消えてしまっている。<n>何が起きたのだろう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02262",
+      "jp": "ここに来るまでの地面の穴……<n>かなりデカいのが開いてたな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02263",
+      "jp": "うむ、ものすごい地雷が<n>使われたかのようじゃったの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02264",
+      "jp": "エスピナ城に仕掛けられた、<n>“ヴェルトバオムの芽”と呼ばれる<n>植物のまわりに開いた床の穴……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02265",
+      "jp": "そして、彼らとの交戦中に瞬転した、<n>我が波国の大地……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02266",
+      "jp": "状況はまったく同じ。<n>アグラッドヘイム……好き勝手に<n>やってくれてるわねェ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02267",
+      "jp": "敵の目的に関しての<n>予測はできているのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02268",
+      "jp": "さっき見た、北西塔のクロスゲート消失が<n>アグラッドヘイムの仕業だとしたら……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02269",
+      "jp": "アグラッドの本隊が、<n>どこを目指しているのかは見当がつくね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02270",
+      "jp": "フォルミッドヘイムの中枢……<n>バレリアネア塔の最上階ネ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02271",
+      "jp": "あそこには、まだ生きている<n>クロスゲートがあっちゃいまするのです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02272",
+      "jp": "エイゼルがいるから大丈夫だと思うけど、<n>こんなパワーを使われちゃったら……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02273",
+      "jp": "守りきれぬやもしれぬな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02274",
+      "jp": "これ以上、帰るための方法を<n>奪われるのは面白くないわ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02275",
+      "jp": "ああ。それに、奪われたゲートが<n>何に使われるのかもわからん。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02276",
+      "jp": "さくさくと目的地に向かった方が<n>よろしいですの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02277",
+      "jp": "そうね、急ぎましょ。<n>バレリアネア塔は、ここを南側に<n>出てすぐよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02278",
+      "jp": "正面に見える転移装置はどうなんだい？<n>あれで乗り込めるならラクなんだが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02279",
+      "jp": "アレは城内につながってはいるんだけど、<n>最上階へは行けないのよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02280",
+      "jp": "それじゃ意味がありませんわねえ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02281",
+      "jp": "お宝探しにはいいかも知れんがニャア。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02282",
+      "jp": "状況が状況だから、<n>海賊行為をする気にもなれないけど……<n>アイテムは手に入れておくべきかもねえ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02283",
+      "jp": "どちらに行くにしても……<n>今、エイゼルさんは無事なんでしょうか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02284",
+      "jp": "さっきからやってるけど、<n>念話が通じないのよネ……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02285",
+      "jp": "通常通信も妨害されてるみたいです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02286",
+      "jp": "あらら、<n>敵のフトコロに入っちゃったようね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02287",
+      "jp": "急いだ方がよさそうね。<n>ここから南だったかしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02288",
+      "jp": "そうね。<n>でもまあ、塔内の様子を見るだけなら、<n>そこの転移装置を使ってもいいわよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02289",
+      "jp": "わかりました。どちらを選ぶにせよ、<n>今は先へ進みましょう……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02290",
+      "jp": "オリトリア西塔 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_02291",
+      "jp": "南出口から出た",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_02292",
+      "jp": "オリトリア南西塔 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_02293",
+      "jp": "南出口に歩く",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_02294",
+      "jp": "目の前には何もない空間が広がっている。<n>じっと見ていると引き込まれそうに感じる。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02295",
+      "jp": "オリトリア東塔 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_02296",
+      "jp": "正面の転移装置を使えば、<n>バレリアネア塔の最上階へ続く<n>ルートに出られるわよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02297",
+      "jp": "では、この先にエイゼル王が？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02298",
+      "jp": "よし、早いところワープといこうぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02299",
+      "jp": "待ってくださいですの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02300",
+      "jp": "この部屋の一番奥……<n>怖い雰囲気がいたしますの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02301",
+      "jp": "おいおい、またかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02302",
+      "jp": "さすがはアインスト疑惑のある<n>ミィちゃん……鋭いわネ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02303",
+      "jp": "あそこには……呪われた存在がいたのよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02304",
+      "jp": "カッツェ、“呪われた存在”とは？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02305",
+      "jp": "アタシたちを欺（あざむ）いて、<n>前王シュタール・ディープに成り代わり、<n>『１０年戦争』を起こした存在がネ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02306",
+      "jp": "……え！？<n>ここに、あの戦争を引き起こした<n>犯人がいたってこと！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02307",
+      "jp": "正確には“今もいる”のよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02308",
+      "jp": "そんな！　前は倒したって……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02309",
+      "jp": "前王のニセモノは確かに倒したけれど、<n>その“思念”は残ったの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02310",
+      "jp": "ここは、この世界が融合する以前、<n>『隔離塔（かくりとう）』と<n>呼ばれた場所……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02311",
+      "jp": "その名の通り、隔離して封じてあるのよ。<n>霊的な特殊電磁バリアでネ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02312",
+      "jp": "ふむ、それを先に言わぬか。<n>少し焦ったぞよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02313",
+      "jp": "敵の思念に、<n>突如として浮かび上がった島……<n>まだまだ盛りだくさんじゃの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02314",
+      "jp": "確かめたいことは多くありますが、<n>今はその時ではありません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02315",
+      "jp": "まったくです。<n>早くしないと、エイゼル王が骨に<n>なってしまうかもしれんのですたい。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02316",
+      "jp": "……いちいち突っ込まず、先を急ぐぞ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02317",
+      "jp": "（“思念”が封印された場所……）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02318",
+      "jp": "（でも、なんですの……？<n>気配が……希薄な感じですの）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02319",
+      "jp": "この北側でしたね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02320",
+      "jp": "その通りだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02321",
+      "jp": "……やっぱり、そうですの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02322",
+      "jp": "急ぎましょうですの。<n>北の電磁バリアの前へ……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02323",
+      "jp": "やっぱり……！　やっぱりそうでしたの！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02324",
+      "jp": "ここには……もう何もおりませんの……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02325",
+      "jp": "エイゼルの王様さ、<n>アルフィミィちゃんの言ってることは<n>本当なのかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02326",
+      "jp": "……何の波動も感じない。<n>つまりは……おらぬ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02327",
+      "jp": "あらま！<n>本当でございますか！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02328",
+      "jp": "エイゼル王。<n>多少危険かと思われますが、<n>開けて確かめるしかないっす。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02329",
+      "jp": "電磁バリアを解くには、しばらく<n>時間がかかる。<n>それだけ厳重に封鎖されているのだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02330",
+      "jp": "フェイクライドの出番ね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02331",
+      "jp": "そうであったな。<n>そちの城で“ヴェルトバオムの芽”が<n>作り出した障壁を破ったのは……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02332",
+      "jp": "そういうこと。<n>妖精機フェイクライドにドまかせ♪<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02333",
+      "jp": "フェイクライド、アクション！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02334",
+      "jp": "フェイクライド",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_02335",
+      "jp": "ネージュ姫殿。<n>以前呼び出した時、今のようなことは<n>言っていなかったような気がしますが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02336",
+      "jp": "まあ、気持ち的な問題ね。<n>コール・ゲシュペンストみたいな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02337",
+      "jp": "気持ちの話はいいから。<n>早いところブチ破りやがれですわ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02338",
+      "jp": "そんなデク人形で、<n>本当にうまくいくのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02339",
+      "jp": "この障壁……<n>結構、すごい霊力を感じますけど……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02340",
+      "jp": "ナンボのもんかしら！<n>リファインド・スウェイヤー展開！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02341",
+      "jp": "さすがは、ハウゼン家が誇る妖精機……。<n>このバリアを一撃のもとに破砕するとは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02342",
+      "jp": "ずいぶんハデにやったけど、<n>本当にその“思念”ってのは、<n>いないんだろうねえ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02343",
+      "jp": "これで逃げられでもしたら、<n>ネージュ、おしおきだよ！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02344",
+      "jp": "……ぬう……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02345",
+      "jp": "やっぱり……おりませんの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02346",
+      "jp": "先ほどのガグン・ラウズらに<n>奪取された可能性は？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02347",
+      "jp": "無理だね。このバリアを破らずに、<n>中の物に触れるのは不可能だよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02348",
+      "jp": "どういうことじゃ？<n>超魔術的な力でも働いておるのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02349",
+      "jp": "別の場所につながっておりますの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02350",
+      "jp": "これは……滅魏城で感じた<n>“深淵に流れ込む力”……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02351",
+      "jp": "あらん？<n>深淵に流れ込む……って、　<n>少し前に聞いたようなフレーズね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02352",
+      "jp": "外で『ヴィルキュアキント』という島を<n>確認した時です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02353",
+      "jp": "では、“思念”は……<n>ヴィルキュアキントへ向かったと？<n>バリアがあるというのに、どうやってだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02354",
+      "jp": "……正面にある、<n>マークみたいなものはなんですの？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02355",
+      "jp": "あれは、ずいぶん昔から使われていない、<n>転移装置の残骸よ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02356",
+      "jp": "まさか、それを門の代わりにしたのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02357",
+      "jp": "おそらく……そうですの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02358",
+      "jp": "ウソか真かは……<n>あれを踏んでみればわかるぜ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02359",
+      "jp": "深淵へ流れ込む力……<n>そこにアルクオンがいる……？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02360",
+      "jp": "オリトリア北塔 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_02361",
+      "jp": "霊的な特殊電磁バリアによって、<n>封鎖されている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02362",
+      "jp": "……また侵入者かい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02363",
+      "jp": "あ！　あなたは不死桜を襲った……<n>ヘナさん！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02364",
+      "jp": "ヘラだよ。<n>あん時の姫さんかい？<n>……ずいぶん仲間を増やしたもんだねえ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02365",
+      "jp": "やはりここまで来てしまったか。<n>アレディ・ナアシュ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02366",
+      "jp": "ガンド三兄弟……！<n>やはり、この塔はすでに敵の手に<n>落ちていましたか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02367",
+      "jp": "あら？　一人少なくないかしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02368",
+      "jp": "あの髪の毛を逆立てた、龍の人ですよね？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02369",
+      "jp": "……弟は別の任務にあたっている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02370",
+      "jp": "それで、アンタらは門番を<n>やってるってわけかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02371",
+      "jp": "悪いケド、<n>そこを通してもらいたいのよネ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02372",
+      "jp": "そうはいかないよ。<n>これはあたいらの仕事だからねえ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02373",
+      "jp": "……その通りだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02374",
+      "jp": "ヘラ殿、あなたは最初に<n>“また侵入者か”と言っていました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02375",
+      "jp": "……我々以外に、誰が？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02376",
+      "jp": "あん、そういえばそうね。<n>アレディちゃん、お利口さんじゃない。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02377",
+      "jp": "ちぇっ……言ったっけ？　そんなこと。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02378",
+      "jp": "あなたの言動は記録しています。<n>確かに発言していました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02379",
+      "jp": "口は災いのモトだよん。<n>叩かれてしまうがいいよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02380",
+      "jp": "そのうちに、キュオンたちは<n>最上階のクロスゲートを守りに<n>行っちゃうんだから！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02381",
+      "jp": "あのゲートが安置されている場所……<n>やはり最上階だったか。<n>……地下かと思っていたが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02382",
+      "jp": "あ……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02383",
+      "jp": "叩かれるのはあんたじゃないのかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02384",
+      "jp": "わかった。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02385",
+      "jp": "はひィ！　は、早い！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02386",
+      "jp": "キュオン殿の罰に免じて……<n>先に侵入したという者のこと、<n>教えてはいただけないでしょうか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02387",
+      "jp": "答える必要はない。<n>貴様らを排除し、追うだけだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02388",
+      "jp": "ＯＫ、ガンド・ブラザーズ。<n>だが、簡単にはやられてやれないぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02389",
+      "jp": "ついでに、<n>賞金ってのもいただいちまおうかね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02390",
+      "jp": "賞金……そうらしいね。<n>話は聞いてるよ。……こいつからね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02391",
+      "jp": "まだお仲間さんがいらっしゃるんですの？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02392",
+      "jp": "さあ、出番だよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02393",
+      "jp": "やれやれ。<n>やっとオレの出番だな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02394",
+      "jp": "体がなまってしょうがない所だったんだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02395",
+      "jp": "マークハンター……！？<n>なんで、あんたがアグラッドの連中と？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02396",
+      "jp": "え？　あの……誰ですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02397",
+      "jp": "艦長の知り合いだ。<n>ヴァルナ・ストリートで<n>会って以来でありますねんな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02398",
+      "jp": "チャラ太郎と同じ賞金稼ぎ……<n>ということであったな？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_02399",
+      "jp": "ちょっと！<n>すぐ横に賞金首がおりますでしょ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    }
+  ]
+}

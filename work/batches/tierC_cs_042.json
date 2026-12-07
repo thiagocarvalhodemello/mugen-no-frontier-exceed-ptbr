@@ -1,0 +1,1429 @@
+{
+  "batch": "tierC_cs_042",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 42)",
+  "items": [
+    {
+      "id": "sb_cs_06150",
+      "jp": "移動床　下が左にある",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06151",
+      "jp": "ジョーカーＢＯＸがはまってる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06152",
+      "jp": "ジョーカーＢＯＸがはまってない",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06153",
+      "jp": "右にある",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06154",
+      "jp": "左にある",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06155",
+      "jp": "この時は近くに行けない！",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06156",
+      "jp": "下にいるのにフラグ立ってるので下げる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06157",
+      "jp": "全てのボックスが正解の位置",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06158",
+      "jp": "すでに全てのボックスを<n>スイッチの上に載せ終わっている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06159",
+      "jp": "ボックスを落としていない",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06160",
+      "jp": "反応がない。<n>先に何かをする必要があるようだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06161",
+      "jp": "魔力でボックスの位置を戻せるようだ。<n>初期配置に戻しますか？<s>　はい<s>　いいえ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_06162",
+      "jp": "リセット",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06163",
+      "jp": "上から",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06164",
+      "jp": "下から",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06165",
+      "jp": "111_002からイベントで戻ってきた",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06166",
+      "jp": "ボックス落下イベント",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06167",
+      "jp": "ミラビリス城 通路",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06168",
+      "jp": "移動床左が上にいる　右が下にいる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06169",
+      "jp": "移動床左が下にいる　右が上にいる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06170",
+      "jp": "あ……っ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06171",
+      "jp": "Ｔ－ｅｌｏｓ……！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06172",
+      "jp": "ヒュウ。こいつは<n>ウワサをすれば……ってやつだな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06173",
+      "jp": "こりゃまた……<n>すごいのが出てきたな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06174",
+      "jp": "ぜひとも紹介してほしいね、これは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06175",
+      "jp": "まったく、見境のないナンパ男であるな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06176",
+      "jp": "いやあ……<n>こやつはやめといた方がいいじゃろ。<n>“ツン殺”っちゅうやつじゃぞ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06177",
+      "jp": "“デレ”はないんですのね……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06178",
+      "jp": "アクセル殿、この方が……<n>先ほど話に出ていたテロス殿です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06179",
+      "jp": "かなり手ごわい機兵です。<n>油断はなさらぬよう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06180",
+      "jp": "機兵って……アシェンちゃんみたいな<n>アンドロイドってことかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06181",
+      "jp": "私の方が強さもキュートさも上です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06182",
+      "jp": "無意味に張り合うんじゃないよ。<n>同じロボットってことだろ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06183",
+      "jp": "アンドロイドとは少し違います。<n>彼女の身体は……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06184",
+      "jp": "相変わらず無駄口が多い連中だな。<n>うっとうしい。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06185",
+      "jp": "Ｔ－ｅｌｏｓ、<n>どうしてここにいるのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06186",
+      "jp": "私よりも先に、アレディたちと<n>出会ったことは聞いています。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06187",
+      "jp": "ですが、あなたは私がいた<n>シュラーフェン・セレストには<n>現れませんでした。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06188",
+      "jp": "そうだったねえ。<n>てっきりやり合ってると思ってたのにさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06189",
+      "jp": "……邪魔な黒石に阻まれたのさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06190",
+      "jp": "黒ミルトカイル石……今回ばかりは、<n>砕けないことが役立ちましたわね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06191",
+      "jp": "なぜ、その場に留まらなかったのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06192",
+      "jp": "そうねェ。<n>そうすれば、アタシらと一緒に<n>ＫＯＳ－ＭＯＳに会いに行けたのに。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06193",
+      "jp": "その前に、戦いになっちゃったと<n>思いますけど……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06194",
+      "jp": "あの、ＫＯＳ－ＭＯＳさん。<n>どうしてそんなことを？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06195",
+      "jp": "Ｔ－ｅｌｏｓが追跡行動を<n>途中放棄するとは考えられません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06196",
+      "jp": "他に優先すべき事態が生じない限りは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06197",
+      "jp": "ＫＯＳ－ＭＯＳ、<n>では貴様はなぜここにいる？<n>しかも、仲間の小娘を連れて。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06198",
+      "jp": "モモのせいで、転移装置が……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06199",
+      "jp": "あなたのせいではありません、モモ。<n>あれは不可抗力です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06200",
+      "jp": "……やはりな。<n>“この世界”が我々の回帰を阻むか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06201",
+      "jp": "ん？　ちょっと、<n>何か今、ド意味深なこと言わなかった？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06202",
+      "jp": "Ｔ－ｅｌｏｓ、何を知っているのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06203",
+      "jp": "この城の最奥部に、<n>次元転移を可能とするゲートが<n>確認されています。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06204",
+      "jp": "我々の世界へ帰還できるかもしれません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06205",
+      "jp": "ちゃんと送り届けますので、<n>ここは穏便に。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06206",
+      "jp": "貴様らと馴れ合うつもりなどない。<n>……戻るならば、私ひとりだ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06207",
+      "jp": "これは、覇気……！？<n>来るか……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06208",
+      "jp": "人の好意を踏みにじるなんて！<n>この下ハミ出しロボ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06209",
+      "jp": "ＫＯＳ－ＭＯＳさん！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06210",
+      "jp": "Ｔ－ｅｌｏｓ、あなたを連れ戻します。<n>どのような手段を使おうとも、です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06211",
+      "jp": "ちっ……ＫＯＳ－ＭＯＳ……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06212",
+      "jp": "戦力差は明らかです、Ｔ－ｅｌｏｓ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06213",
+      "jp": "こちとら、あなたと出会った時よりも<n>子分が増えておりましてよ♪<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06214",
+      "jp": "いつからあたしたちゃ、<n>姫さんの子分になったんだよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06215",
+      "jp": "Ｔ－ｅｌｏｓ、<n>これから我々は、この城にあるゲートで<n>帰還が可能か否か、確認します。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06216",
+      "jp": "Ｔ－ｅｌｏｓさん、<n>あの……一緒に帰りませんか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06217",
+      "jp": "悪い申し出じゃないと思うがね、<n>イビルビューティ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06218",
+      "jp": "ＫＯＳ－ＭＯＳ、<n>貴様がどうしてこの世界に来たか……<n>わかっているのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06219",
+      "jp": "どういうことなのです？　Ｔ－ｅｌｏｓ。<n>あなたは先ほども……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06220",
+      "jp": "“その魂”を宿しながら、<n>なぜそれに気付かない……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06221",
+      "jp": "魂……？<n>コスモス殿、何のことなのですか？<n>あなたは……機兵では？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06222",
+      "jp": "我々は、この世界の“何か”に<n>呼び寄せられたのよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06223",
+      "jp": "呼び寄せられた……？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06224",
+      "jp": "それを確かめない限り……<n>戻ることなどできまい。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06225",
+      "jp": "なんか難しいことを言ってるねえ……。<n>面倒だから、捕まえてムリヤリにでも<n>送り返した方がいいんじゃないかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06226",
+      "jp": "了解でありましたのです。<n>ふん縛ってくれる。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06227",
+      "jp": "すごい恥ずかしい縛り方をしたるから<n>覚悟するがいいニャ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06228",
+      "jp": "じゃ、じゃあ捕まえちゃいましょうか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06229",
+      "jp": "捕まえる流れになってるけど、<n>いいんだな？　ＫＯＳ－ＭＯＳ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06230",
+      "jp": "そうはいかないわ。<n>我々を招いたもの……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06231",
+      "jp": "Ｔ－ｅｌｏｓ、あなたはそれを<n>確かめるつもりなのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06232",
+      "jp": "私の言ったこと……忘れるな、<n>ＫＯＳ－ＭＯＳ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06233",
+      "jp": "なんか、ちょっと感じが違ったわねェ。<n>前にドロシーちゃんの城で会った時は……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06234",
+      "jp": "ブッ壊す！　クォスムォス！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06235",
+      "jp": "……って感じだったのにね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06236",
+      "jp": "あの方は、<n>言うことがイチイチ意味深すぎますわ。<n>呼び寄せられたとかなんとか……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06237",
+      "jp": "モモは、ＫＯＳ－ＭＯＳさんの反応を<n>追いかけて、この世界に来ました。<n>でも、ＫＯＳ－ＭＯＳさんは……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06238",
+      "jp": "何かに……“呼び寄せられた”と。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06239",
+      "jp": "わしも魔獣扱いで召喚された身じゃ。<n>何かの意志が働いておるのかもしれん。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06240",
+      "jp": "私たちも、もしかしたら……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06241",
+      "jp": "しかし、それを言えば……我々修羅も、<n>この世界に招かれたことになります。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06242",
+      "jp": "私なんて、帰ってきたわけだけど？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06243",
+      "jp": "ふむ、キリがなくなってきたぞよ？<n>てろすを追うのかえ？　それとも……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06244",
+      "jp": "ＫＯＳ－ＭＯＳ……<n>もし帰れるものなら、帰るんじゃ。<n>待っておる者がいるのじゃろう？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06245",
+      "jp": "シャオムゥ……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06246",
+      "jp": "わしもじゃ、ＫＯＳ－ＭＯＳ。<n>早う……会いたい。あやつに……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06247",
+      "jp": "……わかりました。<n>目的地に急ぎましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06248",
+      "jp": "ミラビリス城 チェスの間",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06249",
+      "jp": "カギをはずし、扉を開きました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06250",
+      "jp": "全部壊した！",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06251",
+      "jp": "移動スタート",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06252",
+      "jp": "やっとここまで来たか。<n>手間取ったぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06253",
+      "jp": "前に来た時と、<n>仕掛けが全然変わっていて驚いたぞよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06254",
+      "jp": "城主ハーム・ダームは、<n>怪しげな仕掛けがド好きでしたから。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06255",
+      "jp": "それにしても怪しすぎまするのでした。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06256",
+      "jp": "まあ、いいんじゃないの。<n>……で、この先が目的地かい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06257",
+      "jp": "これ以上おかしな仕掛けがなければ、<n>そのはずじゃ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06258",
+      "jp": "……気をつけた方がいいかもしれません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06259",
+      "jp": "何かあるんですの？　アレディ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06260",
+      "jp": "この階層に入ってから<n>手合わせした者たち……<n>アグラッドヘイムの兵たちでした。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06261",
+      "jp": "では、もしやこの先には？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06262",
+      "jp": "おそらくは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06263",
+      "jp": "先を越されたかもしれないってことか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06264",
+      "jp": "ＯＫ、エブリワン。<n>ここまで来たんだ。<n>腹をくくって進むとしようぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06265",
+      "jp": "これがこの城の“ゲート”ね？<n>あらやだ、結構おしゃれじゃない？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06266",
+      "jp": "あん、デザイン的に<n>イケてるだけじゃなくて、<n>性能的にもなかなかのものよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06267",
+      "jp": "強い妖力に反応するから、<n>外部から操作しやすいのよ、ね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06268",
+      "jp": "なるほど、これは使えそうね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06269",
+      "jp": "このゲートを使って、<n>どこかにお出かけでも？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06270",
+      "jp": "ふふ……<n>ちょっと別の使い道をね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06271",
+      "jp": "何に使うかはナイショよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06272",
+      "jp": "んもう、イケズなこと。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06273",
+      "jp": "話はちょっと変わるけど……<n>ひとつ訊きたいことがあるの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06274",
+      "jp": "なんなりと。何かしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06275",
+      "jp": "百夜（びゃくや）……って、<n>聞いたことあるかしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06276",
+      "jp": "私の部下、片那（かたな）ちゃんが<n>乗り込んでいるようなやつなんだけど。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06277",
+      "jp": "片那",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_06278",
+      "jp": "ビャクヤ？　さあ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06279",
+      "jp": "あの方に召喚されたとはいえ、<n>ここまで私たちに協力的なのは……<n>それが目的かしら？　サヤ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06280",
+      "jp": "さあ、ね。<n>協力しているのは、面白そうだからよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06281",
+      "jp": "それに、私はロック様の<n>忠実なシモベですもの、ね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06282",
+      "jp": "そういうことに<n>しておいてあげましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06283",
+      "jp": "（百夜……あれはすべて破棄しなければ）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06284",
+      "jp": "あら、お客さん？<n>……というか、もしかして、サヤ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06285",
+      "jp": "そういうことよ。<n>私たちの邪魔をしている一団に<n>間違いないってこと。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06286",
+      "jp": "アレディの読みがドンピシャじゃの。<n>沙夜めとバッタリとは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06287",
+      "jp": "Ｔ－ｅｌｏｓは逃がしましたが、<n>この女狐はふん縛ってくれようぞ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06288",
+      "jp": "沙夜殿の隣にいる翼が生えた女性……<n>お会いするのは初めてですが、<n>この装束は……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06289",
+      "jp": "ＯＫ、グラマラスウィング。<n>フルネームを聞かせてくれないかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06290",
+      "jp": "<c7>私はヒルド。……ヒルド・ブラン。<cf><w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c7>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06291",
+      "jp": "<c7>アグラッドヘイムの<n>魂請負人（たましいうけおいにん）とでも<n>呼んでいただける？<cf><w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c7>",
+        "<n>",
+        "<n>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06292",
+      "jp": "やはり、アグラッドヘイムか……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06293",
+      "jp": "魂を……請け負う……？<n>どういう意味ですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06294",
+      "jp": "想像におまかせしようかしら。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06295",
+      "jp": "（また“魂”の話……。<n>アグラッドヘイムの狙いとは……？）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06296",
+      "jp": "ヒルドちゃんって言ったわねェ。<n>……ちょっと気になってるんだけど、<n>質問してもいいかしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06297",
+      "jp": "なにかしら？<n>スリーサイズはヒミツよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06298",
+      "jp": "む……。その余裕、カチンと来るぞよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_06299",
+      "jp": "オンナのスリーサイズになんて<n>興味はないのよねェ。興味があるのは……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    }
+  ]
+}

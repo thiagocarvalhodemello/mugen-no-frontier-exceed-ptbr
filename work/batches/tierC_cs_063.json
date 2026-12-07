@@ -1,0 +1,1491 @@
+{
+  "batch": "tierC_cs_063",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 63)",
+  "items": [
+    {
+      "id": "sb_cs_09300",
+      "jp": "やっぱり雇ってたか。<n>もっと人を見るべきじゃないのかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09301",
+      "jp": "似てるから一緒に行動させちょるのか？<n>いい加減じゃの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09302",
+      "jp": "それもなくはないが……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09303",
+      "jp": "なかなか、いい目をしていた。<n>まだ若いが……<n>それは時間が解決してくれるだろう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09304",
+      "jp": "ここにきて、また新たなゲストの来訪か。<n>やれやれだな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09305",
+      "jp": "オヤジ、その地下街……<n>トレイデル・ボーデンに降りるぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09306",
+      "jp": "マリオンさん、地下街の様子はどうなの？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09307",
+      "jp": "簡単に調査してまいりましたが、<n>きれいなものですわ。<n>機器類の電源も生きておりますし。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09308",
+      "jp": "ただ、防衛機構と思われるメカに盗掘団、<n>そしてシュラも入り込んでおりますから、<n>かなり危険ではあります。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09309",
+      "jp": "それが用心棒さんたちを集めていた<n>理由なんですね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09310",
+      "jp": "そこを抜ければ、<n>本当に氷原に出られるのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09311",
+      "jp": "おそらくは。<n>南に出口があるようですが、<n>そこまでは行けませんでしたので。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09312",
+      "jp": "だから俺が行くと言ったんだ。<n>まだそこまで老いぼれてはいない。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09313",
+      "jp": "ですが、ダディ・ジョーン。<n>あなたにも立場というものが<n>あるはずですわ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09314",
+      "jp": "立場の問題じゃない。<n>ファミリーを危険にさらしたくない……<n>それだけだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09315",
+      "jp": "……オヤジ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09316",
+      "jp": "は～い、まいど～～♪<n>お菓子ショップ『ファッティ・ヘンゼル』<n>お届けものだよ～！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09317",
+      "jp": "あらクレオちゃん、どうしたの？<n>お届けもの……？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09318",
+      "jp": "そそ。<n>そこのウェスタン大将からの注文でね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09319",
+      "jp": "頼まれてた、<n>「女の子の名前入りケーキ」を<n>持ってきたから♪<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09320",
+      "jp": "これでモテモテだね、大将！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09321",
+      "jp": "おい、ジジイ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09322",
+      "jp": "オーライ、スウィートスネーク。<n>ありがたいが、タイミングが悪いな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09323",
+      "jp": "……何か言いたいことは？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09324",
+      "jp": "街を出られないならば、<n>街で冒険をするしかないだろう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09325",
+      "jp": "そのためには、武器が必要だ。<n>かつての開拓者たちが……<n>そうであったように。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09326",
+      "jp": "なるほど。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09327",
+      "jp": "なるほどじゃないだろ。<n>かっこよく言っただけだぞ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09328",
+      "jp": "あら？<n>もしかして、こぞってお出かけ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09329",
+      "jp": "はい。これから地下街を通り、<n>南の氷原を目指します。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09330",
+      "jp": "丁度いいや！<n>しばらくこの街にいるから、<n>出張商店に顔を出してよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09331",
+      "jp": "雪山にはチョコレート！<n>これ常識だから♪<n>まあ、プリンでもケーキでもいいけどね！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09332",
+      "jp": "ふむ、あの寒さである。<n>冬山に登るくらいの用意は必要であるな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09333",
+      "jp": "さすがクレオグレーテルＤＣ。<n>出張商店とは便利じゃのう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09334",
+      "jp": "出張だと……？　この駄ヘビが……。<n>いつか倒さねばならん相手ニャ……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09335",
+      "jp": "ＯＫ、面目なしダディ。<n>地下街に行くぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09336",
+      "jp": "オーライ、ハーケン。<n>俺はこれくらいでは折れんから<n>心配するな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09337",
+      "jp": "そうだ。<n>マークに会ったら、報告のために<n>戻るように伝えてくれ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09338",
+      "jp": "わかった、話しとくぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09339",
+      "jp": "ウチは出張商店にいるから。<n>地下に潜る前によろしくね♪<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09340",
+      "jp": "では、コウタという少年は<n>艦長たちに任せます。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09341",
+      "jp": "鞠音殿、その人物の特徴を<n>もっと詳しくお聞かせ願えるでしょうか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09342",
+      "jp": "赤と黄色のアーマーで、<n>青い髪の毛を逆立てております。<n>……まあ、見ればわかると思いますが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09343",
+      "jp": "では、<n>私はシュラーフェン・セレストへ戻り、<n>転移装置の最終チェックをしますわ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09344",
+      "jp": "お願いします、マリオン。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09345",
+      "jp": "大事な帰り道ですの。<n>よろしくお願いいたしますの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09346",
+      "jp": "ああ、そのコウタってのも連れて、<n>戻りたいもんやね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09347",
+      "jp": "<s>　メニュー画面<s>　ホテル『エリタージュ』へ<s>　菓子店『ファッティ･ヘンゼル』へ<s>　トレイデル･ボーデンへ<s>　街を出る",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09348",
+      "jp": "ホテル『エリタージュ』",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09349",
+      "jp": "菓子店『ファッティ･ヘンゼル』",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09350",
+      "jp": "地下街へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09351",
+      "jp": "キー入力あり",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09352",
+      "jp": "向かせる向き = ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09353",
+      "jp": "どーすんの！？<s>　戦ったり<s>　逃げちゃったり<s>　お色気とか",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09354",
+      "jp": "よーし！　いくよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09355",
+      "jp": "しゃおむう",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09356",
+      "jp": "全力で逃亡だ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09357",
+      "jp": "うっふ～ん♪<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09358",
+      "jp": "アイテム入手<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09359",
+      "jp": "敵出現！！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09360",
+      "jp": "像には冠が欠けている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09361",
+      "jp": "像にはベルトが欠けている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09362",
+      "jp": "エネミー出たよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09363",
+      "jp": "残念。時間だ…<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09364",
+      "jp": "おめでとう！<n>脱出成功だ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_09365",
+      "jp": "地蔵の間　テスト<f30>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f30>"
+      ]
+    },
+    {
+      "id": "sb_cs_09366",
+      "jp": "デバッグルーム１<f30>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f30>"
+      ]
+    },
+    {
+      "id": "sb_cs_09367",
+      "jp": "<s>　大陸１<s>　大陸２<s>　大陸３<s>　大陸４<s>　大陸５<s>　大陸６<s>　その他<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09368",
+      "jp": "大陸１",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09369",
+      "jp": "大陸２",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09370",
+      "jp": "大陸３",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09371",
+      "jp": "大陸４",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09372",
+      "jp": "大陸５",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09373",
+      "jp": "大陸６",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09374",
+      "jp": "その他",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09375",
+      "jp": "キャンセル01",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09376",
+      "jp": "<s>　１階<s>　４階<s>　７階<s>　１０階<s>　１３階<s>　１６階<s>　１９階<s>　２２階<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09377",
+      "jp": "次へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09378",
+      "jp": "<s>　２５階<s>　２８階<s>　３１階<s>　３４階<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09379",
+      "jp": "戻る",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09380",
+      "jp": "ジャイアント・マーカス号",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09381",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09382",
+      "jp": "０５",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09383",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　０６<s>　０７<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09384",
+      "jp": "０１",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09385",
+      "jp": "<s>　ワールド上<s>　ワールド左下<s>　ワールド右下<s>　覇龍の塔<s>　ジャイアント・マーカス号<s>　アイスベルグ監獄<s>　マーカスタウン<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09386",
+      "jp": "マーカスタウン",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09387",
+      "jp": "ヴァルナ・ストリート",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09388",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　０６<s>　０７<s>　０８<s>　０９<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09389",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　０６<s>　０７<s>　０８<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09390",
+      "jp": "<s>　０９<s>　１０<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09391",
+      "jp": "ネバーランド・前部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09392",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09393",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　０６<s>　０７<s>　０８<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09394",
+      "jp": "<s>　ワールド左上<s>　ワールド右上<s>　ワールド左下<s>　ワールド右下<s>　武酉城<s>　不死桜<s>　ヴァルナ・ストリート<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09395",
+      "jp": "武酉城",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09396",
+      "jp": "<s>　ドゥルセウス封墓<s>　エスメラルダ城塞<s>　ネバーランド・前部<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09397",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09398",
+      "jp": "トレイデル・ボーデン",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09399",
+      "jp": "ネバーランド・後部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09400",
+      "jp": "シュラーフェン・セレスト",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09401",
+      "jp": "<s>　０９<s>　１０<s>　１１<s>　１２<s>　１３<s>　１４<s>　１５<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09402",
+      "jp": "<s>　ワールド左上<s>　ワールド右上<s>　ワールド左下<s>　ワールド右下<s>　トレイデル・シュタット<s>　トレイデル・ボーデン<s>　アブリエータ城<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09403",
+      "jp": "トレイデル・シュタット",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09404",
+      "jp": "<s>　ネバーランド・後部<s>　シュラーフェン・セレスト<s>　龍寓島<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09405",
+      "jp": "<s>　ワールド左上<s>　ワールド右上<s>　ワールド左下<s>　ワールド右下<s>　ミラビリス城<s>　滅魏城<s>　エスピナ城<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09406",
+      "jp": "<s>　０１<s>　０２<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09407",
+      "jp": "<s>　０４<s>　０５<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09408",
+      "jp": "<s>　０８<s>　０９<s>　１０<s>　１１<s>　１２<s>　１３<s>　１４<s>　１５<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09409",
+      "jp": "<s>　ワールド上<s>　ワールド下<s>　オリトリア北西塔<s>　オリトリア西塔<s>　オリトリア南西塔<s>　オリトリア東塔<s>　オリトリア北塔<s>　バレリアネア塔<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09410",
+      "jp": "シュテルベン・シュロス",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09411",
+      "jp": "<s>　０１<s>　０２<s>　０３<s>　０４<s>　０５<s>　０６<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09412",
+      "jp": "<s>　ワールド入り口<s>　ワールド中<s>　ワールド奥<s>　ワールド最奥<s>　シュテルベン・シュロス<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09413",
+      "jp": "ヴィルキュアキント",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09414",
+      "jp": "<s>　０９<s>　１０<s>　１１<s>　１２<s>　１３<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09415",
+      "jp": "<s>　サイレント・ウォークス号<s>　ツァイト・クロコディール<s>　ヴィルキュアキント<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09416",
+      "jp": "サイレント・ウォークス号",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09417",
+      "jp": "ツァイト・クロコディール",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09418",
+      "jp": "キャンセル02",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09419",
+      "jp": "<s>　１章<s>　２章<s>　３章<s>　４章<s>　５章<s>　６章<s>　次へ<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09420",
+      "jp": "１章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09421",
+      "jp": "２章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09422",
+      "jp": "３章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09423",
+      "jp": "４章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09424",
+      "jp": "５章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09425",
+      "jp": "６章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09426",
+      "jp": "<s>　７章<s>　８章<s>　９章<s>　１０章<s>　１１章<s>　１２章<s>　次へ<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09427",
+      "jp": "７章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09428",
+      "jp": "８章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09429",
+      "jp": "９章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09430",
+      "jp": "１０章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09431",
+      "jp": "１１章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09432",
+      "jp": "１２章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09433",
+      "jp": "<s>　１３章<s>　１４章<s>　１５章<s>　１６章<s>　１７章<s>　１８章<s>　次へ<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09434",
+      "jp": "１３章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09435",
+      "jp": "１４章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09436",
+      "jp": "１５章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09437",
+      "jp": "１６章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09438",
+      "jp": "１７章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09439",
+      "jp": "１８章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09440",
+      "jp": "<s>　１９章<s>　２０章<s>　２１章<s>　２２章<s>　２３章<s>　エンディング<s>　戻る<s>　キャンセル",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_09441",
+      "jp": "１９章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09442",
+      "jp": "２０章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09443",
+      "jp": "２１章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09444",
+      "jp": "２２章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09445",
+      "jp": "２３章",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09446",
+      "jp": "エンディング",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09447",
+      "jp": "イベントチェックＮＰＣ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09448",
+      "jp": "説明",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_09449",
+      "jp": "シナリオカウンター<n>　%05d　にセット<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "%05d",
+        "<w>"
+      ]
+    }
+  ]
+}

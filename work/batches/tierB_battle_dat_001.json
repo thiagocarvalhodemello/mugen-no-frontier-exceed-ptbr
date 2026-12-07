@@ -1,0 +1,987 @@
+{
+  "batch": "tierB_battle_dat_001",
+  "tier": "B",
+  "description": "Golpes normais, apoios e ataques supremos (parte 1)",
+  "items": [
+    {
+      "id": "bdat_0000",
+      "jp": "機神連拳",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0001",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通 / 気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0002",
+      "jp": "覇皇空円脚",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0003",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｂ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0004",
+      "jp": "機神剛鉄甲",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0005",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ｃ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0006",
+      "jp": "覇皇両断刀",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0007",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ｃ＋\n追加効果：BLOCK貫通 / 気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0008",
+      "jp": "覇皇剛衝殻",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0009",
+      "jp": "基本性能：威力Ｓ / ゲージ上昇Ａ\n追加効果：BLOCK貫通＋ / CRTダメージ↑",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0010",
+      "jp": "機神乱獣撃",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0011",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0012",
+      "jp": "覇皇轟雷脚",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0013",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｂ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0014",
+      "jp": "轟覇機神拳",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0015",
+      "jp": "基本性能：威力Ａ＋ / ゲージ上昇Ｃ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0016",
+      "jp": "機神朧撃拳",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0017",
+      "jp": "援護攻撃：威力Ｂ\n追加効果：無し",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0018",
+      "jp": "真覇朧撃烈破",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0019",
+      "jp": "対単体必殺技 / Ｙボタンで発動\n強力な単体必殺技\n威力：Ｓ＋",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0020",
+      "jp": "対単体必殺技 / Ｙボタンで発動\n更に威力を増した単体必殺技\n威力：ＳＳ",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0021",
+      "jp": "覇皇魔滅拳",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0022",
+      "jp": "対複数必殺技 / Ｘボタンで発動\n複数の敵を同時に攻撃する必殺技\n威力：Ｓ / 対象数：２体",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0023",
+      "jp": "争覇の構え",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0024",
+      "jp": "特殊技\n味方全体に「覚醒」「気迫」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0025",
+      "jp": "覇皇終極波動覇",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0026",
+      "jp": "特殊技\n敵全体に高威力の攻撃\n威力：Ｂ＋ / 追加効果：気絶",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0027",
+      "jp": "ベノム･コーム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0028",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｃ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0029",
+      "jp": "ハンターズ･マーシィ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0030",
+      "jp": "ベノム･カーマイン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0031",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ａ\n追加効果：気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0032",
+      "jp": "ロイヤル･キッス",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0033",
+      "jp": "シルキィ･レース",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0034",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｓ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0035",
+      "jp": "ベレイシャス･ミラー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0036",
+      "jp": "基本性能：威力Ｓ / ゲージ上昇Ａ\n追加効果：暗闇効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0037",
+      "jp": "レッドホット･パンプス",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0038",
+      "jp": "基本性能：威力Ａ＋ / ゲージ上昇Ａ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0039",
+      "jp": "グラス･コフィン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0040",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ｃ\n追加効果：BLOCK貫通 / スロウ効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0041",
+      "jp": "カインドネス･セブン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0042",
+      "jp": "援護攻撃：威力Ｂ\n追加効果：気絶効果",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0043",
+      "jp": "キュートクラウン･ブレイカー",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0044",
+      "jp": "ロイヤルハート･ブラスター",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0045",
+      "jp": "対複数必殺技 / Ｘボタンで発動\n複数の敵を同時に攻撃する必殺技\n威力：Ａ＋ / 対象数：３体",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0046",
+      "jp": "ジェラス･クイーン",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0047",
+      "jp": "特殊技\n敵全体に攻撃\n威力：Ｂ / 追加効果：気絶",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0048",
+      "jp": "シークレット･ライブ",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0049",
+      "jp": "特殊技\n味方全体に「高揚」「鼓舞」「闘志」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0050",
+      "jp": "テキサス･ホールデム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0051",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通 / 気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0052",
+      "jp": "ハイロー･ドロウ 2nd",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0053",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ｂ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0054",
+      "jp": "ファイヤー･マウス",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0055",
+      "jp": "フル･ハウス",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0056",
+      "jp": "セブン･スタッド",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0057",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ｃ\n追加効果：BLOCK貫通＋ / 気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0058",
+      "jp": "ベスト･フラッシュ 2nd",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0059",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ａ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0060",
+      "jp": "ジャック･ポット",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0061",
+      "jp": "クアッド･ソリティア",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0062",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ａ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0063",
+      "jp": "オープニング･ベット",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0064",
+      "jp": "援護攻撃：威力Ｂ\n追加効果：BLOCK貫通",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0065",
+      "jp": "ラスト･ショウダウン",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0066",
+      "jp": "ファントム･ホールデム",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0067",
+      "jp": "対複数必殺技 / Ｘボタンで発動\n複数の敵を同時に攻撃する必殺技\n威力：Ａ / 対象数：３体",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0068",
+      "jp": "ランページ･スペクターⅡ",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0069",
+      "jp": "特殊技\n敵単体に高威力の攻撃\n威力：Ｓ＋ / 追加効果：無し",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0070",
+      "jp": "キャンフィールド",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0071",
+      "jp": "特殊技\n味方全体に「閃き」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0072",
+      "jp": "燕の介",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0073",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｃ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0074",
+      "jp": "火鼠の大衣",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0075",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｂ\n追加効果：暗闇効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0076",
+      "jp": "俳浪華札",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0077",
+      "jp": "蓬莱の大枝",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0078",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｓ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0079",
+      "jp": "如来の鉢",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0080",
+      "jp": "猪刺花鳥",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0081",
+      "jp": "龍顎門の珠",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0082",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ａ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0083",
+      "jp": "雨刺鋼",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0084",
+      "jp": "帝返し",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0085",
+      "jp": "楠舞一刀流奥義･月架美刃",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0086",
+      "jp": "楠舞一刀流秘伝･阿羅刺",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0087",
+      "jp": "楠舞霊術奥義･月魅酒",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0088",
+      "jp": "特殊技\n味方全体に「友情」「博打」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0089",
+      "jp": "楠舞霊術秘奥義･華美酒",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0090",
+      "jp": "特殊技\n敵全体に攻撃\n威力：Ｂ / 追加効果：毒、麻痺",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0091",
+      "jp": "タイグレス･バイト改",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0092",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｃ\n追加効果：CRTダメージ↑",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0093",
+      "jp": "ゲンブ･スパイク",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0094",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0095",
+      "jp": "ミラージュ･スピン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0096",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｃ\n追加効果：CRTダメージ↑",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0097",
+      "jp": "デモンズ･ランサー改",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0098",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ｂ\n追加効果：CRTダメージ↑",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0099",
+      "jp": "ドラゴン･スケイル",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0100",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｂ\n追加効果：気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0101",
+      "jp": "ディバイン･ランサー改",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0102",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ｃ\n追加効果：CRTダメージ↑",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0103",
+      "jp": "スラッシュ･リッパー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0104",
+      "jp": "イリュージョン･ボルト",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0105",
+      "jp": "基本性能：威力Ｓ / ゲージ上昇Ａ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0106",
+      "jp": "ファントム･ステップMAX",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0107",
+      "jp": "援護攻撃：威力Ｂ\n追加効果：CRTダメージ↑",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0108",
+      "jp": "ファンタズム･フェニックス",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0109",
+      "jp": "グラヴィティ･ハウリング",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0110",
+      "jp": "対複数必殺技 / Ｘボタンで発動\n複数の敵を同時に攻撃する必殺技\n威力：Ａ＋気絶 / 対象数：２体",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0111",
+      "jp": "コード･アンフィスバエナ",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0112",
+      "jp": "特殊技\n敵味方全体から２体をランダムで攻撃\n威力：？？？ / 追加効果：１００％気絶",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0113",
+      "jp": "コード･エムプーサ",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0114",
+      "jp": "特殊技\n敵全体に「足かせ」効果\n追加効果：Ｅ．ＧＡＵＧＥ－１００％",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0115",
+      "jp": "邪鬼銃･弾鎖",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0116",
+      "jp": "錫華･美糸",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0117",
+      "jp": "邪鬼銃･冥土麗",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0118",
+      "jp": "邪鬼銃･封印破",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0119",
+      "jp": "邪鬼銃･梵破",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0120",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ａ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0121",
+      "jp": "邪鬼銃･騎駆",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0122",
+      "jp": "基本性能：威力Ｓ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0123",
+      "jp": "邪鬼銃･封印牙",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0124",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0125",
+      "jp": "邪鬼銃･精霊舞",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0126",
+      "jp": "基本性能：威力Ａ＋ / ゲージ上昇Ａ\n追加効果：暗闇効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0127",
+      "jp": "邪鬼銃･闘麗印",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0128",
+      "jp": "援護攻撃：威力Ｂ\n追加効果：スロウ効果",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0129",
+      "jp": "邪鬼銃･桃源郷",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0130",
+      "jp": "邪鬼銃･魔破邪",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0131",
+      "jp": "錫華賭乱数",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0132",
+      "jp": "特殊技\n敵味方全体から２体をランダムで選び、\n１体を回復し１体を攻撃。威力：？？？",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0133",
+      "jp": "邪鬼銃･桃源郷-復活祭-",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0134",
+      "jp": "特殊技\n味方全体に「復活」「愛」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0135",
+      "jp": "火燐･弐の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0136",
+      "jp": "二丁･樹金道･裏",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0137",
+      "jp": "二門･電鋼刹火",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0138",
+      "jp": "地禮･疾雷の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0139",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ｂ\n追加効果：麻痺効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

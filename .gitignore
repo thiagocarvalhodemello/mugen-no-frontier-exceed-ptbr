@@ -1,0 +1,37 @@
+# ROMs, saves e arquivos compactados (materiais protegidos por direitos autorais / locais)
+*.nds
+*.sav
+*.dsv
+*.rar
+*.zip
+*.7z
+
+# Diretório de build local
+build/
+
+# Capturas de tela locais, previews e arquivos intermediários de extração/workflow
+/*.png
+work/extracted/
+work/font_preview.png
+work/gfx_preview/
+work/translate_workflow.py
+
+# Caches e ambientes Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+.venv/
+venv/
+env/
+
+# Arquivos temporários e logs
+*.tmp
+*.bak
+*.log
+
+# Sistema Operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

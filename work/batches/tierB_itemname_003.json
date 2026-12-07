@@ -1,0 +1,1121 @@
+{
+  "batch": "tierB_itemname_003",
+  "tier": "B",
+  "description": "Itens, armas, armaduras e acessórios (nomes <= 17B!) (parte 3)",
+  "items": [
+    {
+      "id": "item_210_name",
+      "jp": "乳牛柄の割烹着",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_210_desc",
+      "jp": "かっぽうぎ。白黒の牛柄がかわいい。<n>神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_211_name",
+      "jp": "愚者に見えない服",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_211_desc",
+      "jp": "豪華な服だが、愚か者には見えない。<n>神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_212_name",
+      "jp": "バニースーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_212_desc",
+      "jp": "ウサギ耳とアミタイツのバニーガール服。<n>神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_213_name",
+      "jp": "プロテクター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_213_desc",
+      "jp": "軽くて硬い素材。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_214_name",
+      "jp": "チョバムアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_214_desc",
+      "jp": "複数の素材を用いた積層装甲。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_215_name",
+      "jp": "Ｗ１７用スーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_215_desc",
+      "jp": "後継機Ｗ１７のものと思われる服。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_216_name",
+      "jp": "ＤＦＣスーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_216_desc",
+      "jp": "水着のようなデザインのスーツ。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_217_name",
+      "jp": "Ｚ・Ｏ・アーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_217_desc",
+      "jp": "ゾル・オリハルコニウム製のアーマー。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_218_name",
+      "jp": "式鬼の法衣",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_218_desc",
+      "jp": "式鬼一族に伝わる法衣。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_219_name",
+      "jp": "シルクの腹巻き",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_219_desc",
+      "jp": "きめの細かい高級腹巻き。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_220_name",
+      "jp": "いけない腹巻き",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_220_desc",
+      "jp": "かなりいけない状態の腹巻き。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_221_name",
+      "jp": "獄チューブトップ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_221_desc",
+      "jp": "地獄のような状態のチューブトップ。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_222_name",
+      "jp": "ラメ入りドレス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_222_desc",
+      "jp": "ラメの入った、ぴったりボディコン服。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_223_name",
+      "jp": "森羅のジャケット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_223_desc",
+      "jp": "森羅の制服。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_225_name",
+      "jp": "ハイパーアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_225_desc",
+      "jp": "黄金の騎士が身に着けていた甲冑。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_226_name",
+      "jp": "ベラボースーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_226_desc",
+      "jp": "銀の力と超変身物質により誕生したスーツ。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_227_name",
+      "jp": "ガーゴイル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_227_desc",
+      "jp": "特殊部隊用のパワードスーツ。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_228_name",
+      "jp": "特注チャイナ服",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_228_desc",
+      "jp": "ジッパー付きチャイナドレス。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_230_name",
+      "jp": "小悪魔スーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_230_desc",
+      "jp": "金と銀の鈴が付いた、紫の悪魔娘スーツ。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_231_name",
+      "jp": "ワンダースーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_231_desc",
+      "jp": "ヘルメットもセットの変身ヒロインスーツ。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_232_name",
+      "jp": "メルヘンドレス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_232_desc",
+      "jp": "赤いエプロンドレス。シャボン玉付き。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_233_name",
+      "jp": "通常装甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_233_desc",
+      "jp": "通常の装甲ユニット。<n>KOS-MOS専用。全状態異常への耐性あり。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_234_name",
+      "jp": "ＫＡＰ－ＡＺＡ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_234_desc",
+      "jp": "アザレアの彫刻が入った装甲ユニット。<n>KOS-MOS専用。全状態異常への耐性あり。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_235_name",
+      "jp": "辺境警備隊スーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_235_desc",
+      "jp": "宇宙辺境警備隊用の特殊スーツ。<n>KOS-MOS専用。全状態異常への耐性あり。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_236_name",
+      "jp": "アルテミスの服",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_236_desc",
+      "jp": "女神が着ていたというセクシーなドレス。<n>KOS-MOS専用。全状態異常への耐性あり。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_237_name",
+      "jp": "シグナスアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_237_desc",
+      "jp": "戦闘ロボを模した赤い鎧。バーニア機能付。<n>KOS-MOS専用。全状態異常への耐性あり。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_238_name",
+      "jp": "ノーマルベスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_238_desc",
+      "jp": "普通のベスト。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_239_name",
+      "jp": "ホワイトベスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_239_desc",
+      "jp": "防弾・防刃用ベスト。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_240_name",
+      "jp": "シャドウスーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_240_desc",
+      "jp": "特殊任務実行用の戦闘スーツ。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_241_name",
+      "jp": "鬼面の鎧",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_241_desc",
+      "jp": "鬼の面を組み合わせたような鎧。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_242_name",
+      "jp": "ＡＧ装甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_242_desc",
+      "jp": "アークゲインの装甲の一部。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_244_name",
+      "jp": "全身タイツ（黒）",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_244_desc",
+      "jp": "ぴったりとした特殊素材の全身タイツ。<n>「気絶」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_245_name",
+      "jp": "警官の制服",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_245_desc",
+      "jp": "ネズミの警官の制服。警棒付き。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_246_name",
+      "jp": "シオナイト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_246_desc",
+      "jp": "周囲を飛行して守ってくれる二対の四角錘。<n>全状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_247_name",
+      "jp": "モノリス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_247_desc",
+      "jp": "異世界から転送された超硬度の物質。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_256_name",
+      "jp": "装備なし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_257_name",
+      "jp": "水晶玉",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_257_desc",
+      "jp": "呪術用の透き通った水晶。<n>HP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_258_name",
+      "jp": "水晶の冠",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_258_desc",
+      "jp": "神秘の輝きが活力を湧き上がらせる。<n>HP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_259_name",
+      "jp": "水晶のドクロ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_259_desc",
+      "jp": "秘めたる力を持つ水晶の頭蓋骨。<n>HP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_261_name",
+      "jp": "オニキス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_261_desc",
+      "jp": "魔力を封じ込めた黒い宝石。めのう。<n>SP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_262_name",
+      "jp": "灼熱の水晶",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_262_desc",
+      "jp": "魔力を封じ込めた赤い水晶。<n>SP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_263_name",
+      "jp": "満月石",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_263_desc",
+      "jp": "魔力を封じ込めた白い石。<n>SP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_265_name",
+      "jp": "ハチマキ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_265_desc",
+      "jp": "気合が入る白いハチマキ。すごく長い。<n>ATK上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_266_name",
+      "jp": "ねじりハチマキ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_266_desc",
+      "jp": "より気合が入るねじったハチマキ。<n>ATK上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_267_name",
+      "jp": "気合ハチマキ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_267_desc",
+      "jp": "「なめないでよ！」と書かれたハチマキ。<n>ATK上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_269_name",
+      "jp": "銀のヘアバンド",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_269_desc",
+      "jp": "頭部を守りつつ、おしゃれもできる。<n>DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_270_name",
+      "jp": "マンホールのフタ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_270_desc",
+      "jp": "意外に硬く、楯代わりになる金属製のフタ。<n>DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_271_name",
+      "jp": "是・非まくら",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_271_desc",
+      "jp": "表に「是」、裏に「非」と書いてある枕。<n>DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_273_name",
+      "jp": "コンバットブーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_273_desc",
+      "jp": "戦闘用の丈夫なブーツだが、匂いやすい。<n>SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_274_name",
+      "jp": "白ウサギの蝶タイ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_274_desc",
+      "jp": "ウサギの刺繍の入った蝶ネクタイ。<n>SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_275_name",
+      "jp": "ホバーシューズ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_275_desc",
+      "jp": "ホバリングで移動できるハイテク品。<n>SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_277_name",
+      "jp": "おしゃれ眼鏡",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_277_desc",
+      "jp": "丸いレンズのおしゃれな眼鏡。<n>TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_278_name",
+      "jp": "ミンクのファー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_278_desc",
+      "jp": "首からかけるミンクの毛皮。舞踏会向き。<n>TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_279_name",
+      "jp": "特殊サングラス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_279_desc",
+      "jp": "データ分析が可能な未来派サングラス。<n>TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_281_name",
+      "jp": "高性能照準器",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_281_desc",
+      "jp": "軍用のレーザー照準装置。<n>CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_282_name",
+      "jp": "クリティカル・Ｂ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_282_desc",
+      "jp": "クリティカルブロウが放てるグラブ。<n>CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_283_name",
+      "jp": "魔鏡の欠片",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_283_desc",
+      "jp": "敵の眼や心臓を射抜く鏡の破片。<n>CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_285_name",
+      "jp": "ローラースケート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_285_desc",
+      "jp": "車輪の付いたシューズ。そこそこ速い。<n>EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_286_name",
+      "jp": "真紅の靴",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_286_desc",
+      "jp": "軽やかに踊れそうな真っ赤なクツ。<n>EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_287_name",
+      "jp": "氷の靴",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_287_desc",
+      "jp": "滑るので敵の攻撃をかわしやすいが冷たい。<n>EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_289_name",
+      "jp": "おしゃれ首輪",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_289_desc",
+      "jp": "アクセサリーとしても使える首輪。<n>GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_290_name",
+      "jp": "レッスルボール",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_290_desc",
+      "jp": "持っているとガード能力が上がるボール。<n>GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_291_name",
+      "jp": "手編みのマフラー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_291_desc",
+      "jp": "執念を感じる手編みのエリマキ。<n>GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_293_name",
+      "jp": "ドッグタグ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_293_desc",
+      "jp": "首から下げる認識票。戦士の想いがこもる。<n>全ステータス上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_294_name",
+      "jp": "機甲山賊の紋章",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_294_desc",
+      "jp": "幻と言われた機甲山賊のエンブレム。<n>全ステータス上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_295_name",
+      "jp": "鋼の魂",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_295_desc",
+      "jp": "能力を飛躍的に向上させる魂の紋章。<n>全ステータス上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_297_name",
+      "jp": "アミタイツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_297_desc",
+      "jp": "足元のおしゃれ。男も穿けなくはない。<n>ATK / SPD / TEC / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_298_name",
+      "jp": "兎耳カチューシャ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_298_desc",
+      "jp": "ウサギの耳が付いたカチューシャ。<n>DEF / SPD / TEC / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_299_name",
+      "jp": "黄色いマフラー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_299_desc",
+      "jp": "風になびく長いマフラー。素早く動ける。<n>SPD / TEC / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_301_name",
+      "jp": "軍帽",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_301_desc",
+      "jp": "身が引き締まる。女性が被るとセクシー。<n>ATK / DEF / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_302_name",
+      "jp": "格闘技漫画",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

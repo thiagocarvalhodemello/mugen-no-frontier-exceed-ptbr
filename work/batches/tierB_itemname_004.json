@@ -1,0 +1,1127 @@
+{
+  "batch": "tierB_itemname_004",
+  "tier": "B",
+  "description": "Itens, armas, armaduras e acessórios (nomes <= 17B!) (parte 4)",
+  "items": [
+    {
+      "id": "item_302_desc",
+      "jp": "読むだけで強くなる、偉人たちの列伝。<n>ATK / DEF / TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_303_name",
+      "jp": "銀のロケット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_303_desc",
+      "jp": "好きな人の写真を入れられる首飾り。<n>HP / SP / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_305_name",
+      "jp": "蛇神のイヤリング",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_305_desc",
+      "jp": "蛇神の神通力が宿った耳飾り。<n>HP上昇。「毒」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_306_name",
+      "jp": "ドロシーのバラ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_306_desc",
+      "jp": "ミストラル家の秘術で育てられたバラ。<n>SP上昇。「SP毒」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_307_name",
+      "jp": "暗視ゴーグル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_307_desc",
+      "jp": "暗い所もよく見える。色々見える。<n>TEC上昇。「暗闇」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_308_name",
+      "jp": "バネ・シューズ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_308_desc",
+      "jp": "靴の裏にバネが付いた高機動シューズ。<n>SPD上昇。「スロウ」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_309_name",
+      "jp": "交通安全のお守り",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_309_desc",
+      "jp": "リバーシブルで安産のお守りにもなる。<n>GRD上昇。「気絶」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_310_name",
+      "jp": "健康サンダル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_310_desc",
+      "jp": "足裏のツボを刺激するサンダル。<n>EVA上昇。「麻痺」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_311_name",
+      "jp": "人魚の涙",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_311_desc",
+      "jp": "ティアドロップ型の透き通った宝石。<n>全状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_313_name",
+      "jp": "覇龍の紋章",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_313_desc",
+      "jp": "猛る龍が描かれた修羅の印。<n>HP / SP / ATK / DEF / TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_314_name",
+      "jp": "バシシマーカー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_314_desc",
+      "jp": "確実に狙うためのマーキンググッズ。<n>CRT上昇。「麻痺」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_315_name",
+      "jp": "蒼いペンダント",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_315_desc",
+      "jp": "静かな光を放つ首飾り。<n>CRT / EVA / GRD上昇。全状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_316_name",
+      "jp": "禁忌の魔道書",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_316_desc",
+      "jp": "死者の掟が書かれた魔道書。<n>SP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_317_name",
+      "jp": "命のロウソク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_317_desc",
+      "jp": "死神が生命を管理する太いロウソク。<n>HP / SP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_318_name",
+      "jp": "ハイパージャマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_318_desc",
+      "jp": "妨害波で敵の攻撃を逸らす装置。<n>SPD / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_319_name",
+      "jp": "真紅のドクロ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_319_desc",
+      "jp": "秘めたる力を持つ真紅の頭蓋骨。<n>ATK / DEF上昇。「気絶」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_320_name",
+      "jp": "金色のたてがみ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_320_desc",
+      "jp": "獣王の力が宿る立派なたてがみ。<n>ATK / TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_321_name",
+      "jp": "浪人笠",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_321_desc",
+      "jp": "目深に被れるのぞき穴付きの笠。<n>HP / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_323_name",
+      "jp": "ネクタイ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_323_desc",
+      "jp": "働く男の身だしなみ。<n>男性専用。SP / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_324_name",
+      "jp": "ファウルカップ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_324_desc",
+      "jp": "男を守り、精神的な余裕を作る。<n>男性専用。SP / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_325_name",
+      "jp": "勝負ふんどし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_325_desc",
+      "jp": "見えないおしゃれで男を守る。赤。<n>男性専用。SP / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_327_name",
+      "jp": "勝負下着（桃）",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_327_desc",
+      "jp": "見えないおしゃれでパワーアップ。ピンク。<n>女性、アンドロイド専用。ATK / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_328_name",
+      "jp": "猫のしっぽ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_328_desc",
+      "jp": "お尻に付ける装着品。テンションが上がる。<n>女性、アンドロイド専用。HP / ATK上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_329_name",
+      "jp": "勝負下着（熊）",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_329_desc",
+      "jp": "子熊の顔がプリントされた下着。白。<n>女性、アンドロイド専用。HP / ATK上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_331_name",
+      "jp": "修羅の額当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_331_desc",
+      "jp": "修練用の額当て。<n>アレディ専用。ATK / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_332_name",
+      "jp": "羅刹の額当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_332_desc",
+      "jp": "羅刹機の力が宿る額当て。<n>アレディ専用。ATK / DEF / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_333_name",
+      "jp": "影業の額当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_333_desc",
+      "jp": "修羅シンディ・バードが使っていた額当て。<n>アレディ専用。ATK / DEF / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_334_name",
+      "jp": "凍鏡の紋章",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_334_desc",
+      "jp": "覇気のこもった氷の結晶の形をした装飾品。<n>アレディ専用。HP / ATK / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_335_name",
+      "jp": "修羅王の額当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_335_desc",
+      "jp": "修羅王が着けていたといわれる額当て。<n>アレディ専用。HP / SP / ATK上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_336_name",
+      "jp": "ハウゼン家の冠",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_336_desc",
+      "jp": "ハウゼン家の紋章が入ったティアラ。<n>ネージュ専用。SPD / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_337_name",
+      "jp": "ストゥーラの指輪",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_337_desc",
+      "jp": "母ストゥーラ・ハウゼンの形見。<n>ネージュ専用。SP / SPD / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_338_name",
+      "jp": "お風呂セット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_338_desc",
+      "jp": "ふんわりバスタオルと桶に石鹸のセット。<n>ネージュ専用。SP / SPD / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_339_name",
+      "jp": "勝負下着（ロー）",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_339_desc",
+      "jp": "ものすごいローレグの細い下着。黒。<n>ネージュ専用。SP / SPD / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_340_name",
+      "jp": "フェアリーガスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_340_desc",
+      "jp": "腕に装着するタイプの音波発生装置。<n>ネージュ専用。SP / SPD / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_341_name",
+      "jp": "ポーカーカード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_341_desc",
+      "jp": "トランプ型のカード爆弾。<n>ハーケン専用。TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_342_name",
+      "jp": "紫のサークレット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_342_desc",
+      "jp": "紫の宝玉付き頭装具。懐かしい感じがする。<n>ハーケン専用。TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_343_name",
+      "jp": "鍔広の旅人帽",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_343_desc",
+      "jp": "どこか神秘的な漆黒の帽子。<n>ハーケン専用。TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_344_name",
+      "jp": "深緑のベレー帽",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_344_desc",
+      "jp": "戦闘用の帽子。気が引き締まる感じがする。<n>ハーケン専用。TEC / CRT / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_345_name",
+      "jp": "マークのメット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_345_desc",
+      "jp": "オリハルコンパワーが宿るヘルメット。<n>ハーケン専用。TEC / CRT / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_346_name",
+      "jp": "楠舞家のかんざし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_346_desc",
+      "jp": "美しい金のかんざし。<n>神夜専用。SP / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_347_name",
+      "jp": "ヘアスプレー金",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_347_desc",
+      "jp": "金ラメ入りで、メッシュ部分を整える。<n>神夜専用。SP / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_348_name",
+      "jp": "おふくろエプロン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_348_desc",
+      "jp": "家庭的なエプロン。サイズが少し小さい。<n>神夜専用。SP / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_349_name",
+      "jp": "勝負スパッツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_349_desc",
+      "jp": "気持ちも引き締まるが、ちょっときつい。<n>神夜専用。SP / DEF / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_350_name",
+      "jp": "婚約鼻輪",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_350_desc",
+      "jp": "裏に「ＤＧ＆Ｋ」と彫ってある鼻輪。<n>神夜専用。SP / DEF / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_351_name",
+      "jp": "ブースター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_351_desc",
+      "jp": "ブースターで速度アップ。<n>アシェン専用。SPD / TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_352_name",
+      "jp": "アポジモーター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_352_desc",
+      "jp": "姿勢制御が安定する。<n>アシェン専用。SPD / TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_353_name",
+      "jp": "Ｗブースター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_353_desc",
+      "jp": "Ｗナンバー用の強化アクセラレーター。<n>アシェン専用。SPD / TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_354_name",
+      "jp": "ウィングブースト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_354_desc",
+      "jp": "ヴァルキリーの翼に付いているブースター。<n>アシェン専用。SPD / TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_355_name",
+      "jp": "ブーメラン下着",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_355_desc",
+      "jp": "Ｗ０６の処理能力が宿る。<n>アシェン専用。SPD / TEC / CRT上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_356_name",
+      "jp": "鬼ゲタ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_356_desc",
+      "jp": "バルサ材で作られた軽いゲタ。<n>錫華専用。ATK / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_357_name",
+      "jp": "猫又の足袋",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_357_desc",
+      "jp": "猫足型のタビ。肉球付きで音がしない。<n>錫華専用。SP / ATK / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_358_name",
+      "jp": "フリル付き赤帯",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_358_desc",
+      "jp": "上級修羅の真っ赤な帯。腹巻代わりに。<n>錫華専用。ATK / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_359_name",
+      "jp": "勝負コルセット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_359_desc",
+      "jp": "なまめかしい皮コルセット。腹巻代わりに。<n>錫華専用。SP / ATK / SPD / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_360_name",
+      "jp": "馬頭帽子",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_360_desc",
+      "jp": "馬の首の形をした鳥帽子。たづな付き。<n>錫華専用。SP / ATK / SPD / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_361_name",
+      "jp": "銃弾のペンダント",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_361_desc",
+      "jp": "お守りの鎖を付けた銃弾。<n>零児専用。ATK / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_362_name",
+      "jp": "八坂瓊曲玉",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_362_desc",
+      "jp": "やさかに～。三種の神器の一つ。零児専用。<n>ATK / DEF上昇。「毒」の状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_363_name",
+      "jp": "八咒鏡",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_363_desc",
+      "jp": "やたの～。三種の神器の一つ。零児専用。<n>ATK / DEF上昇。全状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_364_name",
+      "jp": "ヘルマスク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_364_desc",
+      "jp": "古代の精霊を宿すといわれる白い仮面。<n>零児専用。SP / ATK / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_365_name",
+      "jp": "龍馬くん",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_365_desc",
+      "jp": "風格のある志士の置物。励ましてくれる。<n>零児専用。SP / ATK / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_366_name",
+      "jp": "すばらしき新世界",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_366_desc",
+      "jp": "聴くと高揚するＣＤ。<n>小牟専用。SP / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_367_name",
+      "jp": "黒のホットパンツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_367_desc",
+      "jp": "股上がかなり浅い、際どいデザイン。<n>小牟専用。ATK / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_368_name",
+      "jp": "ワギャコプター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_368_desc",
+      "jp": "かわいい怪獣の首が回り、動作をサポート。<n>小牟専用。SP / ATK / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_369_name",
+      "jp": "ダンシング・アイ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_369_desc",
+      "jp": "子猿のイラストが入ったバイザー。怪しい。<n>小牟専用。SP / TEC / EVA上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_370_name",
+      "jp": "がんこ職人",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_370_desc",
+      "jp": "職人の置物。しかってくれる。小牟専用。<n>SP / ATK / TEC / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_371_name",
+      "jp": "メタルチョーカー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_371_desc",
+      "jp": "開発コードが入っているチョーカー。<n>KOS-MOS専用。SP / ATK / DEF / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_372_name",
+      "jp": "機密下着（黒）",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_372_desc",
+      "jp": "シルク100％地＋ポリエステルレース。黒。<n>KOS-MOS専用。ATK / SPD / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_373_name",
+      "jp": "受付小町ヘッド",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_373_desc",
+      "jp": "高性能応対ロボの頭部パーツ。ピンク色。<n>KOS-MOS専用。SP / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_374_name",
+      "jp": "ジェットブーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_374_desc",
+      "jp": "青羽の付いた黄金のブーツ。機動力アップ。<n>KOS-MOS専用。ATK / SPD / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_375_name",
+      "jp": "静寂石",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_375_desc",
+      "jp": "せせらぎの音がする石の置物。<n>KOS-MOS専用。SP / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_376_name",
+      "jp": "銀のネックレス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_376_desc",
+      "jp": "誰かから貰ったネックレス。<n>アクセル専用。HP / SP / DEF上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_377_name",
+      "jp": "防磁コート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

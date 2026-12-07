@@ -1,0 +1,959 @@
+{
+  "batch": "tierA_spirit",
+  "tier": "A",
+  "description": "Comandos Espírito (nomes <= 7 bytes estrito!)",
+  "items": [
+    {
+      "id": "spirit_00_name",
+      "jp": "根性",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_00_desc",
+      "jp": "自分のＨＰを５０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_01_name",
+      "jp": "ド根性",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_01_desc",
+      "jp": "自分のＨＰを最大値まで回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_02_name",
+      "jp": "信頼",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_02_desc",
+      "jp": "指定した味方のＨＰを３０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_03_name",
+      "jp": "友情",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_03_desc",
+      "jp": "味方全体(バトル時は前衛のみ)のＨＰを\n３０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_04_name",
+      "jp": "絆",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_04_desc",
+      "jp": "味方全体(バトル時は前衛のみ)のＨＰを\n５０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_05_name",
+      "jp": "愛",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_05_desc",
+      "jp": "味方全体(バトル時は前衛のみ)のＨＰを\n最大値まで回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_06_name",
+      "jp": "復活",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_06_desc",
+      "jp": "指定したダウン状態の味方のＨＰを\n５０％回復して復活させます。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_07_name",
+      "jp": "期待",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_07_desc",
+      "jp": "指定した味方のＳＰを２０回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_08_name",
+      "jp": "八卦",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_08_desc",
+      "jp": "ランダムで指定された味方のＳＰを\n２０回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_09_name",
+      "jp": "気合",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_09_desc",
+      "jp": "自分のＣＯＭを３０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_10_name",
+      "jp": "気迫",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_10_desc",
+      "jp": "自分のＣＯＭを５０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_11_name",
+      "jp": "激励",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_11_desc",
+      "jp": "指定した味方のＣＯＭを３０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_12_name",
+      "jp": "鼓舞",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_12_desc",
+      "jp": "味方全体のＣＯＭを３０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_13_name",
+      "jp": "補給",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_13_desc",
+      "jp": "指定した味方のＣＯＭを３０％、\nＳＰを２０回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_14_name",
+      "jp": "祈り",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_14_desc",
+      "jp": "指定した味方の状態異常を解除します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_15_name",
+      "jp": "舞踊",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_15_desc",
+      "jp": "味方全体の状態異常を解除します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_16_name",
+      "jp": "脱力",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_16_desc",
+      "jp": "敵の強制回避ゲージを５０％下げます。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_17_name",
+      "jp": "言霊",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_17_desc",
+      "jp": "敵全体のＡＴＫを５％下げます。\n２ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_18_name",
+      "jp": "廃止",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_18_desc",
+      "jp": "廃止されました。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_19_name",
+      "jp": "足かせ",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_19_desc",
+      "jp": "敵全体のＳＰＤを１０％下げます。\n２ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_20_name",
+      "jp": "撹乱",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_20_desc",
+      "jp": "敵全体のＴＥＣを１０％下げます。\n２ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_21_name",
+      "jp": "毒舌",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_21_desc",
+      "jp": "指定した敵に一定確率で「毒」の効果\nを与えます。５ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_22_name",
+      "jp": "狙撃",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_22_desc",
+      "jp": "指定した敵に一定確率で「気絶」の効果\nを与えます。１フェイズ持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_23_name",
+      "jp": "闘気",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_23_desc",
+      "jp": "指定した敵に一定確率で「麻痺」の効果\nを与えます。３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_24_name",
+      "jp": "覚醒",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_24_desc",
+      "jp": "自分のＣＯＭ最大値を１２０％にします。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_25_name",
+      "jp": "孤高",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_25_desc",
+      "jp": "自分のＣＯＭ最大値を１５０％にします。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_26_name",
+      "jp": "鉄壁",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_26_desc",
+      "jp": "自分の受けるダメージを３０％軽減します。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_27_name",
+      "jp": "加速",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_27_desc",
+      "jp": "自分のＳＰＤを１５％上げます。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_28_name",
+      "jp": "集中",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_28_desc",
+      "jp": "自分のＴＥＣを１５％上げます。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_29_name",
+      "jp": "闘志",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_29_desc",
+      "jp": "自分のＣＲＴを１５上げます。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_30_name",
+      "jp": "士気",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_30_desc",
+      "jp": "味方全体のＣＲＴを１５上げます。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_31_name",
+      "jp": "信念",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_31_desc",
+      "jp": "状態異常の効果を受けなくなります。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_32_name",
+      "jp": "結界",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_32_desc",
+      "jp": "味方全体が状態異常の効果を受けなく\nなります。３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_33_name",
+      "jp": "高揚",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_33_desc",
+      "jp": "敵を高く浮かすことができます。\n３ターン持続します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_34_name",
+      "jp": "博打",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_34_desc",
+      "jp": "自分にランダムで精神コマンドが\nかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_35_name",
+      "jp": "式占",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_35_desc",
+      "jp": "指定した味方にランダムで精神コマンドが\nかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_36_name",
+      "jp": "努力",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_36_desc",
+      "jp": "戦闘終了時、自分が取得する経験値を\n１.２倍にします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_37_name",
+      "jp": "応援",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_37_desc",
+      "jp": "戦闘終了時、指定した味方が取得する\n経験値を１.２倍にします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_38_name",
+      "jp": "幸運",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_38_desc",
+      "jp": "戦闘終了時、取得する資金を１.５倍に\nします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_39_name",
+      "jp": "手加減",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_39_desc",
+      "jp": "一度だけ、自分のＡＴＫを１に下げ、\n敵に与えるダメージを下げます。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_40_name",
+      "jp": "不屈",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_40_desc",
+      "jp": "一度だけ、敵の攻撃をすべてＧＵＡＲＤに\nします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_41_name",
+      "jp": "閃き",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_41_desc",
+      "jp": "一度だけ、敵の攻撃をすべてＭＩＳＳに\nします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_42_name",
+      "jp": "突撃",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_42_desc",
+      "jp": "一度だけ、敵の重さに関係なく\n浮く高さを一定にします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_43_name",
+      "jp": "直撃",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_43_desc",
+      "jp": "一度だけ、攻撃の１発目を\nＢＬＯＣＫされないようにします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_44_name",
+      "jp": "必中",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_44_desc",
+      "jp": "一度だけ、全攻撃がＧＵＡＲＤとＭＩＳＳ\nになりません。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_45_name",
+      "jp": "感応",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_45_desc",
+      "jp": "一度だけ、指定した味方の全攻撃が\nＧＵＡＲＤとＭＩＳＳになりません。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_46_name",
+      "jp": "情熱",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_46_desc",
+      "jp": "一度だけ、自分が攻撃した時の\nＦ.ＧＡＵＧＥの上昇率を２倍にします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_47_name",
+      "jp": "電瞬",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_47_desc",
+      "jp": "次のターン開始時、最初に行動できます。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_48_name",
+      "jp": "熱血",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_48_desc",
+      "jp": "一度だけ、敵に与えるダメージを１.５倍に\nしますが、ＣＲＩＴＩＣＡＬしません。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_49_name",
+      "jp": "魂",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_49_desc",
+      "jp": "一度だけ、敵に与えるダメージを２倍に\nしますが、ＣＲＩＴＩＣＡＬしません。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_50_name",
+      "jp": "切り札",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_50_desc",
+      "jp": "一度に「突撃」「必中」「情熱」「電瞬」\n「熱血」「両断」がかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_51_name",
+      "jp": "奇跡",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_51_desc",
+      "jp": "一度に「ド根性」「気迫」「加速」「努力」\n「幸運」「魂」「見切り」がかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_52_name",
+      "jp": "覇気",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_52_desc",
+      "jp": "Ｆ.ＧＡＵＧＥをＭＡＸにします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_53_name",
+      "jp": "連携",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_53_desc",
+      "jp": "一度だけ、援護回数を１増加させ、\n支援攻撃を２回行えます。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_54_name",
+      "jp": "号令",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_54_desc",
+      "jp": "一度だけ、味方全体の援護回数を\n１増加させ、支援攻撃を２回行えます。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_55_name",
+      "jp": "見切り",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_55_desc",
+      "jp": "一度に「閃き」「必中」がかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_56_name",
+      "jp": "両断",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_56_desc",
+      "jp": "３ターンの間、全ての攻撃を\nＢＬＯＣＫされないようにします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_57_name",
+      "jp": "修練",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_57_desc",
+      "jp": "一度に「努力」「幸運」がかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_58_name",
+      "jp": "奇襲",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_58_desc",
+      "jp": "一度に「加速」「閃き」「必中」「熱血」\nがかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_59_name",
+      "jp": "ド迫力",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_59_desc",
+      "jp": "一度に「ド根性」「孤高」「直撃」「熱血」\n「覇気」がかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_60_name",
+      "jp": "混乱",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_60_desc",
+      "jp": "「ＳＰ毒」の効果がかかります。\nはずれ精神。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_61_name",
+      "jp": "恐怖",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_61_desc",
+      "jp": "ＣＯＭが３０％減少します。\nはずれ精神。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_62_name",
+      "jp": "軽身",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_62_desc",
+      "jp": "敵専用／１ターンの間、１段階重くなります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_63_name",
+      "jp": "重身",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_63_desc",
+      "jp": "敵専用／１ターンの間、１段階軽くなります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_64_name",
+      "jp": "ボツ",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_64_desc",
+      "jp": "ボツ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_65_name",
+      "jp": "再動",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_65_desc",
+      "jp": "敵専用、行動回数を一回増やします。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_66_name",
+      "jp": "回復",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_66_desc",
+      "jp": "敵専用、ＨＰを１０％回復します。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "spirit_67_name",
+      "jp": "戦慄",
+      "max_bytes": 7,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "spirit_67_desc",
+      "jp": "敵専用「熱血」「必中」「不屈」「電瞬」\n「再動」がかかります。",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

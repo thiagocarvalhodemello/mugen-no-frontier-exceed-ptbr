@@ -1,0 +1,1207 @@
+{
+  "batch": "tierB_itemname_006",
+  "tier": "B",
+  "description": "Itens, armas, armaduras e acessórios (nomes <= 17B!) (parte 6)",
+  "items": [
+    {
+      "id": "item_604_desc",
+      "jp": "悪魔と希望がつまっているという箱。<n>前衛全体 全ステータス大回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_612_name",
+      "jp": "加速せんべい",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_612_desc",
+      "jp": "すばやく噛み砕きたくなるせんべい。<n>精神コマンド「加速」の効果。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_613_name",
+      "jp": "電瞬チョコ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_613_desc",
+      "jp": "稲妻に打たれるような甘さのチョコ。<n>精神コマンド「電瞬」の効果。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_614_name",
+      "jp": "孤高マシュマロ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_614_desc",
+      "jp": "孤高な気持ちなるマシュマロ。<n>精神コマンド「孤高」の効果。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_615_name",
+      "jp": "熱血ようかん",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_615_desc",
+      "jp": "血がたぎる甘さのようかん。<n>精神コマンド「熱血」の効果。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_616_name",
+      "jp": "魂プリン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_616_desc",
+      "jp": "プルプルと魂が震えるプリン。<n>精神コマンド「魂」の効果。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_617_name",
+      "jp": "必中モナカ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_617_desc",
+      "jp": "眼力が高まるモナカ。<n>精神コマンド「必中」の効果。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_640_name",
+      "jp": "装備なし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_641_name",
+      "jp": "オズマゴス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_641_desc",
+      "jp": "対ミルトカイル破砕グラブ。<n>黒ミルトカイル石を破壊できる装備。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_652_name",
+      "jp": "金の綿棒",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_652_desc",
+      "jp": "巨大な金色の綿棒。<n>人間用ではなさそうだ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_653_name",
+      "jp": "キャンディアンク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_653_desc",
+      "jp": "飴の形をした杖。<n>像の一部分のようだ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_654_name",
+      "jp": "ヘビの帽子",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_654_desc",
+      "jp": "ヘビの装飾が施された帽子。<n>像の一部分のようだ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_655_name",
+      "jp": "太陽のエプロン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_655_desc",
+      "jp": "太陽が描かれている前掛け。<n>像の一部分のようだ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_656_name",
+      "jp": "手配書Oの一部1/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_656_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_657_name",
+      "jp": "手配書Oの一部2/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_657_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_658_name",
+      "jp": "手配書Oの一部3/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_658_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_659_name",
+      "jp": "手配書O",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_659_desc",
+      "jp": "<c3>羅刹機スキアー<cf><n>波国 南西部に出没。かつての操者達を<n>守っている。懸賞金 G 100000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_660_name",
+      "jp": "手配書A",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_660_desc",
+      "jp": "<c3>ブラグバルー<cf><n>ジャイアント･マーカス号に出没。青い光に<n>集まる習性がある。懸賞金 G 5000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_661_name",
+      "jp": "手配書B",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_661_desc",
+      "jp": "<c3>ブラック･ウィドー<cf><n>ネバーランド･前部に出没。潜入活動は得意<n>だが、詰めが甘い。懸賞金 G 10000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_662_name",
+      "jp": "手配書Cの一部1/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_662_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_663_name",
+      "jp": "手配書Cの一部2/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_663_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_664_name",
+      "jp": "手配書C",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_664_desc",
+      "jp": "<c3>ハートレス＆セリブラムレス＆ヴァラレス<cf><n>エスメラルダ城塞に出没。あまのじゃくな<n>獣の元に集う。懸賞金 G 15000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_665_name",
+      "jp": "手配書D",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_665_desc",
+      "jp": "<c3>グラープ･マスター<cf><n>ドゥルセウス封墓に出没。狭いところに<n>入り込むのが好き。懸賞金 G 20000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_666_name",
+      "jp": "手配書Eの一部1/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_666_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_667_name",
+      "jp": "手配書Eの一部2/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_667_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_668_name",
+      "jp": "手配書E",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_668_desc",
+      "jp": "<c3>ゴルトアクシス<cf><n>いにしえの巨大なる船に出没。得意技は<n>転移からの奇襲攻撃。懸賞金 G 25000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_669_name",
+      "jp": "手配書Fの一部1/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_669_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_670_name",
+      "jp": "手配書Fの一部2/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_670_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_671_name",
+      "jp": "手配書F",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_671_desc",
+      "jp": "<c3>バッド･ブロイラー<cf><n>ネバーランド･後部に出没。趣味は寝ること<n>で、寝起きは最悪。懸賞金 G 30000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_672_name",
+      "jp": "手配書G",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_672_desc",
+      "jp": "<c3>ジョケル･ソルジャー<cf><n>卵のような男の城に出没。隠された“おどけ<n>者”の刻印を探している。懸賞金 G 35000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_673_name",
+      "jp": "手配書Hの一部1/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_673_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_674_name",
+      "jp": "手配書Hの一部2/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_674_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_675_name",
+      "jp": "手配書H",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_675_desc",
+      "jp": "<c3>カーバンクル<cf><n>鬼が治めし大陸に出没。地に這う大いなる鳥<n>に追われている。懸賞金 G 40000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_676_name",
+      "jp": "手配書Iの一部1/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_676_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_677_name",
+      "jp": "手配書Iの一部2/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_677_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_678_name",
+      "jp": "手配書I",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_678_desc",
+      "jp": "<c3>ネクロン＆オミコン<cf><n>エスピナ城に出没。趣味は本の虫干しと<n>本棚整理。懸賞金 G 45000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_679_name",
+      "jp": "手配書J",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_679_desc",
+      "jp": "<c3>ネーミング<cf><n>新フォルミッドヘイム 南部に出没。無類の<n>釣り好きで穴場を探し中。懸賞金 G 50000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_680_name",
+      "jp": "手配書K",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_680_desc",
+      "jp": "<c3>災蔵<cf><n>トレイデル･ボーデンに出没。隠されし部屋<n>のさらに奥に潜む。懸賞金 G 60000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_681_name",
+      "jp": "手配書Lの一部1/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_681_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_682_name",
+      "jp": "手配書Lの一部2/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_682_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_683_name",
+      "jp": "手配書Lの一部3/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_683_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_684_name",
+      "jp": "手配書L",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_684_desc",
+      "jp": "<c3>ブラッディ<cf><n>氷に包まれし監獄に出没。地中深くの牢の中<n>に住み着いた暴れん坊。懸賞金 G 70000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_685_name",
+      "jp": "手配書Mの一部1/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_685_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_686_name",
+      "jp": "手配書Mの一部2/2",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_686_desc",
+      "jp": "破れていて読むことができない。<n>２つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_687_name",
+      "jp": "手配書M",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_687_desc",
+      "jp": "<c3>カリドア<cf><n>新ロストエレンシア 南西部に出没。レンガ<n>道を散歩することが日課。懸賞金 G 80000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_688_name",
+      "jp": "手配書Nの一部1/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_688_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_689_name",
+      "jp": "手配書Nの一部2/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_689_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_690_name",
+      "jp": "手配書Nの一部3/3",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_690_desc",
+      "jp": "破れていて読むことができない。<n>３つに分かれたうちの１つのようだ。<n>全部集めてみよう。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_691_name",
+      "jp": "手配書N",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_691_desc",
+      "jp": "<c3>火鎖地蔵<cf><n>不死桜に出没。ひっそりと咲く花が好き。<n>懸賞金 G 90000。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_692_name",
+      "jp": "柱のオブジェ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_692_desc",
+      "jp": "しまいこまれていた柱状のインテリア。<n>設置出来そうな場所はないだろうか。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_693_name",
+      "jp": "手配書O (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_693_desc",
+      "jp": "<c3>羅刹機スキアー<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_694_name",
+      "jp": "手配書A (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_694_desc",
+      "jp": "<c3>ブラグバルー<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_695_name",
+      "jp": "手配書B (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_695_desc",
+      "jp": "<c3>ブラック･ウィドー<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_696_name",
+      "jp": "手配書C (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_696_desc",
+      "jp": "<c3>ハートレス＆セリブラムレス＆ヴァラレス<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_697_name",
+      "jp": "手配書D (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_697_desc",
+      "jp": "<c3>グラープ･マスター<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_698_name",
+      "jp": "手配書E (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_698_desc",
+      "jp": "<c3>ゴルトアクシス<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_699_name",
+      "jp": "手配書F (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_699_desc",
+      "jp": "<c3>バッド･ブロイラー<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_700_name",
+      "jp": "手配書G (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_700_desc",
+      "jp": "<c3>ジョケル･ソルジャー<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_701_name",
+      "jp": "手配書H (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_701_desc",
+      "jp": "<c3>カーバンクル<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_702_name",
+      "jp": "手配書I (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_702_desc",
+      "jp": "<c3>ネクロン＆オミコン<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_703_name",
+      "jp": "手配書J (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_703_desc",
+      "jp": "<c3>ネーミング<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_704_name",
+      "jp": "手配書K (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_704_desc",
+      "jp": "<c3>災蔵<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_705_name",
+      "jp": "手配書L (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_705_desc",
+      "jp": "<c3>ブラッディ<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_706_name",
+      "jp": "手配書M (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_706_desc",
+      "jp": "<c3>カリドア<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_707_name",
+      "jp": "手配書N (済)",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_707_desc",
+      "jp": "<c3>火鎖地蔵<cf><n>討伐完了。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<c3>",
+        "<cf>",
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_709_name",
+      "jp": "地蔵の笠",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_709_desc",
+      "jp": "お地蔵様用の笠。<n>テルティウム･ドールより入手。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_710_name",
+      "jp": "地蔵の蓑",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_710_desc",
+      "jp": "お地蔵様用の蓑(みの)。<n>ワイバーン･ヘリアルより入手。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_711_name",
+      "jp": "地蔵のわらじ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_711_desc",
+      "jp": "お地蔵様用のわらじ。<n>ナイト･ヘリアルより入手。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_712_name",
+      "jp": "地蔵の前掛け",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_712_desc",
+      "jp": "お地蔵様用の前掛け。<n>エスクード･マスターより入手。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_713_name",
+      "jp": "地蔵の錫杖",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_713_desc",
+      "jp": "お地蔵様用の錫杖。<n>盗掘団･団長より入手。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    }
+  ]
+}

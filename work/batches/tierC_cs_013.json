@@ -1,0 +1,1345 @@
+{
+  "batch": "tierC_cs_013",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 13)",
+  "items": [
+    {
+      "id": "sb_cs_01800",
+      "jp": "え？　ど、どんな感じですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01801",
+      "jp": "波国が“削り分けられた”あの日……<n>その時の空気と似ているのです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01802",
+      "jp": "私もそれは感じていました。<n>まさか……あの時と同じことが？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01803",
+      "jp": "ＫＯＳ－ＭＯＳ、何か感知できるか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01804",
+      "jp": "現時点ではありません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01805",
+      "jp": "……うっ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01806",
+      "jp": "おいおい、どうした？　零児。<n>傷が痛むのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01807",
+      "jp": "どこかで“ゆらぎ”が起きた感じがした。<n>いや、少し違う……なんだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01808",
+      "jp": "ゆらぎ……<n>たしか、次元のほころびのことですの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01809",
+      "jp": "シンディ様が言ったとおり……<n>何かが起こっているの！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01810",
+      "jp": "師匠、行ってまいります……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01811",
+      "jp": "剛錬のアレディ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01812",
+      "jp": "あなたの新たなる争覇に、<n>死凶星が落ちぬことを。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01813",
+      "jp": "……はい！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01814",
+      "jp": "<n><c1>ネージュ･ハウゼン<cf>が仲間になった！<f180>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<f180>"
+      ]
+    },
+    {
+      "id": "sb_cs_01815",
+      "jp": "シンディから<n>回復アイテムを受け取った。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01816",
+      "jp": "<c1>＜セーブ＞<cf><n>ダンジョンマップ上で点滅している<n>このマークが“セーブポイント”です。<w>セーブポイントの上に乗り、<n><c1>＜Ａボタン＞<cf>を押すと、セーブ画面に<n>切り替わります。<w>このセーブ画面で、その時点までの<n>プレイ状況を、最大３個まで<n>セーブすることができます。<w>ワールドマップ上や街メニューでは、<n>マップメニューの“セーブ”を<n>選んで、セーブしてください。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>",
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>",
+        "<n>",
+        "<n>",
+        "<w>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01817",
+      "jp": "セーブに関しては、<n><c1>＜Ｘボタン＞<n>→＜システム＞<n>→＜チュートリアル＞<n>→＜マップでの操作＞<n>→＜セーブ＞<cf>の項目で、<n>詳細を確認することができます。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01818",
+      "jp": "覇龍の塔 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01819",
+      "jp": "気を抜くことなく修練を積みなさい。<n>厳しい修練を経てこそ、<n>淀みない覇気はその身に宿るのです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01820",
+      "jp": "もし休息が必要ならば、<n>ここで休んでいくとよいでしょう。<n>どうしますか？<s>　休息する<s>　休息しない",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_01821",
+      "jp": "休む",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01822",
+      "jp": "これから始まるのか……<n>覇龍の修練が。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01823",
+      "jp": "なんか……異様な雰囲気ね。<n>どういう場所なの？　アレディ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01824",
+      "jp": "ここは、修羅が修練を積むための塔です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01825",
+      "jp": "最上階の３４階……<n>『争覇の間』に、羅刹機アルクオンが<n>安置されていました。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01826",
+      "jp": "シュラが「修練」……っていうからには、<n>何かと戦うわけよね？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01827",
+      "jp": "そうです。現れるのは、<n>塔に満ちた覇気が作り出す……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01828",
+      "jp": "この世界の猛者たちの<n>“幻（まぼろし）”です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01829",
+      "jp": "なんだ、幻だったら何でもないじゃない。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01830",
+      "jp": "そんなことはありません。<n>その身体は“覇気そのもの”……<n>現実ではあり得ぬ力を持つのです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01831",
+      "jp": "……行きましょう。<n>我らの修練がどれほどのものか、<n>この塔を登れば……わかります……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01832",
+      "jp": "エフェクトセット　階段",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01833",
+      "jp": "エフェクトセット　フロア",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01834",
+      "jp": "エフェクトセット　ボスフロア",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01835",
+      "jp": "階層１",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01836",
+      "jp": "階層２",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01837",
+      "jp": "階層３",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01838",
+      "jp": "階層４",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01839",
+      "jp": "階層５",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01840",
+      "jp": "階層６へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01841",
+      "jp": "階層７",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01842",
+      "jp": "階層８",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01843",
+      "jp": "階層９",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01844",
+      "jp": "階層１０",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01845",
+      "jp": "エフェクトセット　最上階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01846",
+      "jp": "この出口から、塔の１階に戻ることが<n>できます。<n>ただし、１階に戻ると塔内の敵はすべて<n>復活してしまいます。<w>それでも塔の１階に戻りますか？<s>　はい<s>　いいえ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<n>",
+        "<w>",
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_01847",
+      "jp": "戻った",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01848",
+      "jp": "本当によろしいですか？<s>　はい<s>　いいえ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<s>",
+        "<s>"
+      ]
+    },
+    {
+      "id": "sb_cs_01849",
+      "jp": "ボスを倒している",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01850",
+      "jp": "階層１からさらに下　入り口へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01851",
+      "jp": "階層２から階層１へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01852",
+      "jp": "階層３から階層２へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01853",
+      "jp": "階層４から階層３へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01854",
+      "jp": "階層５から階層４へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01855",
+      "jp": "階層６から階層５へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01856",
+      "jp": "階層７から階層６へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01857",
+      "jp": "階層８から階層７へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01858",
+      "jp": "階層９から階層８へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01859",
+      "jp": "階層１０から階層９へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01860",
+      "jp": "階層１１から階層１０へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01861",
+      "jp": "覇龍の塔 ２階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01862",
+      "jp": "覇龍の塔 ５階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01863",
+      "jp": "覇龍の塔 ８階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01864",
+      "jp": "覇龍の塔 １１階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01865",
+      "jp": "覇龍の塔 １４階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01866",
+      "jp": "覇龍の塔 １７階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01867",
+      "jp": "覇龍の塔 ２０階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01868",
+      "jp": "覇龍の塔 ２３階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01869",
+      "jp": "覇龍の塔 ２６階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01870",
+      "jp": "覇龍の塔 ２９階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01871",
+      "jp": "覇龍の塔 ３２階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01872",
+      "jp": "覇龍の塔 ３階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01873",
+      "jp": "覇龍の塔 ６階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01874",
+      "jp": "覇龍の塔 ９階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01875",
+      "jp": "覇龍の塔 １２階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01876",
+      "jp": "覇龍の塔 １５階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01877",
+      "jp": "覇龍の塔 １８階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01878",
+      "jp": "覇龍の塔 ２１階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01879",
+      "jp": "覇龍の塔 ２４階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01880",
+      "jp": "覇龍の塔 ２７階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01881",
+      "jp": "覇龍の塔 ３０階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01882",
+      "jp": "覇龍の塔 ３３階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01883",
+      "jp": "階層１１から上　最上階へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01884",
+      "jp": "覇龍の塔 ４階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01885",
+      "jp": "覇龍の塔 ７階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01886",
+      "jp": "覇龍の塔 １０階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01887",
+      "jp": "覇龍の塔 １３階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01888",
+      "jp": "覇龍の塔 １６階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01889",
+      "jp": "覇龍の塔 １９階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01890",
+      "jp": "覇龍の塔 ２２階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01891",
+      "jp": "覇龍の塔 ２５階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01892",
+      "jp": "覇龍の塔 ２８階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01893",
+      "jp": "覇龍の塔 ４階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01894",
+      "jp": "覇龍の塔 ７階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01895",
+      "jp": "覇龍の塔 １０階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01896",
+      "jp": "覇龍の塔 １３階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01897",
+      "jp": "覇龍の塔 １６階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01898",
+      "jp": "覇龍の塔 １９階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01899",
+      "jp": "覇龍の塔 ２２階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01900",
+      "jp": "覇龍の塔 ２５階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01901",
+      "jp": "覇龍の塔 ２８階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01902",
+      "jp": "覇龍の塔 ３１階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01903",
+      "jp": "階層１から階層２へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01904",
+      "jp": "階層２から階層３へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01905",
+      "jp": "階層３から階層４へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01906",
+      "jp": "階層４から階層５へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01907",
+      "jp": "階層５から階層６へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01908",
+      "jp": "階層６から階層７へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01909",
+      "jp": "階層７から階層８へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01910",
+      "jp": "階層８から階層９へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01911",
+      "jp": "階層９から階層１０へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01912",
+      "jp": "階層１０から階層１１へ",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01913",
+      "jp": "ここが……最後ね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01914",
+      "jp": "はい。『争覇の間』……<n>アルクオンが安置されていた場所です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01915",
+      "jp": "じゃあここで、ドとっておきの幻……<n>見せてもらおうかしらね！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01916",
+      "jp": "はい……！　行きましょう……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01917",
+      "jp": "覇龍の塔 最上階",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01918",
+      "jp": "覇龍の塔 最上階 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01919",
+      "jp": "これは……<n>ずいぶんと荒れ果てていますね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01920",
+      "jp": "……しかし……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01921",
+      "jp": "どうしたのかしら？　アレディ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01922",
+      "jp": "どこも破損箇所が新しいようです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01923",
+      "jp": "……先客がいるってことね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01924",
+      "jp": "そうなりますね。<n>立ち塞がるガレキは打ち砕きつつ、<n>奥へ進んでみましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01925",
+      "jp": "Ｇ･マーカス号 入口",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01926",
+      "jp": "Ｇ･マーカス号？ 入口",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01927",
+      "jp": "タイトルコ－ル『漆黒の羅刹機』",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01928",
+      "jp": "ジャイアント･マーカス号？ <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01929",
+      "jp": "ジャイアント･マーカス号 <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_01930",
+      "jp": "<c1>＜進路を阻む物の破壊＞<cf><n>進路を阻む物の中には、<n>破壊できる物があります。<w>破壊したいと思う物の前に立って、<n><c1>＜Ａボタン＞<cf>を押すと、<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>",
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01931",
+      "jp": "左にいる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01932",
+      "jp": "真ん中にいる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01933",
+      "jp": "右にいる",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01934",
+      "jp": "それはおかしいでしょ！",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_01935",
+      "jp": "それが破壊可能な物だった場合、<n>破壊することができます。<w>ただし、破壊可能な物の中には、<n>特定の条件を満たしてからでないと、<n>破壊できない物もあります。<w>条件を満たしていない時は、<n>攻撃が弾き返されてしまい、<n>破壊することができません。<w>また、破壊した際にアイテムが出てくる<n>場合もありますので、破壊可能な物を<n>見かけたら、色々試してみましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>",
+        "<n>",
+        "<n>",
+        "<w>",
+        "<n>",
+        "<n>",
+        "<w>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01936",
+      "jp": "進路を阻む物の破壊に関しては、<n><c1>＜Ｘボタン＞<n>→＜システム＞<n>→＜チュートリアル＞<n>→＜マップでの操作＞<n>→＜進路を阻む物の破壊＞<cf>の項目で、<n>詳細を確認することができます。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<n>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01937",
+      "jp": "……ネージュ姫殿、気をつけてください。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01938",
+      "jp": "え？　急にどうしたの？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01939",
+      "jp": "何者かの気配……いえ、覇気を感じます。<n>おそらく、修羅です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01940",
+      "jp": "シュラって、あなたがそうじゃなくて？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01941",
+      "jp": "お忘れですか？<n>……我々がこの世界に瞬転する前に、<n>争っていた者たちのことを。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01942",
+      "jp": "そうか、敵のシュラ……<n>え～と、デルマでしたっけ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01943",
+      "jp": "ゲルダです。<n>『アイスベルク監獄』獄主（ごくしゅ）、<n>ゲルダ・ミロワール。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01944",
+      "jp": "そういえば、そのゲルダ一派って<n>どうなったのかしらね？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01945",
+      "jp": "私たちがこの世界にやって来て、<n>もう数ヶ月。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01946",
+      "jp": "それまでは、結構<n>攻めてきてたんじゃなかったかしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01947",
+      "jp": "正確には、師匠の守る『覇龍の塔』を<n>我が物にすべく、挑んできていたのです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01948",
+      "jp": "我々以外の修羅たちの気配……<n>つまり、彼女らもこの世界に来ている<n>可能性があります。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_01949",
+      "jp": "もしそうならば、ゲルダ・ミロワール……<n>“凍鏡（とうきょう）のゲルダ”。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1491 @@
+{
+  "batch": "tierC_cs_053",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 53)",
+  "items": [
+    {
+      "id": "sb_cs_07800",
+      "jp": "この激震が続けば、<n>ここが崩れ去るのは必然……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07801",
+      "jp": "も、もう埋まりたくないから！<n>急ごうよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07802",
+      "jp": "わかってるわ！　寄り道はなし！<n>一気に駆け抜けるわよッ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07803",
+      "jp": "ＯＫ、バトルも極力避けていく。<n>時間は待ってくれないぜ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07804",
+      "jp": "琥魔殿！　戻ってきてください！<n>行きますッ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07805",
+      "jp": "お、お待ちくださいまし～！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07806",
+      "jp": "橋は崩れてしまった！<n>急いで他の道を探さなくては！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07807",
+      "jp": "心臓はすでに冷たくなっている。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07808",
+      "jp": "ちっ、後方から熱源だと！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07809",
+      "jp": "まさか、<n>俺たちを道づれにするつもりか！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07810",
+      "jp": "逃げるんじゃよォ！　アレディーーッ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07811",
+      "jp": "出口まであと少しです！<n>振り切りますッ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07812",
+      "jp": "ここがトレイデル・ボーデン……<n>なるほど、“地下街”ね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07813",
+      "jp": "マリオン博士の言ったとおり、<n>電気系はすべて生きているようで<n>ありんすのです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07814",
+      "jp": "ここを南に抜ければ……<n>氷原に出られるのですね？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07815",
+      "jp": "方角から考えればそうなります。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07816",
+      "jp": "あの氷原の真下を通ることになるわね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07817",
+      "jp": "ならば一息に南下し、出口を目指すまで。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07818",
+      "jp": "おっと、ガイコツキング。<n>ただストレートに南を目指すのも<n>面白くないぜ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07819",
+      "jp": "おい、ハーケン。<n>何をたくらんでるんだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07820",
+      "jp": "匂う……匂うニャア。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07821",
+      "jp": "わ、私は何もしてませんよ！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07822",
+      "jp": "お約束ご苦労様。<n>……ようするにアレでしょ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07823",
+      "jp": "そう！　お宝の匂いが、<n>かぐわしく漂っておりますわ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07824",
+      "jp": "ＯＫ、ドロボー・ミストラル。<n>マークと、コウタっていうボーイも<n>捜さなきゃいけないしな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07825",
+      "jp": "いいねえ、宝探し。<n>修羅とやりあう前に、装備は整えて<n>おくべきなんだな、これが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07826",
+      "jp": "探検とは、少しワクワクいたしますの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07827",
+      "jp": "あまり浮かれるでないぞ？<n>秘境探検アクセル＆アルフィミィめが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07828",
+      "jp": "よいよい。では参ろうぞ？<n>一気に行くなら、ひたすらに南である。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07829",
+      "jp": "わかりました。行きましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07830",
+      "jp": "トレイデル･ボーデン 北通路",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_07831",
+      "jp": "トレイデル･ボーデン <f90>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<f90>"
+      ]
+    },
+    {
+      "id": "sb_cs_07832",
+      "jp": "ドロシー（？）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_07833",
+      "jp": "クレオ（？）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_07834",
+      "jp": "アン（？）",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_07835",
+      "jp": "おっと、クレオ？<n>いつの間に下りて来てたんだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07836",
+      "jp": "アン船長さんも、<n>海賊さんらしくお宝目当てですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07837",
+      "jp": "さすがはワタクシ。<n>お宝と聞いては黙って……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07838",
+      "jp": "……って、ツッコミが遅いですわ！<n>これってどういうことですの！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07839",
+      "jp": "ちょっと、<n>まるで鏡に映したみたいじゃないさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07840",
+      "jp": "鏡……！<n>もしかしたら『魔倣の鏡』の力！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07841",
+      "jp": "あん、それって……<n>うちの子の二人が持って行っちゃった<n>やつよね？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07842",
+      "jp": "そういえば、<n>あの鏡にはトンデモ能力があるとか<n>おっしゃっておりましたの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07843",
+      "jp": "もしや、あれで映したものは増える……<n>とかじゃないじゃろな！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07844",
+      "jp": "ちょっと違うのよね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07845",
+      "jp": "あの鏡には、<n>心にド強くイメージしたものを<n>具現化する力があるの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07846",
+      "jp": "でも、相当な精神力がいるから、<n>簡単にはいかないはずなんだけど……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07847",
+      "jp": "修羅の精神力……<n>そして覇気ならば、あるいは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07848",
+      "jp": "確かに、あの鏡を盗んでったのは、<n>あのゲルダっていうおっかない姉さん<n>だったけどさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07849",
+      "jp": "アレディ、確証はあるのですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07850",
+      "jp": "この三名……<n>共通点に気付きませんか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07851",
+      "jp": "え、え～と……大・中・小ってこと！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07852",
+      "jp": "それだと共通してないぞ。<n>……どういうことだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07853",
+      "jp": "シュラとこのコたちの関わり……？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07854",
+      "jp": "あ！　あの笛吹きのボウヤの！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07855",
+      "jp": "そう、操音のヘイムレンの業（わざ）に<n>落ちた方々です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07856",
+      "jp": "一度見切った相手ならば、<n>幻視するのは容易です。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07857",
+      "jp": "修羅の仕業というのはわかったが、<n>こやつら……どうするのであるか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07858",
+      "jp": "倒せばいいのよ。<n>そうすれば、鏡の力は失われるはず。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07859",
+      "jp": "まあ、いつもどおりか。<n>じゃあやるよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07860",
+      "jp": "本物の力を思い知らせてあげますわ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07861",
+      "jp": "おだまり！<n>跡形もなく吹き飛ばしますわ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07862",
+      "jp": "勝った方が本物ってことでいいから！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07863",
+      "jp": "そ、そういうルールなんですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07864",
+      "jp": "あ～、面倒だし……<n>どっちも本物ってことで<n>いいんじゃないかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07865",
+      "jp": "いいわけないだろ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07866",
+      "jp": "バケの皮を引っぺがしてくれる。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07867",
+      "jp": "これは……本当に鏡の破片ですね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07868",
+      "jp": "これで『魔倣の鏡』が<n>使われたことが確実になったってことね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07869",
+      "jp": "しょせんはフェイクさ。<n>……気に入らないね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07870",
+      "jp": "シュラも確実に動いてるな。<n>……こいつは、あまりモタモタして<n>いられないぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07871",
+      "jp": "うむ、先を急ぐのだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07872",
+      "jp": "ああ。とにかく南、だな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07873",
+      "jp": "そのレッド＆イエローアーマー、<n>それにブルーヘアー……<n>あんたがオヤジが言ってたボーイだな？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07874",
+      "jp": "たしかロア……いや、コウタと？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07875",
+      "jp": "マリオン博士の言葉によると、<n>「ファイター・ロア」「コウタ・アズマ」<n>二つの呼称があるようですが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07876",
+      "jp": "<c7>俺はファイター・ロア。<n>コウタ・アズマと呼んでくれてもいいぜ。<n>……ま、本名はそっちだからな。<cf><w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c7>",
+        "<n>",
+        "<n>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07877",
+      "jp": "鞠音博士の名前が出たってことは、<n>あんたたち、あの人の仲間なのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07878",
+      "jp": "ウフフ、そうよォ？<n>カワイイわね、ボク。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07879",
+      "jp": "て、てやんでえ。<n>そんなお面かぶって、迫ってくるなよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07880",
+      "jp": "カッツェ、ほどほどにな。<n>ヨソの世界から来たってことは、<n>おれたちの仲間かもしれないんだからさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07881",
+      "jp": "仲間？　どういう……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07882",
+      "jp": "……って、アクセルさん？<n>あんた……アクセルさんじゃないか！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07883",
+      "jp": "え？　あなた……<n>アクセルを知っておりますの？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07884",
+      "jp": "あったりめえよ！　この人はなあ……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07885",
+      "jp": "……って、アルフィミィ！？<n>あんた……アルフィミィじゃないか！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07886",
+      "jp": "なにこれ？　そういうコント？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07887",
+      "jp": "そういうつもりじゃねえ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07888",
+      "jp": "忘れちまったのか？<n>アルフィミィを助けるために、<n>俺とあんたは……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07889",
+      "jp": "そう言われてもなあ……。<n>アルフィミィちゃん、わかるかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07890",
+      "jp": "私を奪い合う二人の男……<n>いやんですの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07891",
+      "jp": "まんざらでもない感じですが、<n>覚えてるって感じでは全然ございません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07892",
+      "jp": "どういうこった！<n>アクセルさん！　俺だよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07893",
+      "jp": "う～ん、<n>あんたがカワイイ女の子だったら、<n>口裏を合わせてもいいんだけどな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07894",
+      "jp": "……あんた、本当にアクセルさんなのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07895",
+      "jp": "もっとこう……怖いというか、<n>かっこつけてる感じじゃなかったっけ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07896",
+      "jp": "よくわからないんだな、これが。<n>アルフィミィちゃんにも、性格が<n>違うんじゃないかとは言われたけどさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07897",
+      "jp": "そもそも、このコウタという小僧が<n>こっちのことを知ってるってのは<n>本当なのかい？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07898",
+      "jp": "お天道様に誓って、ウソなんて言うかよ！<n>俺はコウタ・アズマ。<n>浅草生まれの浅草育ち！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07899",
+      "jp": "アクセルさんやアルフィミィとは、<n>一緒に戦った仲間なんだ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07900",
+      "jp": "おい、待て。浅草だと……？<n>君は……日本から来たというのか！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07901",
+      "jp": "「アスァクスア」とかいう、<n>異世界の地名とかいうオチじゃ<n>ないじゃろな？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07902",
+      "jp": "てやんでえ、浅草は浅草だ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07903",
+      "jp": "雷門に浅草寺、隅田川の花火大会、<n>サンバカーニバルの浅草だよ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07904",
+      "jp": "あん、これは……本物じゃない？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07905",
+      "jp": "どういうこってすか？<n>この赤ガキ、そちらの世界と関係が？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07906",
+      "jp": "聞きたいのはこっちだぜ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07907",
+      "jp": "……ん？　ラミア……さん？<n>いや、違う……？　あんた、誰だ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07908",
+      "jp": "どこの無表情ボインと間違えているのか<n>知りませんが、人違いでおじゃりまする。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07909",
+      "jp": "ちょっとコウタさん？<n>なんか、しゃべるたびに<n>あっちこっちに誘爆しておりませんこと？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07910",
+      "jp": "う……。そんなこと言われてもよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07911",
+      "jp": "一度、整理するべきでしょう。<n>あまり時間をかけてはいられません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07912",
+      "jp": "こうしているうちにも、<n>ゲルダ一派の修羅たちの侵攻は<n>続いているのですから。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07913",
+      "jp": "修羅……？　修羅だって！？<n>もしかして、そいつは……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07914",
+      "jp": "なんか、すごく面倒くさくなって<n>きたんだけどさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07915",
+      "jp": "これは駄目ね。<n>順を追って話すから、落ち着きなさいな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07916",
+      "jp": "様々な世界が交じり合った……<n>エンドレス・フロンティア？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07917",
+      "jp": "あちこちの世界から、<n>みんなここに集まってきて……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07918",
+      "jp": "あげくのはてに、<n>アクセルさんにアルフィミィは<n>記憶喪失……？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07919",
+      "jp": "いったいどうなってんだよ。<n>零児さん……だっけ？<n>あんたは俺と同じ世界から来たのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07920",
+      "jp": "……話を聞く限りは違うな。<n>俺たちの世界では、何十メートルもの<n>ロボットが飛び回ったりはしていない。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07921",
+      "jp": "次元のほころびである“ゆらぎ”……<n>そして、渋谷を初めとした<n>“閉鎖指定”都市もないようだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07922",
+      "jp": "時間軸が違っているのかもしれません。<n>モモたちみたいに。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07923",
+      "jp": "いや、完全にパラレルな世界だろう。<n>過去、“ゆらぎ”を通じて<n>戦国の武将たちと戦ったことがあるが……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07924",
+      "jp": "そやつらは、正史にはない、<n>特異な力を持っておった。<n>……ようするに、別世界の住人じゃ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07925",
+      "jp": "パラレルだかパラソルだか知らねえが、<n>ようするに似てるけど違う世界って<n>ことだろ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07926",
+      "jp": "細けえことはいいじゃねえか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07927",
+      "jp": "細かくはないと思うけどさ。<n>……まあ、いいか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07928",
+      "jp": "だけど、まいったぜ。<n>……俺はこれからどうすりゃいいんだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07929",
+      "jp": "一緒に行こうぜ、コウタ。<n>あんたの言ってることが本当なら、<n>帰るところは一緒なんだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07930",
+      "jp": "道案内をしてくれる人がいると、<n>助かりますの。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07931",
+      "jp": "よっしゃ、一肌脱ぐぜ。<n>二人の記憶も取り戻してやりてえしな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07932",
+      "jp": "それに、修羅のことはよく知ってる。<n>俺たちの世界にも現れたからな。<n>荒っぽい連中だけど……いい奴もいた。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07933",
+      "jp": "あんたは、そいつらとは違う国の<n>修羅みたいだけどな、アレディ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07934",
+      "jp": "感謝します、コウタ殿。<n>ともに修練を積んでいきましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07935",
+      "jp": "おっとっと、<n>特訓とかはカンベンしてくれよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07936",
+      "jp": "よろしくお願いしますね、コウタさん♪<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07937",
+      "jp": "……あ、そうだ。<n>たしか、マークハンターさんと<n>一緒だったんですよね？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07938",
+      "jp": "ああ、あの人か。<n>一人で南のブロックに行っちまったぜ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07939",
+      "jp": "どうしてだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07940",
+      "jp": "やることがあるらしいぜ。<n>敵がこれ以上入り込まないように、<n>南のシャッターを閉めろって言ってな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07941",
+      "jp": "このカードキーをもらったぜ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07942",
+      "jp": "これは……<n>すぐ南のドアを開けるためのものかしら？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07943",
+      "jp": "もしやそのマークハンターという男……<n>この少年の身を案じて？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07944",
+      "jp": "あの男に関して、<n>絶対にそれはないと思うのであるが……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07945",
+      "jp": "行ってみましょう。<n>マーク殿の真意はどうあれ、<n>見つけなければなりません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07946",
+      "jp": "どうした？　コウタ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07947",
+      "jp": "あ、いやなんでもないぜ、アクセルさん。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07948",
+      "jp": "（この世界に来てから、<n>“ロア”の声が聞こえなくなった）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_07949",
+      "jp": "（アクセルさんたちは、<n>記憶をなくしたり、別人みたいな<n>性格になっちまったのに……）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    }
+  ]
+}

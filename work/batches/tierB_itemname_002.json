@@ -1,0 +1,1093 @@
+{
+  "batch": "tierB_itemname_002",
+  "tier": "B",
+  "description": "Itens, armas, armaduras e acessórios (nomes <= 17B!) (parte 2)",
+  "items": [
+    {
+      "id": "item_100_desc",
+      "jp": "すいれん。水属性の仕込み杖。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_102_name",
+      "jp": "ワギャナイザー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_102_desc",
+      "jp": "かわいい怪獣の形をした音波砲。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_103_name",
+      "jp": "ワンダーリング",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_103_desc",
+      "jp": "変身ヒロインが使っていたリング武器。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_104_name",
+      "jp": "永遠の剣",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_104_desc",
+      "jp": "戦乙女が手にしていたという伝説の剣。<n>小牟専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_105_name",
+      "jp": "ＫＷＰ－ＸⅠ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_105_desc",
+      "jp": "初期型戦闘システム。<n>KOS-MOS専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_106_name",
+      "jp": "ＶＢ－曙光",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_106_desc",
+      "jp": "シオンの兄が使っていた名刀。<n>KOS-MOS専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_107_name",
+      "jp": "波動銃",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_107_desc",
+      "jp": "宇宙辺境警備隊、空間騎兵用の波動銃。<n>KOS-MOS専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_108_name",
+      "jp": "マックスミサイル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_108_desc",
+      "jp": "ＵＧＳＦ配備のエアバイク用ミサイル。<n>KOS-MOS専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_109_name",
+      "jp": "Ｐ－３",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_109_desc",
+      "jp": "プク・プク・ポン。ポンプ機能付き削岩機。<n>KOS-MOS専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_110_name",
+      "jp": "鬼蓮華",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_110_desc",
+      "jp": "おにれんげ。アルフィミィが使う日本刀。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_111_name",
+      "jp": "ミズチ・ブレード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_111_desc",
+      "jp": "複数の刃を仕込んだ可変武器。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_112_name",
+      "jp": "ダマスカス鋼刃",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_112_desc",
+      "jp": "ミズチ・ブレードの交換用特殊鋼。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_113_name",
+      "jp": "ムラクモブレード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_113_desc",
+      "jp": "伝説の刀匠によって打たれたブレード。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_114_name",
+      "jp": "スザク・ブレード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_114_desc",
+      "jp": "アークゲインの腕部ブレード。<n>アクセル専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_116_name",
+      "jp": "黄金の三叉槍",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_116_desc",
+      "jp": "戦乙女の従者が手にしていたというヤリ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_117_name",
+      "jp": "Ｕスーパーソード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_117_desc",
+      "jp": "ウルトラスーパーソード。滅竜士の剣。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_118_name",
+      "jp": "フェリオス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_118_desc",
+      "jp": "大地ガイアに眠る光の剣。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_119_name",
+      "jp": "Ｚ・Ｏ・ソード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_119_desc",
+      "jp": "ゾル・オリハルコニウム製の剣。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_128_name",
+      "jp": "装備なし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_129_name",
+      "jp": "スカラベの楯",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_129_desc",
+      "jp": "甲虫の形をした小型の楯。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_130_name",
+      "jp": "イシスの衣",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_130_desc",
+      "jp": "たおやかなドレス。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_134_name",
+      "jp": "タートルスーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_134_desc",
+      "jp": "大亀の甲羅が付いているスーツ。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_135_name",
+      "jp": "サメハダドレス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_135_desc",
+      "jp": "ザラザラとした手触りのドレス。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_138_name",
+      "jp": "防弾ベスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_138_desc",
+      "jp": "特殊繊維を使用した防弾用ベスト。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_139_name",
+      "jp": "ライフジャケット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_139_desc",
+      "jp": "多目的ジャケット。水にも浮く。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_140_name",
+      "jp": "イカリの鎖",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_140_desc",
+      "jp": "船のイカリ用の鎖を巻きつけて防具に。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_142_name",
+      "jp": "商魂どてら",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_142_desc",
+      "jp": "背中に「商」の文字が入ったどてら。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_143_name",
+      "jp": "商魂はっぴ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_143_desc",
+      "jp": "背中に「商」の文字が入ったはっぴ。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_144_name",
+      "jp": "商魂肉じゅばん",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_144_desc",
+      "jp": "背中に「商」の文字が入った肉じゅばん。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_146_name",
+      "jp": "タイガーメイル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_146_desc",
+      "jp": "虎をかたどった鎧。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_147_name",
+      "jp": "妖精の白衣",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_147_desc",
+      "jp": "魔法素材で作られた白衣。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_148_name",
+      "jp": "ＨＢＤアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_148_desc",
+      "jp": "ハイブリッドアーマー。積層装甲。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_150_name",
+      "jp": "シレーナ海賊団服",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_150_desc",
+      "jp": "シレーナ海賊団半魚人用のジャケット。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_151_name",
+      "jp": "ホタテ・アーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_151_desc",
+      "jp": "ホタテ貝を組み合わせた、水着のような鎧。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_152_name",
+      "jp": "シャークスーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_152_desc",
+      "jp": "巨大ホオジロザメを被るように着るスーツ。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_154_name",
+      "jp": "ウルフショルダー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_154_desc",
+      "jp": "ルボール・ククルスのトゲ付き肩当て。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_155_name",
+      "jp": "マーメイドズボン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_155_desc",
+      "jp": "魚の尻尾型の穿き物。人魚気分になれる。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_156_name",
+      "jp": "戦術外骨格",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_156_desc",
+      "jp": "Ｗナンバーを研究して作られた強化服。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_158_name",
+      "jp": "土器王の具足",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_158_desc",
+      "jp": "伝説の土器人の体をかたどった鎧一式。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_159_name",
+      "jp": "二十四単",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_159_desc",
+      "jp": "～ひとえ。２４枚重ねの豪華な着物。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_160_name",
+      "jp": "戦術からくり装甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_160_desc",
+      "jp": "戦術からくりの外装を改造したもの。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_166_name",
+      "jp": "ゼウスプレート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_166_desc",
+      "jp": "光り輝く神の胸当て。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_167_name",
+      "jp": "ゴージャスローブ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_167_desc",
+      "jp": "ゴージャスな魔法のバスローブ。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_168_name",
+      "jp": "アイギスシールド",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_168_desc",
+      "jp": "女神が使ったという楯。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_170_name",
+      "jp": "強化タキシード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_170_desc",
+      "jp": "耐火処理をされたタキシード。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_171_name",
+      "jp": "シュガーアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_171_desc",
+      "jp": "氷砂糖でできた鎧。触るとベタベタする。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_172_name",
+      "jp": "ウエスタンベスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_172_desc",
+      "jp": "ガンマン気分になれるベスト。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_173_name",
+      "jp": "白ウサギのコート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_173_desc",
+      "jp": "フードに耳が付いているオーバーコート。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_174_name",
+      "jp": "ジャバウォック鎧",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_174_desc",
+      "jp": "架空の怪物の皮から作ったといわれる鎧。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_175_name",
+      "jp": "ポッピーアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_175_desc",
+      "jp": "不思議な香りの赤い鎧。気分が高揚する。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_176_name",
+      "jp": "オルケストル服",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_176_desc",
+      "jp": "オルケストル・アーミーのジャケット。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_177_name",
+      "jp": "天運の陣羽織",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_177_desc",
+      "jp": "じんばおり。倒されにくくなるという。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_178_name",
+      "jp": "巨人の首輪",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_178_desc",
+      "jp": "高い防御力を誇る巨大な首輪。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_179_name",
+      "jp": "ゴシックドレス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_179_desc",
+      "jp": "魔力を込められた眼の装飾入りのドレス。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_180_name",
+      "jp": "いにしえの包帯",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_180_desc",
+      "jp": "全身に巻くと防御力が上がる包帯。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_181_name",
+      "jp": "モヒカンアーマー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_181_desc",
+      "jp": "モヒカンとトゲ付き肩当て。ヒャッハー！",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_182_name",
+      "jp": "双覇龍の道着",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_182_desc",
+      "jp": "いかなる攻撃も受け流すという幻の道着。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_193_name",
+      "jp": "修羅の道着",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_193_desc",
+      "jp": "特徴的な文様が施されている修羅の戦闘服。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_195_name",
+      "jp": "夜叉の肩当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_195_desc",
+      "jp": "羅刹機を越えた存在の打撃を防ぐ肩当て。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_196_name",
+      "jp": "影業の肩当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_196_desc",
+      "jp": "修羅シンディ・バードが使っていた肩当て。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_197_name",
+      "jp": "修羅王の肩当て",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_197_desc",
+      "jp": "修羅王が着けていたといわれる肩当て。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_198_name",
+      "jp": "ハウゼン家の鎧",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_198_desc",
+      "jp": "ハウゼン家の紋章が入った腰アーマー。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_200_name",
+      "jp": "極ミニスカート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_200_desc",
+      "jp": "もう極限状態のフリル付きスカート。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_201_name",
+      "jp": "絹のネグリジェ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_201_desc",
+      "jp": "シルクの超高級ネグリジェ。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_202_name",
+      "jp": "ゲルダのドレス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_202_desc",
+      "jp": "大きく胸が開いたマーメイドラインドレス。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_203_name",
+      "jp": "ハンターズコート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_203_desc",
+      "jp": "ハンター用の多目的服。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_204_name",
+      "jp": "ジョーンのコート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_204_desc",
+      "jp": "育ての親から譲り受けたコート。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_205_name",
+      "jp": "フレイムコート",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_205_desc",
+      "jp": "スソに赤いファイアパターン入りのコート。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_206_name",
+      "jp": "サンダーストーム",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_206_desc",
+      "jp": "スソに稲妻のパターンが入ったコート。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_207_name",
+      "jp": "ＡＴＸスーツ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_207_desc",
+      "jp": "ＡＴＸチームのパイロットスーツ。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_208_name",
+      "jp": "楠舞家の正装",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_208_desc",
+      "jp": "サイズが少し小さい。<n>神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    }
+  ]
+}

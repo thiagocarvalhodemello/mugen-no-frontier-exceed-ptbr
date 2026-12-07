@@ -1,0 +1,1494 @@
+{
+  "batch": "tierC_cs_004",
+  "tier": "C",
+  "description": "Diálogos da história, nomes de falantes e locais (parte 4)",
+  "items": [
+    {
+      "id": "sb_cs_00450",
+      "jp": "修羅たちをまとめ……<n>共に生きていこう、と。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00451",
+      "jp": "スノークイーンやパイド・パイパー……<n>いわゆる敵のシュラもか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00452",
+      "jp": "我々がすべきは……<n>できることは争覇だけではない。<n>それを伝えるだけです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00453",
+      "jp": "その結果、再び拳を交えることに<n>なるやもしれません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00454",
+      "jp": "それでも、やらねばなりません。<n>……我々修羅が、この世界の一員と<n>なるために。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00455",
+      "jp": "アレディ……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00456",
+      "jp": "応援します、アレディさん。<n>楠舞家は、いつだってあなたの<n>味方ですよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00457",
+      "jp": "我がオルケストル・アーミーもだ。<n>まだ許可は取っておらなんだけれども。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00458",
+      "jp": "皆さん……感謝します……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00459",
+      "jp": "この世界の一員、か。<n>ひとつだけ言えることがあるぜ。<n>……あんたにだけは。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00460",
+      "jp": "それは……？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00461",
+      "jp": "改めてようこそ、<n>エンドレス・フロンティアへ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00462",
+      "jp": "少なくともアレディ……<n>あんたはもうこの世界の仲間さ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00463",
+      "jp": "ハーケン殿……。<n>その言葉、励みになります。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00464",
+      "jp": "あとはド努力していくだけよ、アレディ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00465",
+      "jp": "はい……！<n>では、皆さん……またお会いしましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00466",
+      "jp": "よいよい、滅魏城にも遊びに来るがよい。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00467",
+      "jp": "がんばってちょ～～！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00468",
+      "jp": "さようなら……！<n>ネージュさん、またエスピナ城を<n>訪ねます！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00469",
+      "jp": "ドよろしくてよ！<n>タケトリ城よりもドでかいのを<n>ドッ建て直しますから、ド期待あれ！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00470",
+      "jp": "さ、アレディ。<n>ハリュウの塔に帰りましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00471",
+      "jp": "私たちの旅が……始まった場所へ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00472",
+      "jp": "はい、ネージュ姫殿。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00473",
+      "jp": "んんんんんんん？？？？",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00474",
+      "jp": "渾然大地 南西部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00475",
+      "jp": "不死桜",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00476",
+      "jp": "虹出現",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00477",
+      "jp": "ここがネバーランド……その前半分だ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00478",
+      "jp": "あら、ドきれいな形で残ってるのね。<n>もっとボロボロだと思ってたのに。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00479",
+      "jp": "横の扉から入れそうですね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00480",
+      "jp": "ああ、急ごう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00481",
+      "jp": "渾然大地 南東部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00482",
+      "jp": "ネバーランド･前部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00483",
+      "jp": "ハーケン殿。<n>街に入る前に、南西部の氷原を<n>見ておきたいのですが。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00484",
+      "jp": "かまわないぜ。<n>南下してみるか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00485",
+      "jp": "妙な感じです。<n>地面にボコボコと真ん丸い穴が<n>開き始めたんです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00486",
+      "jp": "なんだって……！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00487",
+      "jp": "ジョーン",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00488",
+      "jp": "この国が端から喰われているようだぞ。<n>何をやらかしたんだ？　ハーケン。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00489",
+      "jp": "俺は何もやっちゃいないさ、オヤジ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00490",
+      "jp": "ただ、心当たりはあるぜ。<n>その穴はどんな感じで開いてるんだ？<n>爆弾でも落とされてるのか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00491",
+      "jp": "いや、“持って行かれている”と<n>いう感じだな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00492",
+      "jp": "なるほど、喰われてるってのは<n>そういうことか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00493",
+      "jp": "これから調べてみる。<n>街の真ん中が喰われないように、<n>お祈りでもしててくれ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00494",
+      "jp": "その時は運がなかったと思うだけだ。<n>……だが、街の住人が不安がっている。<n>早いところ頼むぞ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00495",
+      "jp": "ＯＫ、心配ダディ。<n>できるだけ急ぐとするさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00496",
+      "jp": "副長、何か指示するかもしれない。<n>ツァイトに戻ってくれ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00497",
+      "jp": "アイアイサー。<n>では艦長、朗報を待ってますよ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00498",
+      "jp": "アグラッドヘイムが……墜ちた、か。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00499",
+      "jp": "異世界から来たシュラの少年、<n>そして妖精のプリンセスとともに、<n>戦い抜いたようだな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00500",
+      "jp": "アインストに続き、<n>おまえはまた……大きな壁を乗り越えた。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00501",
+      "jp": "もっと強くなれ、<n>二代目……さすらいの賞金稼ぎ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00502",
+      "jp": "やがては……<n>もっと広い世界に飛び出していかねば<n>ならないのだから。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00503",
+      "jp": "なあ、マイ・サン。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00504",
+      "jp": "新ロストエレンシア 北西部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00505",
+      "jp": "トレイデル･シュタット",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00506",
+      "jp": "トレイデル・シュタットの状況",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00507",
+      "jp": "これがネバーランド。<n>異邦より来たりし船の……後ろ側ですか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00508",
+      "jp": "ザッツ・ライト。<n>前に入った前半分……その後ろ側さ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00509",
+      "jp": "鞠音めはここにいるのであるな？<n>何かあったと言っておったが……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00510",
+      "jp": "場所から考えると……Ｗ０３。<n>あのグリーンソルジャーの<n>可能性が高いな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00511",
+      "jp": "あのからくりの人が相手となると……<n>今の装備は心もとないこと<n>極まりないですね。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00512",
+      "jp": "う～ん、パーソナルトルーパーも<n>けしかけてくるだろうしねえ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00513",
+      "jp": "それなら、ここから北西の方向に<n>アブリエータ城があるわよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00514",
+      "jp": "アブリエータ城？<n>狼の王……ルボール・ククルスの城？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00515",
+      "jp": "そうよ。<n>実はアタシんとこの支店があるのよネ。<n>お安くしとくわよ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00516",
+      "jp": "くっ……<n>ここはそっちに地の利があるニャ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00517",
+      "jp": "では、準備ができ次第、<n>入りましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00518",
+      "jp": "ああ、<n>ドクターをあまり待たせちゃ悪いしな。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00519",
+      "jp": "よし、外に出たぜ。<n>まったく、思わぬ寄り道になったもんだ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00520",
+      "jp": "シュラもラセツキも絡んでなかったのに、<n>つき合わせちまって悪かったな、<n>サムライボーイ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00521",
+      "jp": "いえ、私はかまいません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00522",
+      "jp": "今回の戦い……<n>なによりアシェン殿が無事でよかった。<n>そう思います。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00523",
+      "jp": "ご心配かけますた、ヤシの木小僧。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00524",
+      "jp": "カルディアは……<n>残念なことになったが……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00525",
+      "jp": "……ド珍しいじゃない？　アレディ。<n>あなたがそんなことを言うなんて。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00526",
+      "jp": "……？<n>どういうことですか？　ネージュ姫殿。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00527",
+      "jp": "あなたが波国にいた頃は、傷ついた<n>修羅の人たちには冷たかったじゃない？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00528",
+      "jp": "そう……でしたか？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00529",
+      "jp": "そうよ。<n>“弱いからそうなる”みたいな感じで。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00530",
+      "jp": "……すみません、ネージュ姫殿。<n>あまり覚えていません。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00531",
+      "jp": "何年も経ってないでしょうに。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00532",
+      "jp": "まあ、いいけど。<n>ほら、北のアブリエータ城に行きましょ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00533",
+      "jp": "（師匠……私は……）<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00534",
+      "jp": "橋が壊れていて、今は渡れないようです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00535",
+      "jp": "巨大な門によって道が封鎖されていて、<n>今は通れないようです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00536",
+      "jp": "ぐっ……<n>みなさん、無事ですか！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00537",
+      "jp": "ふう……とんだ地上激動篇じゃったのう。<n>ちゅうか、ここはどこじゃ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00538",
+      "jp": "ここは……アブリエータ城！？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00539",
+      "jp": "どういうことだい？<n>北塔に戻ると思ってたのに。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00540",
+      "jp": "爆発の衝撃かもしれませんけど、<n>転移座標にズレが生じたみたいです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00541",
+      "jp": "だけど運がよかったねえ。<n>海に放り出されてたら、<n>どうなってたことか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00542",
+      "jp": "海なら平気だろ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00543",
+      "jp": "まあまあ、ぼうや。<n>みんな無事みたいだし、<n>そこのお城でご休憩といきましょ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00544",
+      "jp": "うむ。ルボールにも、<n>現状を話しておくべきだろう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00545",
+      "jp": "ちょうどいいぜ。<n>俺たちがメギ・エルフェテイルにいる間、<n>こっちで何かあったかも聞いとくか。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00546",
+      "jp": "ヘイムレン、どうだ？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00547",
+      "jp": "はい、あの“鏡”……<n>異邦の業（わざ）とは恐ろしいものです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00548",
+      "jp": "ロストエレンシアの機械技術、<n>カグラアマハラの“戦術からくり”、<n>そしてこの鏡があれば……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00549",
+      "jp": "我が軍は大きな力を<n>持つことができましょう。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00550",
+      "jp": "あとはアレディ・ナアシュが<n>羅刹機アルクオンを手に入れていれば……<n>それもまた……。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00551",
+      "jp": "アグラッドヘイムとの戦いで奪った<n>“機兵”はどうなっている？<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00552",
+      "jp": "……どうやら、異邦の獣羅たちと<n>関係があるもののようです。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00553",
+      "jp": "見させてはおりますが、<n>使えるようになるまでは、<n>今しばらくかかるかと。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00554",
+      "jp": "我ら修羅が、<n>この異邦の地で覇を争うためにも……<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00555",
+      "jp": "かつて波国で戦ったアグラッドヘイム。<n>なんとしても決着をつけねばならぬ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00556",
+      "jp": "しかし……<n>そのための兵力は、まだ足りぬ……！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00557",
+      "jp": "あの“鏡”の実験を始めています。<n>きっと、ご満足のいく結果を<n>お見せできるかと。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00558",
+      "jp": "わかった。……任せる、ヘイムレン。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00559",
+      "jp": "本当ですね。<n>橋が修繕されています。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00560",
+      "jp": "ＯＫ、いい仕事だな。<n>ここを渡れば、トレイデル・シュタット<n>まではすぐさ。<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00561",
+      "jp": "新ロストエレンシア 北東部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00562",
+      "jp": "アブリエータ城",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00563",
+      "jp": "ネバーランド･後部",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00564",
+      "jp": "待つわよ！",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00565",
+      "jp": "抜けたわよ！",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00566",
+      "jp": "<n>　　　　<c1>“手配書O”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00567",
+      "jp": "<n>　　　　<c1>“手配書C”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00568",
+      "jp": "<n>　　　　<c1>“手配書E”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00569",
+      "jp": "<n>　　　　<c1>“手配書F”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00570",
+      "jp": "<n>　　　　<c1>“手配書H”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00571",
+      "jp": "<n>　　　　<c1>“手配書I”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00572",
+      "jp": "<n>　　　　<c1>“手配書L”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00573",
+      "jp": "<n>　　　　<c1>“手配書M”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00574",
+      "jp": "<n>　　　　<c1>“手配書N”<cf>が完成した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>",
+        "<c1>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00575",
+      "jp": "賞金首１",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00576",
+      "jp": "<c1>“賞金首 羅刹機スキアー”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00577",
+      "jp": "<c1>“賞金首 羅刹機スキアー”<cf>を<n>討ち取った！<n>Ｇ １０００００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00578",
+      "jp": "賞金首２",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00579",
+      "jp": "<c1>“賞金首 ブラグバルー”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00580",
+      "jp": "<c1>“賞金首 ブラグバルー”<cf>を<n>討ち取った！<n>Ｇ ５０００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00581",
+      "jp": "賞金首３",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00582",
+      "jp": "<c1>“賞金首 ブラック･ウィドー”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00583",
+      "jp": "<c1>“賞金首 ブラック･ウィドー”<cf>を<n>討ち取った！<n>Ｇ １００００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00584",
+      "jp": "賞金首４",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00585",
+      "jp": "<c1>“賞金首 ハートレス＆セリブラムレス＆<n>ヴァラレス”<cf>が襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<n>",
+        "<cf>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00586",
+      "jp": "<c1>“賞金首 ハートレス＆セリブラムレス＆<n>ヴァラレス”<cf>を討ち取った！<n>Ｇ １５０００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<n>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00587",
+      "jp": "賞金首５",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00588",
+      "jp": "<c1>“賞金首 グラープ･マスター”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00589",
+      "jp": "<c1>“賞金首 グラープ･マスター”<cf>を<n>討ち取った！<n>Ｇ ２００００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00590",
+      "jp": "賞金首６",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00591",
+      "jp": "<c1>“賞金首 ゴルトアクシス”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00592",
+      "jp": "<c1>“賞金首 ゴルトアクシス”<cf>を<n>討ち取った！<n>Ｇ ２５０００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00593",
+      "jp": "賞金首７",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00594",
+      "jp": "<c1>“賞金首 バッド･ブロイラー”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00595",
+      "jp": "<c1>“賞金首 バッド･ブロイラー”<cf>を<n>討ち取った！<n>Ｇ ３００００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00596",
+      "jp": "賞金首８",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "sb_cs_00597",
+      "jp": "<c1>“賞金首 ジョケル･ソルジャー”<cf>が<n>襲いかかってきた！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00598",
+      "jp": "<c1>“賞金首 ジョケル･ソルジャー”<cf>を<n>討ち取った！<n>Ｇ ３５０００の懸賞金を入手した！<w>",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": [
+        "<c1>",
+        "<cf>",
+        "<n>",
+        "<n>",
+        "<w>"
+      ]
+    },
+    {
+      "id": "sb_cs_00599",
+      "jp": "賞金首９",
+      "max_bytes": null,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

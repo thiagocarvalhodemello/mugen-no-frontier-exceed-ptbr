@@ -1,0 +1,1103 @@
+{
+  "batch": "tierB_itemname_001",
+  "tier": "B",
+  "description": "Itens, armas, armaduras e acessórios (nomes <= 17B!) (parte 1)",
+  "items": [
+    {
+      "id": "item_000_name",
+      "jp": "装備なし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_001_name",
+      "jp": "バステト・クロー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_001_desc",
+      "jp": "鋭い猫の爪が付いたグラブ。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_002_name",
+      "jp": "バステト・ハンド",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_002_desc",
+      "jp": "猫の手のようなグラブ。肉球付き。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_006_name",
+      "jp": "ウニ・クロー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_006_desc",
+      "jp": "名産ヴァルナウニをくり抜き、両手に装着。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_007_name",
+      "jp": "マグロ・ハンド",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_007_desc",
+      "jp": "ヴァルナマグロの頭を両手に装着。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_010_name",
+      "jp": "ククリナイフ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_010_desc",
+      "jp": "シレーナ海賊団団員の大型ナイフ。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_011_name",
+      "jp": "守備隊の三叉槍",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_011_desc",
+      "jp": "ヴァルナカナイ守備隊のヤリ。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_012_name",
+      "jp": "巨大なイカリ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_012_desc",
+      "jp": "沈没船から引き上げたもの。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_014_name",
+      "jp": "無銘刀",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_014_desc",
+      "jp": "無銘の刀だが、質はそこそこ。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_015_name",
+      "jp": "打出の小槌",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_015_desc",
+      "jp": "神通力の宿った小さなハンマー。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_016_name",
+      "jp": "金と銀の斧",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_016_desc",
+      "jp": "金と銀、二本で１セットのアクス。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_018_name",
+      "jp": "プラズマカッター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_018_desc",
+      "jp": "プラズマ放出型のビームソード。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_019_name",
+      "jp": "Ｃメタルナイフ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_019_desc",
+      "jp": "コールドメタルナイフ。取り回しやすい。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_020_name",
+      "jp": "Ｇ・リボルヴァー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_020_desc",
+      "jp": "堅牢なつくりの大型拳銃。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_022_name",
+      "jp": "パーシューター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_022_desc",
+      "jp": "シレーナ海賊団副長の水平二連散弾銃。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_023_name",
+      "jp": "ニードル・ロード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_023_desc",
+      "jp": "ルボール・ククルスが使っていた砲撃ヤリ。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_024_name",
+      "jp": "バブル・カノン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_024_desc",
+      "jp": "シレーナ海賊団団長のバズーカ砲。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_026_name",
+      "jp": "シュナーベル・Ｓ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_026_desc",
+      "jp": "シュナーベル・セイバー。高出力ビーム剣。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_027_name",
+      "jp": "ブロンテクラフト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_027_desc",
+      "jp": "強い魔力を放出する戦術砲機。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_028_name",
+      "jp": "ＤＸＭＡＸアクス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_028_desc",
+      "jp": "デラックスマックスアクス。爆弾付き斧。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_030_name",
+      "jp": "七支刀",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_030_desc",
+      "jp": "しちしとう。刃が７つに分かれた神刀。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_031_name",
+      "jp": "裏玄武くノ一の刀",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_031_desc",
+      "jp": "裏玄武の女忍者が使う特殊な大刀。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_032_name",
+      "jp": "戦術からくりの拳",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_032_desc",
+      "jp": "戦術からくり用のナックルパーツ。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_038_name",
+      "jp": "ロシュセイバー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_038_desc",
+      "jp": "重力波の刀身で敵を斬る非実体剣。<n>男性専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_039_name",
+      "jp": "妖面・暴坊天狗",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_039_desc",
+      "jp": "ぼうぼうてんぐ。伝説の天狗の面。<n>女性専用(アンドロイドは除く)。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_040_name",
+      "jp": "グラビトン・Ｌ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_040_desc",
+      "jp": "グラビトン・ランチャー。重力弾を発射。<n>アンドロイド専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_042_name",
+      "jp": "お徳用爆弾セット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_042_desc",
+      "jp": "ドロシー印の爆弾一式。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_043_name",
+      "jp": "仕込みアンク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_043_desc",
+      "jp": "仕込み刀が入ったアンク。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_044_name",
+      "jp": "ヴォーパルソード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_044_desc",
+      "jp": "鋭く、すばやく動ける魔剣。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_045_name",
+      "jp": "鬼霧丸",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_045_desc",
+      "jp": "滅魏城に安置された鬼を切る宝刀。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_046_name",
+      "jp": "一角獣の角",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_046_desc",
+      "jp": "ユニコーンから取られた神秘のツノ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_047_name",
+      "jp": "羅刹の手甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_047_desc",
+      "jp": "羅刹機と戦うために作られた手甲。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_048_name",
+      "jp": "真っ赤なレガース",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_048_desc",
+      "jp": "かつてカッツェ・コトルノスが<n>使っていたレガース。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_049_name",
+      "jp": "影打・獅子王刀",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_049_desc",
+      "jp": "かげうち・ししおうとう。<n>限りなく真打に近い影打。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_050_name",
+      "jp": "黄金の腕輪",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_050_desc",
+      "jp": "戦士の証である金色に輝く腕輪。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_051_name",
+      "jp": "フェイク・カード",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_051_desc",
+      "jp": "いつでもジョーカーにできるイカサマ札。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_052_name",
+      "jp": "肘サポーター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_052_desc",
+      "jp": "かつて賞金稼ぎリィ・リーが使っていた物。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_053_name",
+      "jp": "Ｇ・Ｉ・ステーク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_053_desc",
+      "jp": "Ｇ・インパクトステーク。重力杭撃ち機。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_054_name",
+      "jp": "星穿の神槍",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_054_desc",
+      "jp": "ほしうぎのしんそう。巨大なドリル槍。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_065_name",
+      "jp": "修練の手甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_065_desc",
+      "jp": "使い込まれた古い手甲。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_067_name",
+      "jp": "夜叉の手甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_067_desc",
+      "jp": "羅刹機を越えた存在と戦うための手甲。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_068_name",
+      "jp": "影業の手甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_068_desc",
+      "jp": "修羅シンディ・バードが使っていた手甲。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_069_name",
+      "jp": "修羅王の手甲",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_069_desc",
+      "jp": "修羅王が使っていたといわれる手甲。<n>アレディ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_070_name",
+      "jp": "ノーマルシェル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_070_desc",
+      "jp": "フェイスレイヤー用の汎用魔法弾。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_072_name",
+      "jp": "Ｆ・ドスレイヤー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_072_desc",
+      "jp": "フェイドスレイヤー。魔法槍の新型。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_073_name",
+      "jp": "クレセントアクス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_073_desc",
+      "jp": "優美な半月の刃を持つ長柄武器。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_074_name",
+      "jp": "凍鏡の魔法弾",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_074_desc",
+      "jp": "すさまじい冷気を封じた魔法弾。<n>ネージュ専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_075_name",
+      "jp": "通常弾",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_075_desc",
+      "jp": "ナイトファウル用の通常弾。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_076_name",
+      "jp": "炸裂弾頭弾",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_076_desc",
+      "jp": "ナイトファウル用の炸薬を封入した弾丸。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_077_name",
+      "jp": "ナイトファウル極",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_077_desc",
+      "jp": "～きわめ。愛用銃の最終バージョン。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_078_name",
+      "jp": "複合機関銃“鵺”",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_078_desc",
+      "jp": "ぬえ。ナイトファウルを元に作られた新型。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_079_name",
+      "jp": "パルチザン・Ｌ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_079_desc",
+      "jp": "アーベントのパルチザン・ランチャー。<n>ハーケン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_080_name",
+      "jp": "楠舞一刀流・入門",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_080_desc",
+      "jp": "楠舞一刀流の入門書。<n>神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_082_name",
+      "jp": "真打・獅子王刀",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_082_desc",
+      "jp": "しんうち・ししおうとう。<n>伝説の獅子王が使った真打。神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_083_name",
+      "jp": "宝刀・桜花幻影",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_083_desc",
+      "jp": "ほうとう・おうかげんえい。<n>不死桜に納められていた宝刀。神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_084_name",
+      "jp": "回転式徹鋼杭",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_084_desc",
+      "jp": "ナハトのリボルビング・ブレイカー。<n>神夜専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_085_name",
+      "jp": "サーボモーター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_085_desc",
+      "jp": "関節部の制御装置。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_086_name",
+      "jp": "Ａ－アダプター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_086_desc",
+      "jp": "地形適応力を高める。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_087_name",
+      "jp": "Ｖ－ＵＰユニット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_087_desc",
+      "jp": "攻撃力を高める特殊装置。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_088_name",
+      "jp": "Ｗ－ＵＰユニット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_088_desc",
+      "jp": "攻撃力を高める特殊装置の最終バージョン。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_089_name",
+      "jp": "五大剣",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_089_desc",
+      "jp": "地水火風と光の五大要素を司る魔剣。<n>アシェン専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_090_name",
+      "jp": "魔扇・小通煉",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_090_desc",
+      "jp": "しょうつうれん。魔法の扇子。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_091_name",
+      "jp": "魔扇・大通煉",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_091_desc",
+      "jp": "だいつうれん。魔法の扇子。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_092_name",
+      "jp": "魔扇・港湾",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_092_desc",
+      "jp": "こうわん。フサフサ付き。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_093_name",
+      "jp": "魔扇・呪璃旋",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_093_desc",
+      "jp": "じゅりせん。フサフサでラメラメ。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_094_name",
+      "jp": "魔扇・刃舞流",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_094_desc",
+      "jp": "ばぶる。シャボン玉が出る。<n>錫華専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_095_name",
+      "jp": "護業",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_095_desc",
+      "jp": "ごぎょう。銃と刀一式。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_097_name",
+      "jp": "草薙剣",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_097_desc",
+      "jp": "三種の神器の一つといわれる大刀。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_098_name",
+      "jp": "ドラゴンセイバー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_098_desc",
+      "jp": "龍の力を得られるという聖剣。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_099_name",
+      "jp": "十字剣・白怒火",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_099_desc",
+      "jp": "しらぬい。戦国を駆け抜けた機忍の刀。<n>零児専用。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_100_name",
+      "jp": "水憐",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

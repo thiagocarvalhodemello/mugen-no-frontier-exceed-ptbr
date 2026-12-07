@@ -1,0 +1,1105 @@
+{
+  "batch": "tierB_itemname_005",
+  "tier": "B",
+  "description": "Itens, armas, armaduras e acessórios (nomes <= 17B!) (parte 5)",
+  "items": [
+    {
+      "id": "item_377_desc",
+      "jp": "重ねて着れる深緑のコート。<n>アクセル専用。HP / ATK / TEC上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_378_name",
+      "jp": "アインスト・コア",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_378_desc",
+      "jp": "不思議な波動を放つ赤いコアの欠片。<n>アクセル専用。SP / DEF / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_379_name",
+      "jp": "真紅のスカーフ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_379_desc",
+      "jp": "なんとなく哀愁が漂う赤いスカーフ。<n>アクセル専用。HP / ATK / DEF / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_380_name",
+      "jp": "ゲシュペンメット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_380_desc",
+      "jp": "ゲシュペンストの頭を被る。アクセル専用。<n>HP / SP / ATK / DEF / SPD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_381_name",
+      "jp": "超オニキス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_381_desc",
+      "jp": "魔力を封じ込めた黒い宝石の巨大なもの。<n>HP / SP上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_382_name",
+      "jp": "時の鍵",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_382_desc",
+      "jp": "かつて魔王を封じ込めたという伝説の鍵。<n>CRT / EVA / GRD上昇。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_383_name",
+      "jp": "勇者の印",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_383_desc",
+      "jp": "真の勇者にこそ似合う紋章。<n>全ステータス上昇。全状態異常無効。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_384_name",
+      "jp": "なし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_385_name",
+      "jp": "ヒールカプセル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_385_desc",
+      "jp": "回復剤の入ったカプセル。<n>ＨＰ１０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_386_name",
+      "jp": "おはぎ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_386_desc",
+      "jp": "モチモチとした食感。<n>ＨＰ１０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_389_name",
+      "jp": "ＨＰドリンク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_389_desc",
+      "jp": "回復剤の入った薬ビン。<n>ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_390_name",
+      "jp": "鎌イタチの傷薬",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_390_desc",
+      "jp": "三体目の鎌イタチが持つという薬。<n>ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_393_name",
+      "jp": "ヒールカプセルＳ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_393_desc",
+      "jp": "強い回復剤の入ったカプセル。<n>ＨＰ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_394_name",
+      "jp": "河童の傷薬",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_394_desc",
+      "jp": "河童が持つという傷の特効薬。<n>ＨＰ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_397_name",
+      "jp": "マタタビ・エキス",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_397_desc",
+      "jp": "高純度のマタタビ汁。<n>ＨＰ８０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_398_name",
+      "jp": "ガマの油",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_398_desc",
+      "jp": "高い霊力を持つガマガエルの体液。<n>ＨＰ全回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_401_name",
+      "jp": "キビダンゴ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_401_desc",
+      "jp": "仲間で食べるとさらにおいしい。<n>全体(バトル時は前衛のみ)ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_402_name",
+      "jp": "アクアジスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_402_desc",
+      "jp": "全体(バトル時は前衛のみ)ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_403_name",
+      "jp": "ゼータジスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_403_desc",
+      "jp": "全体(バトル時は前衛のみ)ＨＰ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_404_name",
+      "jp": "楠葉汁",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_404_desc",
+      "jp": "楠の葉の樹液。効果は高いが味もすごい。<n>全体(バトル時は前衛のみ)ＨＰ全回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_407_name",
+      "jp": "楠舞印の珈琲牛乳",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_407_desc",
+      "jp": "楠舞印の牛乳をコーヒーブレンド。甘め。<n>ＨＰ全回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_408_name",
+      "jp": "虎のパンケーキ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_408_desc",
+      "jp": "虎のマークが入ったパンケーキ。<n>全体(バトル時は前衛のみ)ＨＰ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_409_name",
+      "jp": "バタフライパン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_409_desc",
+      "jp": "蝶の形をしたバター風味の菓子パン。<n>全体(バトル時は前衛のみ)ＨＰ８０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_425_name",
+      "jp": "マインドカプセル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_425_desc",
+      "jp": "精力剤の入ったカプセル。<n>ＳＰ１０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_426_name",
+      "jp": "玄米茶",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_426_desc",
+      "jp": "さわやかな玄米の風味。<n>ＳＰ１０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_429_name",
+      "jp": "ＳＰドリンク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_429_desc",
+      "jp": "精力剤の入った薬ビン。<n>ＳＰ５０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_430_name",
+      "jp": "楠舞印の牛乳",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_430_desc",
+      "jp": "無添加。他の効果もあるとかないとか。<n>ＳＰ５０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_433_name",
+      "jp": "ＳＰドリンクＳ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_433_desc",
+      "jp": "強い精力剤の入った薬ビン。<n>ＳＰ８０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_434_name",
+      "jp": "ローズジスト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_434_desc",
+      "jp": "ＳＰ８０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_437_name",
+      "jp": "魔神のランプ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_437_desc",
+      "jp": "こすると不思議な効果が現れるランプ。<n>ＳＰ１００回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_438_name",
+      "jp": "胡桃・ミラクル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_438_desc",
+      "jp": "奇跡を起こす魔法のクルミ。<n>ＳＰ１２０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_441_name",
+      "jp": "魔女のリンゴ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_441_desc",
+      "jp": "甘い香りのする魔法のリンゴ。<n>全体(バトル時は前衛のみ)ＳＰ５０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_443_name",
+      "jp": "知恵のリンゴ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_443_desc",
+      "jp": "禁断の香りがする魔法のリンゴ。<n>全体(バトル時は前衛のみ)ＳＰ５０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_444_name",
+      "jp": "玉手箱",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_444_desc",
+      "jp": "開けると不思議な煙が噴き出す小箱。<n>全体(バトル時は前衛のみ)ＳＰ１００回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_447_name",
+      "jp": "巨大かぼちゃパイ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_447_desc",
+      "jp": "巨大なカボチャから作られた大きなパイ。<n>ＳＰ１００回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_448_name",
+      "jp": "毒リンゴグラッセ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_448_desc",
+      "jp": "毒リンゴを毒抜きして砂糖漬けにした逸品。<n>全体(バトル時は前衛のみ)ＳＰ５０回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_464_name",
+      "jp": "銃士の長靴",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_464_desc",
+      "jp": "名立たる銃士の靴。シルバーの装飾付き。<n>換金アイテム。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_465_name",
+      "jp": "オルペウスの竪琴",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_465_desc",
+      "jp": "魔物の幻惑をかき消すことができる竪琴。<n>換金アイテム。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_466_name",
+      "jp": "矢車草の花束",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_466_desc",
+      "jp": "枯れていても美しい花束。<n>換金アイテム。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_467_name",
+      "jp": "四鬼の像",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_467_desc",
+      "jp": "武士とそれに付き従う四人の鬼の像。<n>換金アイテム。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_468_name",
+      "jp": "シュタール王の冠",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_468_desc",
+      "jp": "フォルミッドヘイム前王シュタールの冠。<n>換金アイテム。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_512_name",
+      "jp": "なし",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_513_name",
+      "jp": "パワードリンク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_513_desc",
+      "jp": "活力剤の入ったビン。<n>ＣＯＭ１０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_514_name",
+      "jp": "にんにく",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_514_desc",
+      "jp": "少し活力が湧いてくる。ちょっと匂う。<n>ＣＯＭ１０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_517_name",
+      "jp": "スタミナドリンク",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_517_desc",
+      "jp": "少し強い活力剤の入ったビン。<n>ＣＯＭ２５％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_518_name",
+      "jp": "キノコのしぼり汁",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_518_desc",
+      "jp": "謎のキノコをしぼったもの。<n>ＣＯＭ２５％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_522_name",
+      "jp": "強壮剤",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_522_desc",
+      "jp": "強壮剤の入ったビン。<n>ＣＯＭ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_529_name",
+      "jp": "妖怪汁",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_529_desc",
+      "jp": "妖気漂う味噌汁。匂いが食欲をそそる。<n>前衛全体 ＣＯＭ２５％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_530_name",
+      "jp": "地獄丼",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_530_desc",
+      "jp": "妖気漂うドンブリ。匂いが食欲をそそる。<n>前衛全体 ＣＯＭ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_531_name",
+      "jp": "福袋ぎょうざ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_531_desc",
+      "jp": "具がぎっしり。みんなで食べよう。<n>前衛全体 ＣＯＭ８０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_534_name",
+      "jp": "蜜柑シャーベット",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_534_desc",
+      "jp": "「滅魏みかん」を使ったシャーベット。<n>ＣＯＭ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_535_name",
+      "jp": "油揚げパフェ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_535_desc",
+      "jp": "一部に熱烈なファンがいるが、味は……。<n>前衛全体 ＣＯＭ２５％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_537_name",
+      "jp": "不思議な水飴",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_537_desc",
+      "jp": "ねると色が変わっていく水アメ。うまい。<n>前衛全体 全ステータス全回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_543_name",
+      "jp": "解毒剤",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_543_desc",
+      "jp": "状態異常「毒」解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_544_name",
+      "jp": "精神安定剤",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_544_desc",
+      "jp": "状態異常「ＳＰ毒」解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_545_name",
+      "jp": "スッキリ目薬",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_545_desc",
+      "jp": "状態異常「暗闇」解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_546_name",
+      "jp": "高揚剤",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_546_desc",
+      "jp": "状態異常「スロウ」解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_547_name",
+      "jp": "気付け薬",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_547_desc",
+      "jp": "状態異常「気絶」解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_548_name",
+      "jp": "筋弛緩剤",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_548_desc",
+      "jp": "状態異常「麻痺」解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_549_name",
+      "jp": "万能薬",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_549_desc",
+      "jp": "様々な症状に効く薬。<n>全状態異常解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_550_name",
+      "jp": "奇跡の天然水",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_550_desc",
+      "jp": "霊山で汲まれた天然水。<n>前衛全体 全状態異常解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_553_name",
+      "jp": "弾けるキャンディ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_553_desc",
+      "jp": "口の中で弾けるアメ。刺激がある。<n>前衛全体 全状態異常解除。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_554_name",
+      "jp": "取らずともトルテ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_554_desc",
+      "jp": "フルーツたっぷりのトルテ。<n>全状態異常解除＋ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_555_name",
+      "jp": "若くてもババロア",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_555_desc",
+      "jp": "ふんわりとろ～りなババロア。<n>前衛全体全状態異常解除＋ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_563_name",
+      "jp": "リライザー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_563_desc",
+      "jp": "ダウン状態解除＋ＨＰ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "item_564_name",
+      "jp": "ＤＲIＮＫ ＭＥ！",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_564_desc",
+      "jp": "「私を飲んで」と書いてある薬ビン。<n>ダウン状態解除＋ＨＰ５０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_567_name",
+      "jp": "金のリンゴ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_567_desc",
+      "jp": "食べると病気やケガが治る魔法のリンゴ。<n>前衛全体ダウン状態解除＋ＨＰ３０％回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_568_name",
+      "jp": "ソーマ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_568_desc",
+      "jp": "神が飲んでいたと言われる幻の霊薬。<n>前衛全体 ダウン状態解除＋ＨＰ全回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_571_name",
+      "jp": "楠葉パフェ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_571_desc",
+      "jp": "未知の素材が盛りだくさんな禁断のパフェ。<n>前衛全体 ダウン状態解除＋ＨＰ全回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_594_name",
+      "jp": "ＭＡＸクッキー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_594_desc",
+      "jp": "起死回生のパワーがみなぎるクッキー。<n>Ｆ.ＧＡＵＧＥ ＭＡＸ。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_603_name",
+      "jp": "幸せのマッチ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "item_603_desc",
+      "jp": "すると幸せになれるというマッチ。<n>全ステータス大回復。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": [
+        "<n>"
+      ]
+    },
+    {
+      "id": "item_604_name",
+      "jp": "パンドラの箱",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

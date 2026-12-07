@@ -1,0 +1,452 @@
+[
+  {
+    "batch": "tierA_chars_shops_banner",
+    "tier": "A",
+    "count": 63
+  },
+  {
+    "batch": "tierA_spirit",
+    "tier": "A",
+    "count": 136
+  },
+  {
+    "batch": "tierA_skill",
+    "tier": "A",
+    "count": 120
+  },
+  {
+    "batch": "tierA_msg_001",
+    "tier": "A",
+    "count": 130
+  },
+  {
+    "batch": "tierA_msg_002",
+    "tier": "A",
+    "count": 118
+  },
+  {
+    "batch": "tierA_sb_js",
+    "tier": "A",
+    "count": 45
+  },
+  {
+    "batch": "tierA_tev",
+    "tier": "A",
+    "count": 564
+  },
+  {
+    "batch": "tierB_enparam_001",
+    "tier": "B",
+    "count": 120
+  },
+  {
+    "batch": "tierB_enparam_002",
+    "tier": "B",
+    "count": 99
+  },
+  {
+    "batch": "tierB_itemname_001",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_itemname_002",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_itemname_003",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_itemname_004",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_itemname_005",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_itemname_006",
+    "tier": "B",
+    "count": 138
+  },
+  {
+    "batch": "tierB_battle_dat_001",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_battle_dat_002",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_battle_dat_003",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_battle_dat_004",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_battle_dat_005",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_battle_dat_006",
+    "tier": "B",
+    "count": 140
+  },
+  {
+    "batch": "tierB_battle_dat_007",
+    "tier": "B",
+    "count": 126
+  },
+  {
+    "batch": "tierB_tuto_001",
+    "tier": "B",
+    "count": 120
+  },
+  {
+    "batch": "tierB_tuto_002",
+    "tier": "B",
+    "count": 120
+  },
+  {
+    "batch": "tierB_tuto_003",
+    "tier": "B",
+    "count": 120
+  },
+  {
+    "batch": "tierB_tuto_004",
+    "tier": "B",
+    "count": 100
+  },
+  {
+    "batch": "tierC_cs_001",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_002",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_003",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_004",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_005",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_006",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_007",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_008",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_009",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_010",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_011",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_012",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_013",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_014",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_015",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_016",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_017",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_018",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_019",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_020",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_021",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_022",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_023",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_024",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_025",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_026",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_027",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_028",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_029",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_030",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_031",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_032",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_033",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_034",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_035",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_036",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_037",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_038",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_039",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_040",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_041",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_042",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_043",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_044",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_045",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_046",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_047",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_048",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_049",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_050",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_051",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_052",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_053",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_054",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_055",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_056",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_057",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_058",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_059",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_060",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_061",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_062",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_063",
+    "tier": "C",
+    "count": 150
+  },
+  {
+    "batch": "tierC_cs_064",
+    "tier": "C",
+    "count": 64
+  }
+]

@@ -1,0 +1,448 @@
+{
+  "batch": "tierA_chars_shops_banner",
+  "tier": "A",
+  "description": "Nomes de personagens, lojas e título do banner",
+  "items": [
+    {
+      "id": "pc_00_short",
+      "jp": "アレディ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_00_full",
+      "jp": "アレディ･ナアシュ",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_01_short",
+      "jp": "ネージュ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_01_full",
+      "jp": "ネージュ･ハウゼン",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_02_short",
+      "jp": "ハーケン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_02_full",
+      "jp": "ハーケン･ブロウニング",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_03_short",
+      "jp": "神夜",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_03_full",
+      "jp": "楠舞 神夜",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_04_short",
+      "jp": "アシェン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_04_full",
+      "jp": "アシェン･ブレイデル",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_05_short",
+      "jp": "錫華",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_05_full",
+      "jp": "錫華姫",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_06_short",
+      "jp": "零児",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_06_full",
+      "jp": "有栖 零児",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_07_short",
+      "jp": "小牟",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_07_full",
+      "jp": "小牟",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_08_short",
+      "jp": "ＫＯＳ－ＭＯＳ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_08_full",
+      "jp": "ＫＯＳ－ＭＯＳ",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_09_short",
+      "jp": "アクセル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_09_full",
+      "jp": "アクセル･アルマー",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_10_short",
+      "jp": "アルクオン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_10_full",
+      "jp": "アルクオン",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_11_short",
+      "jp": "フェイクライド",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_11_full",
+      "jp": "フェイクライド",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_12_short",
+      "jp": "ファントム",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_12_full",
+      "jp": "ファントム",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_13_short",
+      "jp": "ナハト",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_13_full",
+      "jp": "アルトアイゼン･ナハト",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_14_short",
+      "jp": "アーベント",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_14_full",
+      "jp": "ヴァイスリッター･アーベント",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_15_short",
+      "jp": "アークゲイン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_15_full",
+      "jp": "アークゲイン",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_16_short",
+      "jp": "ファイターロア",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_16_full",
+      "jp": "ファイター･ロア",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_17_short",
+      "jp": "Ｍ.Ｏ.Ｍ.Ｏ.",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_17_full",
+      "jp": "Ｍ.Ｏ.Ｍ.Ｏ.",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_18_short",
+      "jp": "Ｔ－ｅｌｏｓ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_18_full",
+      "jp": "Ｔ－ｅｌｏｓ",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_19_short",
+      "jp": "沙夜",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_19_full",
+      "jp": "沙夜",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_20_short",
+      "jp": "エイゼル",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_20_full",
+      "jp": "エイゼル･グラナータ",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_21_short",
+      "jp": "カッツェ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_21_full",
+      "jp": "カッツェ･コトルノス",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_22_short",
+      "jp": "ヘンネ",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_22_full",
+      "jp": "ヘンネ･ヴァルキュリア",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_23_short",
+      "jp": "キュオン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_23_full",
+      "jp": "キュオン･フーリオン",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_24_short",
+      "jp": "琥魔",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_24_full",
+      "jp": "琥魔",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_25_short",
+      "jp": "ドロシー",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_25_full",
+      "jp": "ドロシー･ミストラル",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_26_short",
+      "jp": "アン",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_26_full",
+      "jp": "アン･シレーナ",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_27_short",
+      "jp": "マークハンター",
+      "max_bytes": 17,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "pc_27_full",
+      "jp": "マークハンター",
+      "max_bytes": 34,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "shop_00",
+      "jp": "取引所『ナイスガイズ』",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "shop_01",
+      "jp": "万屋『大判小判』",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "shop_02",
+      "jp": "秘店『特別ですわよ？』",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "shop_03",
+      "jp": "取引所『プリンス･キラー』",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "shop_04",
+      "jp": "菓子店『ファッティ･ヘンゼル』",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "shop_05",
+      "jp": "出張商店『猫騒堂』",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "banner_title",
+      "jp": "むげんのフロンティアEXCEED\nSUPER ROBOT WARS OG SAGA\nバンダイナムコゲームス",
+      "max_bytes": null,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

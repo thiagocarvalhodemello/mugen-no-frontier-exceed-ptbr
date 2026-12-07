@@ -1,0 +1,987 @@
+{
+  "batch": "tierB_battle_dat_002",
+  "tier": "B",
+  "description": "Golpes normais, apoios e ataques supremos (parte 2)",
+  "items": [
+    {
+      "id": "bdat_0140",
+      "jp": "二刀･戒刀乱魔",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0141",
+      "jp": "基本性能：威力Ｂ＋ / ゲージ上昇Ｃ\n追加効果：無し",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0142",
+      "jp": "火燐･零の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0143",
+      "jp": "二門･不知火の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0144",
+      "jp": "二門･四嗣噴陣",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0145",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ｂ\n追加効果：BLOCK貫通＋",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0146",
+      "jp": "二刀･一迅･樹金の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0147",
+      "jp": "護業抜刀法奥義･真羅万象",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0148",
+      "jp": "二丁･銃の型･巴",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0149",
+      "jp": "対複数必殺技 / Ｘボタンで発動\n複数の敵を同時に攻撃する必殺技\n威力：Ａ / 対象数：４体",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0150",
+      "jp": "有栖流･裏鬼門開放",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0151",
+      "jp": "特殊技\n味方全体に「電瞬」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0152",
+      "jp": "有栖流･天地真命",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0153",
+      "jp": "特殊技\n味方全体のＳＰを回復\n回復量：５０～１００",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0154",
+      "jp": "水憐･参の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0155",
+      "jp": "仙狐妖術･龍虎乱砲",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0156",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｂ\n追加効果：麻痺効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0157",
+      "jp": "白金･竜巻の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0158",
+      "jp": "小牟魔術",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0159",
+      "jp": "基本性能：威力Ａ＋ / ゲージ上昇Ｃ\n追加効果：気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0160",
+      "jp": "水憐･時雨の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0161",
+      "jp": "二丁･刺鎧閃",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0162",
+      "jp": "朱雀刀･波乗の型",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0163",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ａ\n追加効果：スロウ効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0164",
+      "jp": "鬼門封じ･破天光",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0165",
+      "jp": "基本性能：威力Ｓ / ゲージ上昇Ｃ\n追加効果：BLOCK貫通 / 暗闇効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0166",
+      "jp": "仙狐妖術･鬼門封じ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0167",
+      "jp": "援護攻撃：威力Ｂ\n追加効果：暗闇効果",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0168",
+      "jp": "仙狐妖術奥義･四神争応",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0169",
+      "jp": "仙狐攻殺法奥義･狐主封霊",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0170",
+      "jp": "対単体必殺技 / Ｘボタンで発動\n敵単体に必ず状態異常効果を与える必殺技\n威力：Ｓ / 追加効果：？？？",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0171",
+      "jp": "仙狐妖術･奪氣の型",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0172",
+      "jp": "特殊技\n敵全体に攻撃\n威力：Ｂ / 追加効果：自分のHPとSPを回復",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0173",
+      "jp": "最終決戦奥義･嫁入の型",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0174",
+      "jp": "特殊技\n敵全体に攻撃\n威力：Ｂ＋ / 追加効果：仲間のＨＰを回復",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0175",
+      "jp": "S･SAULT",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0176",
+      "jp": "VALKYRIEⅡ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0177",
+      "jp": "STORM･WALTZ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0178",
+      "jp": "G･SHOT",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0179",
+      "jp": "DRAGON･TOOTH",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0180",
+      "jp": "気孔掌",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0181",
+      "jp": "X･BUSTER",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0182",
+      "jp": "基本性能：威力Ａ＋ / ゲージ上昇Ｂ\n追加効果：麻痺効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0183",
+      "jp": "連舞迅雷刀八本",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0184",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ａ\n追加効果：BLOCK貫通 / 麻痺効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0185",
+      "jp": "T･ARTS",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0186",
+      "jp": "D･TENERITAS",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0187",
+      "jp": "迦具夜機神剣",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0188",
+      "jp": "特殊技\n敵全体に「言霊」「撹乱」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0189",
+      "jp": "スターアクション",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0190",
+      "jp": "特殊技\n味方全体に「気迫」「熱血」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0191",
+      "jp": "白虎咬･挟",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0192",
+      "jp": "基本性能：威力Ａ / ゲージ上昇Ｃ\n追加効果：BLOCK貫通",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0193",
+      "jp": "地斬疾空刀･魂断",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0194",
+      "jp": "玄武剛弾･鬼菩薩",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0195",
+      "jp": "烈火青龍鱗･黄泉路",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0196",
+      "jp": "水流爪牙･連",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0197",
+      "jp": "基本性能：威力Ｂ / ゲージ上昇Ａ\n追加効果：スロウ効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0198",
+      "jp": "舞朱雀･交",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0199",
+      "jp": "基本性能：威力Ｓ＋ / ゲージ上昇Ｃ\n追加効果：BLOCK貫通 / 気絶効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0200",
+      "jp": "風刃閃･双",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0201",
+      "jp": "乱黄龍･来迎会",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0202",
+      "jp": "基本性能：威力Ｓ / ゲージ上昇Ａ\n追加効果：BLOCK貫通 / 暗闇効果",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0203",
+      "jp": "雷刃閃･交",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0204",
+      "jp": "麒麟･魂抉",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0205",
+      "jp": "光刃閃･魂斬",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0206",
+      "jp": "魂喰",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0207",
+      "jp": "特殊技\n敵単体に攻撃\n威力：Ａ＋ / 追加効果：自分のＨＰを回復",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0208",
+      "jp": "魂護",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0209",
+      "jp": "特殊技\n味方全体に「結界」「舞踊」効果",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0210",
+      "jp": "羅刹断撃拳",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0211",
+      "jp": "支援効果：羅刹の拳\n　　　　　10%の確率で「魂」発動。\n支援補正：HP+5% / SP+5% / CRT+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0212",
+      "jp": "ダンシング･ドライバー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0213",
+      "jp": "支援効果：妖精の服\n　　　　　15%の確率で「結界」発動。\n支援補正：SPD+3% / TEC+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0214",
+      "jp": "グラン･スラッシュリッパー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0215",
+      "jp": "支援効果：ジャマー\n　　　　　30%の確率で「撹乱」発動。\n支援補正：TEC+3% / CRT+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0216",
+      "jp": "リボルビング･ブレイカー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0217",
+      "jp": "支援効果：バリア貫通\n　　　　　30%の確率で「直撃」発動。\n支援補正：DEF+3% / GRD+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0218",
+      "jp": "パルチザン･ランチャーX",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0219",
+      "jp": "支援効果：援護射撃\n　　　　　50%の確率で「狙撃」発動。\n支援補正：SPD+3% / EVA+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0220",
+      "jp": "麒麟･暁",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0221",
+      "jp": "支援効果：スザク･ブレード\n　　　　　15%の確率で「両断」発動。\n支援補正：ATK+3% / TEC+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0222",
+      "jp": "グレイト･ラッシュ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0223",
+      "jp": "支援効果：アタッカー\n　　　　　20%の確率で「熱血」発動。\n支援補正：CRT+10% / EVA+10% / GRD+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0224",
+      "jp": "スターウインド･モード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0225",
+      "jp": "支援効果：ゴールドクラウン\n　　　　　10%の確率で「士気」発動。\n支援補正：SPD+3% / GRD+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0226",
+      "jp": "U･TENERITAS",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0227",
+      "jp": "支援効果：ヘブントラッカー\n　　　　　20%の確率で「闘志」発動。\n支援補正：HP+5% / ATK+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0228",
+      "jp": "瞬華終刀",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0229",
+      "jp": "支援効果：妖狐の囁き\n　　　　　10%の確率で「言霊」発動。\n支援補正：SP+5% / ATK+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0230",
+      "jp": "パンツァー･ボンバー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0231",
+      "jp": "支援効果：リーダーシップ\n　　　　　20%の確率で「号令」発動。\n支援補正：HP+5% / DEF+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0232",
+      "jp": "ラウンド･エイティ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0233",
+      "jp": "支援効果：マウス･イーター\n　　　　　10%の確率で「見切り」発動。\n支援補正：TEC+3% / EVA+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0234",
+      "jp": "フェーダー･レイ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0235",
+      "jp": "支援効果：高速飛行\n　　　　　10%の確率で「電瞬」発動。\n支援補正：SPD+3% / CRT+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0236",
+      "jp": "ブロンテ･ソード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0237",
+      "jp": "支援効果：罵倒\n　　　　　50%の確率で「毒舌」発動。\n支援補正：SP+5% / EVA+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0238",
+      "jp": "豪快･猫まんま",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0239",
+      "jp": "支援効果：商魂\n　　　　　50%の確率で「幸運」発動。\n支援補正：SPD+2% / TEC+2% / EVA+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0240",
+      "jp": "リターン･トゥ･ホーム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0241",
+      "jp": "支援効果：スカートの秘密道具\n　　　　　25%の確率で「博打」発動。\n支援補正：SP+5% / GRD+10%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0242",
+      "jp": "セイレーン･ダガー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0243",
+      "jp": "支援効果：船長のフルパワー\n　　　　　10%の確率で「孤高」発動。\n支援補正：ATK+3% / DEF+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0244",
+      "jp": "カオティック･シューター",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0245",
+      "jp": "支援効果：オリハルコンパワー\n　　　　　15%の確率で「切り札」発動。\n支援補正：HP+5% / SP+5% / DEF+3%",
+      "max_bytes": 121,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0246",
+      "jp": "リニアミサイル･ランチャー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0247",
+      "jp": "ガグン･ラウズ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0248",
+      "jp": "ヘビー･マシンキャノン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0249",
+      "jp": "ヴェセル･スライサー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0250",
+      "jp": "シャイニング･クラウズ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0251",
+      "jp": "ブレード･インフェルノ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0252",
+      "jp": "スヴァイサー",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0253",
+      "jp": "ゴールド･バングル",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0254",
+      "jp": "ディバイン･ドリラー",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0255",
+      "jp": "星穿の神槍",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0256",
+      "jp": "スヴァイサーの対複数攻撃",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0257",
+      "jp": "トリック･スターズ",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0258",
+      "jp": "ロック･アイ",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0259",
+      "jp": "スライ･ツイスター",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0260",
+      "jp": "ダーティ･インサルト",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0261",
+      "jp": "プリズナーズ･ベノム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0262",
+      "jp": "ラグナ･ロック",
+      "max_bytes": 27,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0263",
+      "jp": "ロック･アイの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0264",
+      "jp": "ガーディアン･ナックル",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0265",
+      "jp": "リグ･ザ･ガード",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0266",
+      "jp": "シュラ･ナックル",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0267",
+      "jp": "グルトップ･フォワード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0268",
+      "jp": "ギャラー･ホーン",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0269",
+      "jp": "フィンダル･ファイア",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0270",
+      "jp": "ヒルド･ブラン",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0271",
+      "jp": "シュナーベル･ソード",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0272",
+      "jp": "アンドヴァラー･ブラスト",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0273",
+      "jp": "フェーダー･ストーム",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0274",
+      "jp": "ヒルド･ブランの対複数技",
+      "max_bytes": 101,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0275",
+      "jp": "血風冷爪斬",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0276",
+      "jp": "ゲルダ･ミロワール",
+      "max_bytes": 81,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0277",
+      "jp": "凍鏡絢爛陣",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0278",
+      "jp": "轟嵐冷爪斬",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "bdat_0279",
+      "jp": "奥義･凍鏡微塵散華",
+      "max_bytes": 25,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}

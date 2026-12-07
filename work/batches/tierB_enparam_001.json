@@ -1,0 +1,847 @@
+{
+  "batch": "tierB_enparam_001",
+  "tier": "B",
+  "description": "Nomes de inimigos e chefes (<= 33B) (parte 1)",
+  "items": [
+    {
+      "id": "en_000",
+      "jp": "ガグン･ラウズ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_001",
+      "jp": "スヴァイサー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_002",
+      "jp": "ロック･アイ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_003",
+      "jp": "リグ･ザ･ガード",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_004",
+      "jp": "ヒルド･ブラン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_005",
+      "jp": "ゲルダ･ミロワール",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_006",
+      "jp": "ヘイムレン･シルバート",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_007",
+      "jp": "クレオ･グレーテル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_008",
+      "jp": "ピート･ペイン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_009",
+      "jp": "ヴァナー･ガンド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_010",
+      "jp": "ヘラ･ガンド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_011",
+      "jp": "ジョーム･ガンド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_012",
+      "jp": "アシェン･ブレイデル(洗脳)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_013",
+      "jp": "ＫＯＳ－ＭＯＳ(洗脳)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_014",
+      "jp": "ヴェーゼント･リヒカイト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_015",
+      "jp": "ハーケン･ブロウニング",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_016",
+      "jp": "カルディア･バシリッサ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_017",
+      "jp": "Ｔ－ｅｌｏｓ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_018",
+      "jp": "沙夜",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_019",
+      "jp": "片那",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_020",
+      "jp": "毒牛頭",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_021",
+      "jp": "毒馬頭",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_022",
+      "jp": "琥魔",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_023",
+      "jp": "ドロシー･ミストラル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_024",
+      "jp": "カッツェ(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_025",
+      "jp": "アン･シレーナ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_026",
+      "jp": "ヘンネ(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_027",
+      "jp": "キュオン･フーリオン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_028",
+      "jp": "アルクオン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_029",
+      "jp": "フェイクライド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_030",
+      "jp": "ファントム",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_031",
+      "jp": "ナハト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_032",
+      "jp": "アーベント",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_033",
+      "jp": "アークゲイン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_034",
+      "jp": "百夜",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_035",
+      "jp": "マークハンター",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_036",
+      "jp": "クレオ(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_037",
+      "jp": "ドロシー(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_038",
+      "jp": "アン(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_039",
+      "jp": "キュオン(コピー)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_040",
+      "jp": "ファントム(レプリカ)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_041",
+      "jp": "？？？",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_042",
+      "jp": "獣羅･先遣隊",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_043",
+      "jp": "下級修羅兵(男)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_044",
+      "jp": "スクリプト確認用",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_045",
+      "jp": "アインスト(軽)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_046",
+      "jp": "アインスト(普)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_047",
+      "jp": "装備補正なし（ボス）",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_048",
+      "jp": "装備補正なし（ザコ）",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_049",
+      "jp": "装備補正なし(重いザコ)",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_050",
+      "jp": "アインストシェーデル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_051",
+      "jp": "アインストアスト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_052",
+      "jp": "アインストタンテ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_053",
+      "jp": "アインストムント",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_054",
+      "jp": "アインストクノスペ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_055",
+      "jp": "アインストネッフェ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_056",
+      "jp": "アインストデンケン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_057",
+      "jp": "アインストシュタム",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_058",
+      "jp": "アインストニヒテ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_059",
+      "jp": "アインストヘルツ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_060",
+      "jp": "アインストブルーメ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_061",
+      "jp": "アインストフェッター",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_062",
+      "jp": "ＷＲ･レッド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_063",
+      "jp": "試験用ＷＲ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_064",
+      "jp": "作業用ＷＲ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_065",
+      "jp": "アスラ２７式",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_066",
+      "jp": "ゴブリン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_067",
+      "jp": "スヴァロギッチ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_068",
+      "jp": "ペルーン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_069",
+      "jp": "ストリボーグ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_070",
+      "jp": "ゴーレム",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_071",
+      "jp": "廃棄物Ａ１５６号",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_072",
+      "jp": "廃棄物Ａ２８３号",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_073",
+      "jp": "廃棄物Ｂ１５６号",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_074",
+      "jp": "廃棄物Ｂ２８３号",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_075",
+      "jp": "片那（予備）",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_076",
+      "jp": "カマイタチ･蒼",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_077",
+      "jp": "カマイタチ･紅",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_078",
+      "jp": "カマイタチ･橙",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_079",
+      "jp": "カマイタチ･紫",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_080",
+      "jp": "カマイタチ･翠",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_081",
+      "jp": "防衛システムΔ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_082",
+      "jp": "防衛システムγ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_083",
+      "jp": "インディゴ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_084",
+      "jp": "裏玄武･守備隊",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_085",
+      "jp": "仕事忍",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_086",
+      "jp": "裏玄武･上忍",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_087",
+      "jp": "災蔵",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_088",
+      "jp": "雷鬼",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_089",
+      "jp": "財鬼",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_090",
+      "jp": "乱鬼",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_091",
+      "jp": "カリドア",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_092",
+      "jp": "はぐれ戦術からくり",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_093",
+      "jp": "ゴルトアクシス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_094",
+      "jp": "サンドランダー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_095",
+      "jp": "ブラック･パンチャー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_096",
+      "jp": "ＷＲ･ブルー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_097",
+      "jp": "ＷＲ･コバルト",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_098",
+      "jp": "ＷＲ･ゴールド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_099",
+      "jp": "ジョケル･ソルジャー",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_100",
+      "jp": "カーバンクル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_101",
+      "jp": "アームド･Ｄ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_102",
+      "jp": "ドラグ･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_103",
+      "jp": "オロチ",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_104",
+      "jp": "ガリベイン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_105",
+      "jp": "グリンドア",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_106",
+      "jp": "ディスキプルス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_107",
+      "jp": "羅刹機ジャンク",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_108",
+      "jp": "ハートレス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_109",
+      "jp": "アサシネイト･マシン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_110",
+      "jp": "ギロチン･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_111",
+      "jp": "工作用羅刹機",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_112",
+      "jp": "セリブラムレス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_113",
+      "jp": "スローターキッド",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_114",
+      "jp": "盗掘団･団員",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_115",
+      "jp": "フローズン･ライオン",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_116",
+      "jp": "ライオ･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_117",
+      "jp": "ヴァラレス",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_118",
+      "jp": "グラープ･マスター",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "en_119",
+      "jp": "ナイト･ヘリアル",
+      "max_bytes": 33,
+      "max_line_chars": null,
+      "tags": []
+    }
+  ]
+}

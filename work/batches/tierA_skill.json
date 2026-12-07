@@ -1,0 +1,847 @@
+{
+  "batch": "tierA_skill",
+  "tier": "A",
+  "description": "Habilidades passivas (nomes <= 31B, desc <= 127B)",
+  "items": [
+    {
+      "id": "skill_00_name",
+      "jp": "迷い",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_00_desc",
+      "jp": "ＡＴＫ－１０。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_01_name",
+      "jp": "精神統一",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_01_desc",
+      "jp": "ＳＰを１０％回復。\nＳＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_02_name",
+      "jp": "柔の拳",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_02_desc",
+      "jp": "精神コマンド「突撃」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_03_name",
+      "jp": "底力",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_03_desc",
+      "jp": "ＤＥＦ／ＣＲＴ／ＥＶＡ＋１０。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_04_name",
+      "jp": "精神防壁",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_04_desc",
+      "jp": "精神コマンド「舞踊」「結界」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_05_name",
+      "jp": "呼吸合わせ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_05_desc",
+      "jp": "精神コマンド「連携」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_06_name",
+      "jp": "傲慢",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_06_desc",
+      "jp": "ＥＶＡ－１０。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_07_name",
+      "jp": "ぶっつけ本番",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_07_desc",
+      "jp": "精神コマンド「直撃」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_08_name",
+      "jp": "わがままボディ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_08_desc",
+      "jp": "精神コマンド「高揚」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_09_name",
+      "jp": "予知",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_09_desc",
+      "jp": "精神コマンド「閃き」発動。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_10_name",
+      "jp": "ハイテンション",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_10_desc",
+      "jp": "精神コマンド「覚醒」発動。\nＣＯＭ８０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_11_name",
+      "jp": "ガンファイト",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_11_desc",
+      "jp": "精神コマンド「闘志」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_12_name",
+      "jp": "飽き性",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_12_desc",
+      "jp": "ＴＥＣ－１０。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_13_name",
+      "jp": "ガンファイト",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_13_desc",
+      "jp": "精神コマンド「闘志」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_14_name",
+      "jp": "開拓者精神",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_14_desc",
+      "jp": "精神コマンド「情熱」発動。\nＦ.ＧＡＵＧＥ３０％以下のとき確率で\n発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_15_name",
+      "jp": "闘争心",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_15_desc",
+      "jp": "精神コマンド「気合」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_16_name",
+      "jp": "ハンターの鉄則",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_16_desc",
+      "jp": "精神コマンド「必中」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_17_name",
+      "jp": "起死回生",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_17_desc",
+      "jp": "ＨＰ／ＳＰ／ＣＯＭを１００％回復。\nＨＰ／ＳＰが１０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_18_name",
+      "jp": "おっとり",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_18_desc",
+      "jp": "ＳＰＤ－１０。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_19_name",
+      "jp": "一撃必殺の心得",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_19_desc",
+      "jp": "精神コマンド「熱血」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_20_name",
+      "jp": "敏感ボディ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_20_desc",
+      "jp": "精神コマンド「閃き」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_21_name",
+      "jp": "剣術の基本",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_21_desc",
+      "jp": "精神コマンド「突撃」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_22_name",
+      "jp": "強運",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_22_desc",
+      "jp": "精神コマンド「幸運」発動。\nＳＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_23_name",
+      "jp": "カリスマ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_23_desc",
+      "jp": "精神コマンド「連携」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_24_name",
+      "jp": "ショート",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_24_desc",
+      "jp": "ＨＰ－５％ダメージ。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_25_name",
+      "jp": "リペアキット",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_25_desc",
+      "jp": "ＨＰ１０％回復。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_26_name",
+      "jp": "ソーラーパネル",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_26_desc",
+      "jp": "Ｆ.ＧＡＵＧＥ＋１０％。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_27_name",
+      "jp": "インファイト",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_27_desc",
+      "jp": "精神コマンド「集中」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_28_name",
+      "jp": "フルブロック",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_28_desc",
+      "jp": "精神コマンド「信念」発動。\nＳＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_29_name",
+      "jp": "Ｇ･ウォール",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_29_desc",
+      "jp": "精神コマンド「鉄壁」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_30_name",
+      "jp": "ぎっくり腰",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_30_desc",
+      "jp": "Ｆ.ＧＡＵＧＥ－１０％。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_31_name",
+      "jp": "大胆不敵",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_31_desc",
+      "jp": "精神コマンド「孤高」発動。\nＣＯＭ６０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_32_name",
+      "jp": "月面歩法",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_32_desc",
+      "jp": "精神コマンド「加速」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_33_name",
+      "jp": "責め立て",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_33_desc",
+      "jp": "精神コマンド「直撃」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_34_name",
+      "jp": "高速徹甲弾",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_34_desc",
+      "jp": "精神コマンド「両断」発動。\nＳＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_35_name",
+      "jp": "最高潮",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_35_desc",
+      "jp": "精神コマンド「ド根性」発動。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_36_name",
+      "jp": "気負い",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_36_desc",
+      "jp": "ＣＯＭ－１０％。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_37_name",
+      "jp": "逆転への秘策",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_37_desc",
+      "jp": "精神コマンド「情熱」発動。\nＦ.ＧＡＵＧＥ１０％以下のとき確率で\n発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_38_name",
+      "jp": "物忌の型",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_38_desc",
+      "jp": "精神コマンド「不屈」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_39_name",
+      "jp": "桔梗印の型",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_39_desc",
+      "jp": "精神コマンド「覚醒」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_40_name",
+      "jp": "九字の型",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_40_desc",
+      "jp": "精神コマンド「気合」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_41_name",
+      "jp": "統計学的分析",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_41_desc",
+      "jp": "精神コマンド「見切り」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_42_name",
+      "jp": "不健康",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_42_desc",
+      "jp": "ＤＥＦ－１０。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_43_name",
+      "jp": "期間限定･狐うどん",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_43_desc",
+      "jp": "精神コマンド「友情」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_44_name",
+      "jp": "禁の型",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_44_desc",
+      "jp": "精神コマンド「不屈」発動。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_45_name",
+      "jp": "タッグマッチ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_45_desc",
+      "jp": "精神コマンド「連携」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_46_name",
+      "jp": "やる気満々",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_46_desc",
+      "jp": "精神コマンド「努力」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_47_name",
+      "jp": "おやつ用油揚げ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_47_desc",
+      "jp": "精神コマンド「期待」発動。\nＳＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_48_name",
+      "jp": "ウイルスバグ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_48_desc",
+      "jp": "ＡＴＫ／ＤＥＦ－５。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_49_name",
+      "jp": "チャージ",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_49_desc",
+      "jp": "Ｆ.ＧＡＵＧＥ＋２０％。\nＦ.ＧＡＵＧＥ３０％以下のとき確率で\n発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_50_name",
+      "jp": "ブラッドダンサー",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_50_desc",
+      "jp": "精神コマンド「魂」発動。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_51_name",
+      "jp": "プラチナシンガー",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_51_desc",
+      "jp": "精神コマンド「不屈」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_52_name",
+      "jp": "ブースト",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_52_desc",
+      "jp": "精神コマンド「電瞬」発動。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_53_name",
+      "jp": "ブラックボックス",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_53_desc",
+      "jp": "精神コマンド「信念」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_54_name",
+      "jp": "記憶の混乱",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_54_desc",
+      "jp": "ＳＰ－１０。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_55_name",
+      "jp": "記憶の断片",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_55_desc",
+      "jp": "精神コマンド「博打」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_56_name",
+      "jp": "アタッカー",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_56_desc",
+      "jp": "精神コマンド「熱血」発動。\n確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_57_name",
+      "jp": "カウンター",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_57_desc",
+      "jp": "精神コマンド「電瞬」発動。\nＨＰ３０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_58_name",
+      "jp": "予知",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_58_desc",
+      "jp": "精神コマンド「閃き」発動。\nＨＰ５０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    },
+    {
+      "id": "skill_59_name",
+      "jp": "気力限界突破",
+      "max_bytes": 31,
+      "max_line_chars": null,
+      "tags": []
+    },
+    {
+      "id": "skill_59_desc",
+      "jp": "精神コマンド「孤高」発動。\nＣＯＭ７０％以下のとき確率で発動。",
+      "max_bytes": 127,
+      "max_line_chars": 38,
+      "tags": []
+    }
+  ]
+}
